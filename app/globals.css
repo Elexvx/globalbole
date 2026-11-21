@@ -1437,3 +1437,21 @@ html[lang^="zh"] .markdown-body { letter-spacing: .02em; }
 
 /* A shared fine edge keeps photographs distinct without heavy picture frames. */
 .ref-hero-image, .ref-innovation-image, .ref-card-image, .ref-archive-image { border: 1px solid var(--site-border); }
+
+/* Clamp homepage story summaries with ellipsis instead of showing full descriptions. */
+.ref-hero-dek,
+.ref-feature-dek,
+.ref-card-dek {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  max-height: calc(1.75em * 2);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
+}
+
+.ref-card-dek {
+  align-self: start;
+}
