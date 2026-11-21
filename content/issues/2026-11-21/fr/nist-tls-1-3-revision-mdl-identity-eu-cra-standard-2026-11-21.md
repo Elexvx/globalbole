@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Compilation des sources"
 date: "2026-11-21"
 description: "L'Institut national des normes et de la technologie des États-Unis a annoncé la révision du guide SP 800-52 Rev. 2 en faveur de TLS 1.3 et de la cryptographie post-quantique ainsi que le projet SP 1800-42 sur les permis de conduire mobiles, pendant que la Commission européenne publiait la première norme horizontale du Cyber Resilience Act et lançait le consortium éducatif EDU-EDIC avec huit États membres."
-cover: "/news-media/2026-11-21/nist-tls-1-3-revision-mdl-identity-eu-cra-standard-2026-11-21-editorial.webp"
-coverAlt: "Nature morte de studio composée d'un cube en verre optique à facettes, d'une ébauche de clé en titane sans marquage et d'un connecteur coaxial en laiton sur du basalte sombre"
+cover: "/news-media/2026-11-21/nist-mdl-smartphone-2026-11-19.jpg"
+coverAlt: "Gros plan d’un smartphone tenu en main affichant un permis de conduire mobile du Colorado (Crédit : N. Hanacek/NIST)"
 tags: ["Intelligence artificielle","Cybersécurité","Politique technologique"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Entre le 19 et le 20 novembre 2026, les autorités de normalisation et de régulation numérique des États-Unis et de l'Union européenne ont dévoilé quatre cadres structurants couvrant le chiffrement de transport, l'identité numérique vérifiable, la sécurité du cycle de vie des produits connectés et la souveraineté des infrastructures éducatives. Aux États-Unis, le [Centre de ressources sur la sécurité informatique du NIST (CSRC)](https://csrc.nist.gov/News/2026/nist-will-revise-tls-guidelines) a officialisé la révision de la publication Special Publication 800-52 Rev. 2 relative au protocole Transport Layer Security (TLS), tandis que le Centre national d'excellence en cybersécurité (NCCoE) a soumis à consultation publique le projet [NIST Special Publication 1800-42 consacré à l'usage en ligne des permis de conduire mobiles (mDL)](https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption). En Europe, la [Commission européenne](https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act) a publié la première norme européenne horizontale appuyant le règlement sur la cyberrésilience (Cyber Resilience Act, CRA) avant d'inaugurer le 20 novembre, avec huit États membres, le [Consortium européen pour une infrastructure numérique dédiée à l'éducation (EDU-EDIC)](https://digital-strategy.ec.europa.eu/en/news/member-states-join-forces-develop-sovereign-digital-infrastructure-education) dont le siège statutaire est fixé à La Haye[^1][^2][^3][^4].
 
-![Nature morte de studio composée d'un cube en verre optique à facettes, d'une ébauche de clé en titane sans marquage et d'un connecteur coaxial en laiton sur du basalte sombre](/news-media/2026-11-21/nist-tls-1-3-revision-mdl-identity-eu-cra-standard-2026-11-21-editorial.webp)
+![Gros plan d’un smartphone tenu en main affichant un permis de conduire mobile du Colorado (Crédit : N. Hanacek/NIST)](/news-media/2026-11-21/nist-mdl-smartphone-2026-11-19.jpg)
 
-Illustration conceptuelle générée par l'IA : un cube à facettes en verre optique transparent, une ébauche de clé géométrique en titane brossé sans marquage et un connecteur coaxial en laiton massif sur une dalle de basalte sombre symbolisent la migration cryptographique post-quantique TLS 1.3, l'authentification par permis de conduire mobile ainsi que la première norme du Cyber Resilience Act et le consortium EDU-EDIC, sans constituer une photographie réelle du NIST ou de la Commission européenne.
+Gros plan d’un smartphone affichant un permis de conduire mobile (mDL) de l’État du Colorado. Crédit : N. Hanacek/NIST ; source : [communiqué officiel du NIST](https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption), [conditions du domaine public du NIST](https://www.nist.gov/oism/copyrights).
 
 ## Le NIST encadre l'extinction de TLS 1.2 et valide avec cinq grandes banques américaines l'authentification en ligne par permis de conduire mobile
 

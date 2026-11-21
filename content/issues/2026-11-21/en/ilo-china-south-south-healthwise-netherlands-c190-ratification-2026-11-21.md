@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Source compilation"
 date: "2026-11-21"
 description: "The International Labour Organization and China's Ministry of Human Resources and Social Security held their 12th Joint Committee Meeting in Geneva focusing on AI, platform work, and China's 2027 BRICS presidency, while the ILO marked a decade of HealthWISE training across six Chinese provinces and the Netherlands became the 58th state to ratify Convention No. 190."
-cover: "/news-media/2026-11-21/ilo-china-south-south-healthwise-netherlands-c190-ratification-2026-11-21-editorial.webp"
-coverAlt: "Studio tabletop still life of an unbranded brushed stainless-steel stethoscope chestpiece, two interlocking bronze rings, and a frosted glass block on dark walnut wood"
+cover: "/news-media/2026-11-21/ilo-china-joint-committee-geneva-2026-11-20.jpg"
+coverAlt: "ILO Director-General Gilbert F. Houngbo (left) shakes hands with China’s Vice Minister of Human Resources and Social Security Yan Qinghui in Geneva (© ILO)"
 tags: ["Labour market","Employment","Economic data"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 From November 19 to November 20, 2026, the International Labour Organization (ILO) issued three major updates addressing South-South labor cooperation, healthcare occupational safety, and legal protections against workplace violence. In Geneva on November 20, the [ILO and China's Ministry of Human Resources and Social Security (MOHRSS)](https://www.ilo.org/resource/news/ilo-and-china-reaffirm-commitment-south-south-cooperation-decent-work-and) convened the 12th Joint Committee Meeting on ILO–China Cooperation to review five years of Asia-Pacific skills and social-protection initiatives and chart joint responses to artificial intelligence and the platform economy. The meeting followed November 19 dispatches marking [over a decade of ILO–WHO HealthWISE occupational safety deployment across Chinese hospitals](https://www.ilo.org/resource/news/ilo-healthwise-tool-supports-decent-work-health-workers-china) and confirming that [the Netherlands ratified the Violence and Harassment Convention, 2019 (No. 190)](https://www.ilo.org/resource/news/netherlands-ratifies-ilo-convention-violence-and-harassment-world-work)[^1][^2][^3].
 
-![Studio tabletop still life of an unbranded brushed stainless-steel stethoscope chestpiece, two interlocking bronze rings, and a frosted glass block on dark walnut wood](/news-media/2026-11-21/ilo-china-south-south-healthwise-netherlands-c190-ratification-2026-11-21-editorial.webp)
+![ILO Director-General Gilbert F. Houngbo (left) shakes hands with China’s Vice Minister of Human Resources and Social Security Yan Qinghui in Geneva (© ILO)](/news-media/2026-11-21/ilo-china-joint-committee-geneva-2026-11-20.jpg)
 
-AI-generated editorial illustration: an unbranded brushed stainless-steel stethoscope chestpiece, two interlocking satin bronze rings, and a rectangular frosted glass block on dark walnut wood symbolize the 12th ILO-China Joint Committee Meeting on South-South cooperation, a decade of HealthWISE occupational safety deployment in Chinese hospitals, and the Netherlands ratification of ILO Convention No. 190, not an actual photograph from Geneva or Nanning.
+ILO Director-General Gilbert F. Houngbo (left) and China’s Vice Minister of Human Resources and Social Security Yan Qinghui at the 12th Joint Committee Meeting on ILO–China Cooperation in Geneva on November 20, 2026. Credit: © ILO; source: [ILO official news release](https://www.ilo.org/resource/news/ilo-and-china-reaffirm-commitment-south-south-cooperation-decent-work-and), [ILO rights and permissions](https://www.ilo.org/rights-and-permissions).
 
 ## 12th ILO-China Joint Committee Aligns South-South Cooperation on AI and Platform Work with Decade-Long HealthWISE Hospital Rollout
 

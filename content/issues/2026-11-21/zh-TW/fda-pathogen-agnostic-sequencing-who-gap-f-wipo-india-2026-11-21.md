@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "資料整理"
 date: "2026-11-21"
 description: "美國食品藥物管理局醫療器材諮詢委員會微生物器材專家組在白橡木園區審議未知疫情病原體非依賴型定序與動態生物資訊學驗證規範；世界衛生組織於世界兒童日發布GAP-f兒童製劑網絡2025至2030戰略進展，世界智慧財產權組織亦與印度簽署2027至2029年智慧財產權與人工智慧分析合作行動計畫。"
-cover: "/news-media/2026-11-21/fda-pathogen-agnostic-sequencing-who-gap-f-wipo-india-2026-11-21-editorial.webp"
-coverAlt: "淺色天然洞石平板底座上擺放透明微流控玻璃載玻片、兩支琥珀色玻璃安瓿與黃銅圓柱的靜物攝影"
+cover: "/news-media/2026-11-21/wipo-india-action-plan-2026-11-19.jpg"
+coverAlt: "世界智慧財產權組織總幹事鄧鴻森（右）與印度商業和工業部長皮尤什·戈亞爾在維沙卡帕特南會晤握手"
 tags: ["產業創新","公共政策","歐盟"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日至20日，全球生物醫藥監管與技術轉移治理迎來三項標誌性進展。[美國食品藥物管理局（FDA）醫療器材諮詢委員會微生物器材專家組](https://www.fda.gov/advisory-committees/advisory-committee-calendar/november-19-2026-microbiology-devices-panel-medical-devices-advisory-committee-meeting-announcement)在馬里蘭州銀泉市白橡木園區召開全天審議會議，首次系統評估面向已知與未知疫情爆發的「病原體非依賴型定序（pathogen-agnostic sequencing）」及動態生物資訊學驗證規範。11月20日世界兒童日當天，[世界衛生組織（WHO）主導的兒童製劑全球加速器網絡（GAP-f）](https://www.who.int/news/item/20-11-2026-better-medicines-for-every-child--gap-f-partners-accelerate-action-on-world-children-s-day)公布《2025—2030年戰略路線圖》與「30 by '30」兒科新藥可及性工程；與此同時，[世界智慧財產權組織（WIPO）](https://www.wipo.int/en/web/director-general/w/daren-tang/news/2026/wipo-and-india-deepen-cooperation-on-ip-and-innovation)通報總幹事鄧鴻森訪印成果並正式簽署《2027—2029年WIPO—印度行動計畫》[^1][^2][^3]。
 
-![淺色天然洞石平板底座上擺放透明微流控玻璃載玻片、兩支琥珀色玻璃安瓿與黃銅圓柱的靜物攝影](/news-media/2026-11-21/fda-pathogen-agnostic-sequencing-who-gap-f-wipo-india-2026-11-21-editorial.webp)
+![世界智慧財產權組織總幹事鄧鴻森（右）與印度商業和工業部長皮尤什·戈亞爾在維沙卡帕特南會晤握手](/news-media/2026-11-21/wipo-india-action-plan-2026-11-19.jpg)
 
-AI生成概念示意圖：淺色多孔天然洞石平板底座上的無標透明微流控定序晶片載玻片、兩支琥珀色硼矽玻璃密封試劑安瓿與實心黃銅圓柱印章靜物，象徵病原體非依賴型宏基因組定序體外診斷審評、世衛組織兒童藥物製劑全球加速器（GAP-f）臨床試驗網絡以及世界智慧財產權組織與印度2027至2029年智慧財產權行動計畫，並非美國食藥署、世衛組織或產權組織現場照片。
+世界智慧財產權組織（WIPO）總幹事鄧鴻森（右）訪問印度維沙卡帕特南期間與印度商業和工業部長皮尤什·戈亞爾會晤握手。圖源：[WIPO 官方新聞公報](https://www.wipo.int/en/web/director-general/w/daren-tang/news/2026/wipo-and-india-deepen-cooperation-on-ip-and-innovation)（Photo: Office of Piyush Goyal），[WIPO 使用條款說明](https://www.wipo.int/tools/en/disclaim.html)。
 
 ## FDA審議病原體非依賴型高通量定序與應對高頻序列突變的生物資訊學敏捷驗證框架
 

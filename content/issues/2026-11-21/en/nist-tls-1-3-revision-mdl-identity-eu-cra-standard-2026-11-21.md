@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Source compilation"
 date: "2026-11-21"
 description: "The U.S. National Institute of Standards and Technology announced a major revision to SP 800-52 Rev. 2 for TLS 1.3 and post-quantum cryptography alongside draft SP 1800-42 for mobile driver licenses, while the European Commission published the first horizontal standard under the Cyber Resilience Act and launched the eight-nation EDU-EDIC digital education consortium."
-cover: "/news-media/2026-11-21/nist-tls-1-3-revision-mdl-identity-eu-cra-standard-2026-11-21-editorial.webp"
-coverAlt: "Studio tabletop still life of a faceted clear optical glass cube, an unbranded titanium key blank, and a brass coaxial connector on dark basalt"
+cover: "/news-media/2026-11-21/nist-mdl-smartphone-2026-11-19.jpg"
+coverAlt: "Close-up of a smartphone held in hand displaying a Colorado mobile driver’s license digital credential (Credit: N. Hanacek/NIST)"
 tags: ["Artificial intelligence","Cybersecurity","Technology policy"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Between November 19 and November 20, 2026, transatlantic standards bodies and digital regulators unveiled four foundational frameworks covering cryptographic transport protocols, verifiable digital credentials, product cybersecurity lifecycles, and sovereign educational cloud infrastructure. In the United States, the [NIST Computer Security Resource Center (CSRC)](https://csrc.nist.gov/News/2026/nist-will-revise-tls-guidelines) formally announced a revision of Special Publication 800-52 Rev. 2 governing Transport Layer Security (TLS) implementations, while the National Cybersecurity Center of Excellence (NCCoE) released draft [NIST Special Publication 1800-42 on Mobile Driver's License (mDL) online authentication](https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption). Across the Atlantic, the [European Commission](https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act) published the first horizontal European standard supporting the Cyber Resilience Act (CRA) and joined eight Member States on November 20 to launch the [European Digital Infrastructure Consortium on Education (EDU-EDIC)](https://digital-strategy.ec.europa.eu/en/news/member-states-join-forces-develop-sovereign-digital-infrastructure-education) headquartered in The Hague[^1][^2][^3][^4].
 
-![Studio tabletop still life of a faceted clear optical glass cube, an unbranded titanium key blank, and a brass coaxial connector on dark basalt](/news-media/2026-11-21/nist-tls-1-3-revision-mdl-identity-eu-cra-standard-2026-11-21-editorial.webp)
+![Close-up of a smartphone held in hand displaying a Colorado mobile driver’s license digital credential (Credit: N. Hanacek/NIST)](/news-media/2026-11-21/nist-mdl-smartphone-2026-11-19.jpg)
 
-AI-generated editorial illustration: a faceted clear optical glass cube, an unbranded brushed-titanium geometric key blank, and a solid brass coaxial connector cylinder on honed dark basalt symbolize TLS 1.3 post-quantum cryptographic migration, mobile driver license online authentication, and EU Cyber Resilience Act and EDU-EDIC digital sovereignty standards, not an actual photograph from NIST or the European Commission.
+Close-up of a smartphone displaying a Colorado mobile driver’s license (mDL) digital credential. Credit: N. Hanacek/NIST; source: [NIST news release](https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption), [NIST copyright and public-domain terms](https://www.nist.gov/oism/copyrights).
 
 ## NIST Tightens TLS 1.2 Phase-Out Timeline and Validates Online Mobile Driver License Architecture with Major U.S. Banks
 

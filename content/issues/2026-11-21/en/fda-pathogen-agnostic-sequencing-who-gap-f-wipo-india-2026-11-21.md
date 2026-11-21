@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Source compilation"
 date: "2026-11-21"
 description: "The U.S. Food and Drug Administration Microbiology Devices Panel convened to evaluate pathogen-agnostic sequencing and agile bioinformatics for outbreak response, while the World Health Organization highlighted GAP-f pediatric formulation targets on World Children's Day and WIPO signed the 2027–2029 IP Action Plan with India covering AI analytics and dispute resolution."
-cover: "/news-media/2026-11-21/fda-pathogen-agnostic-sequencing-who-gap-f-wipo-india-2026-11-21-editorial.webp"
-coverAlt: "Studio tabletop still life of a clear glass microfluidic flow-cell slide, two amber glass reagent ampoules, and a brass cylinder on pale travertine stone"
+cover: "/news-media/2026-11-21/wipo-india-action-plan-2026-11-19.jpg"
+coverAlt: "WIPO Director General Daren Tang (right) meets with India’s Minister of Commerce and Industry Piyush Goyal in Visakhapatnam"
 tags: ["Industrial innovation","Public policy","European Union"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 From November 19 to November 20, 2026, regulatory and international innovation authorities introduced three coordinated initiatives spanning infectious-disease diagnostic oversight, pediatric pharmaceutical development, and cross-border intellectual property commercialization. In Silver Spring, Maryland, the [U.S. Food and Drug Administration (FDA) Microbiology Devices Panel of the Medical Devices Advisory Committee](https://www.fda.gov/advisory-committees/advisory-committee-calendar/november-19-2026-microbiology-devices-panel-medical-devices-advisory-committee-meeting-announcement) convened to establish regulatory principles for pathogen-agnostic sequencing and agile bioinformatics systems capable of tracking rapidly mutating pathogens. On November 20, marking World Children's Day, the [World Health Organization (WHO) Global Accelerator for Paediatric Formulations Network (GAP-f)](https://www.who.int/news/item/20-11-2026-better-medicines-for-every-child--gap-f-partners-accelerate-action-on-world-children-s-day) detailed progress under its 2025–2030 Strategic Roadmap, while the [World Intellectual Property Organization (WIPO)](https://www.wipo.int/en/web/director-general/w/daren-tang/news/2026/wipo-and-india-deepen-cooperation-on-ip-and-innovation) announced the signing of the WIPO–India Action Plan for 2027–2029[^1][^2][^3].
 
-![Studio tabletop still life of a clear glass microfluidic flow-cell slide, two amber glass reagent ampoules, and a brass cylinder on pale travertine stone](/news-media/2026-11-21/fda-pathogen-agnostic-sequencing-who-gap-f-wipo-india-2026-11-21-editorial.webp)
+![WIPO Director General Daren Tang (right) meets with India’s Minister of Commerce and Industry Piyush Goyal in Visakhapatnam](/news-media/2026-11-21/wipo-india-action-plan-2026-11-19.jpg)
 
-AI-generated editorial illustration: an unbranded clear glass microfluidic flow-cell slide, two sealed amber borosilicate reagent ampoules, and a turned solid brass seal cylinder on pale travertine stone symbolize pathogen-agnostic sequencing diagnostic regulation, WHO GAP-f pediatric formulation clinical networks, and the WIPO-India 2027–2029 IP Action Plan, not an actual photograph from the FDA, WHO, or WIPO.
+WIPO Director General Daren Tang (right) meets with India’s Minister of Commerce and Industry Piyush Goyal in Visakhapatnam. Photo: Office of Piyush Goyal; source: [WIPO official news release](https://www.wipo.int/en/web/director-general/w/daren-tang/news/2026/wipo-and-india-deepen-cooperation-on-ip-and-innovation), [WIPO terms of use](https://www.wipo.int/tools/en/disclaim.html).
 
 ## FDA Microbiology Devices Panel Evaluates Pathogen-Agnostic Sequencing and Agile Bioinformatics for Outbreak Response
 

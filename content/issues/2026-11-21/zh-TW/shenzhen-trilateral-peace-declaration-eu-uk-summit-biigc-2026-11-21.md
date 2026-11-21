@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "資料整理"
 date: "2026-11-21"
 description: "中國國家主席習近平在深圳主持中俄美元首首次三方會晤並與普丁、川普共同簽署涵蓋聯合國改革、成品油增產穩供、國家官員管轄豁免與防止核戰爭的四點《中俄美元首和平宣言》；歐洲理事會、歐盟委員會與英國首相同期在布魯塞爾舉行第二屆歐英峰會並發表聯合聲明，英愛政府間會議（BIIGC）亦在都柏林發布聯合公報。"
-cover: "/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp"
-coverAlt: "灰色石灰岩平板底座上呈三角形排列的三枚拉絲黃銅圓柱、透明多面體水晶與黑曜石條的靜物攝影"
+cover: "/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg"
+coverAlt: "英愛政府間會議（BIIGC）部長級代表在都柏林法姆利莊園會晤合影（圖源：英國北愛爾蘭事務部 / GOV.UK）"
 tags: ["國際貿易","國際局勢","公共政策"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日至20日，亞太與歐洲多邊外交舞台接連舉行兩場高規格領導人峰會與雙邊政府間機制會議。11月19日，[中華人民共和國司法部](https://www.moj.gov.cn/pub/sfbgw/gwxw/ttxw/202611/t20261119_542064.html)與[駐外使領館](https://tr.china-embassy.gov.cn/zgyw/202611/t20261119_12063234.htm)全文播發《中俄美元首和平宣言》及會晤通稿：中國國家主席習近平在深圳主持中俄美元首首次三方會晤，與俄羅斯總統普丁、美國總統川普共同簽署並發表四點聯合宣言。與此同時，在歐洲方向，[英國北愛爾蘭事務部](https://www.gov.uk/government/news/biigc-joint-communique-november-2026)於11月19日公布在都柏林伊維格大廈（Iveagh House）舉行的英愛政府間會議（BIIGC）聯合公報，而[歐洲理事會](https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/joint-statement-eu-united-kingdom-summit-20-november-2026/)則於11月20日在布魯塞爾發布第二屆歐盟—英國峰會聯合聲明[^1][^2][^3][^4]。
 
-![灰色石灰岩平板底座上呈三角形排列的三枚拉絲黃銅圓柱、透明多面體水晶與黑曜石條的靜物攝影](/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp)
+![英愛政府間會議（BIIGC）部長級代表在都柏林法姆利莊園會晤合影（圖源：英國北愛爾蘭事務部 / GOV.UK）](/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg)
 
-AI生成概念示意圖：灰色磨光石灰岩平板底座上的三枚等邊三角形排列拉絲黃銅圓柱、多面體透明光學水晶與黑色黑曜石長條靜物，象徵中俄美元首深圳會晤發表四點《和平宣言》以及第二屆歐英布魯塞爾峰會聯合聲明與英愛政府間會議（BIIGC）都柏林聯合公報，並非深圳、布魯塞爾或都柏林外交會場現場照片。
+2026年11月19日，英國與愛爾蘭部長級代表在都柏林法姆利莊園出席英愛政府間會議（BIIGC）並發布聯合公報。圖源：[英國北愛爾蘭事務部官方公報（GOV.UK）](https://www.gov.uk/government/news/biigc-joint-communique-november-2026)，依 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授權使用。
 
 ## 中俄美元首深圳歷史性會晤簽署四點《和平宣言》：推進安理會改革、成品油穩供、國家豁免與防核戰對話
 

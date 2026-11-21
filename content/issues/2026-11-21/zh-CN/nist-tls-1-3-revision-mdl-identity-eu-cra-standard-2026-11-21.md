@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "资料整理"
 date: "2026-11-21"
 description: "美国国家标准与技术研究院宣布修订SP 800-52 Rev. 2以推进TLS 1.3与后量子算法并发布移动驾照在线身份验证指南SP 1800-42草案；欧盟委员会同期发布支持《网络韧性法案》的首部欧洲水平安全标准，并联合八个成员国在海牙正式启动欧洲教育数字基础设施联盟（EDU-EDIC）。"
-cover: "/news-media/2026-11-21/nist-tls-1-3-revision-mdl-identity-eu-cra-standard-2026-11-21-editorial.webp"
-coverAlt: "深色磨光玄武岩平板底座上摆放透明光学玻璃立方体、无标钛金属钥匙胚与黄铜连接器的静物摄影"
+cover: "/news-media/2026-11-21/nist-mdl-smartphone-2026-11-19.jpg"
+coverAlt: "手持智能手机屏幕展示科罗拉多州移动驾驶证（mDL）数字身份凭证界面（摄影：N. Hanacek/NIST）"
 tags: ["人工智能","网络安全","科技政策"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日至20日，跨大西洋网络安全与数字基础设施标准机构连续推出四项核心技术规范与多国协作架构。[美国国家标准与技术研究院（NIST）计算机安全资源中心](https://csrc.nist.gov/News/2026/nist-will-revise-tls-guidelines)正式宣布修订《传输层安全（TLS）实现的选择、配置与使用指南》（SP 800-52 Rev. 2），同时由国家网络安全卓越中心（NCCoE）发布[《数字身份——移动驾驶证（mDL）：实现安全与互操作的在线使用》（NIST SP 1800-42）公开征求意见草案](https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption)。在欧洲，[欧盟委员会数字战略司](https://digital-strategy.ec.europa.eu/en/news/first-european-standard-published-support-cyber-resilience-act)公布了支撑《网络韧性法案》（Cyber Resilience Act）落地的首部欧洲水平标准，并于11月20日会同八个成员国正式启动[欧洲教育数字基础设施联盟（EDU-EDIC）](https://digital-strategy.ec.europa.eu/en/news/member-states-join-forces-develop-sovereign-digital-infrastructure-education)，从传输层加密协议、可验证数字凭证、软硬件全生命周期合规到主权教育云全面收紧安全基线[^1][^2][^3][^4]。
 
-![深色磨光玄武岩平板底座上摆放透明光学玻璃立方体、无标钛金属钥匙胚与黄铜连接器的静物摄影](/news-media/2026-11-21/nist-tls-1-3-revision-mdl-identity-eu-cra-standard-2026-11-21-editorial.webp)
+![手持智能手机屏幕展示科罗拉多州移动驾驶证（mDL）数字身份凭证界面（摄影：N. Hanacek/NIST）](/news-media/2026-11-21/nist-mdl-smartphone-2026-11-19.jpg)
 
-AI生成概念示意图：深色磨光玄武岩平板底座上的切面透明光学玻璃立方体、无字拉丝钛金属几何钥匙胚与精密黄铜同轴连接器静物，象征传输层安全（TLS 1.3）后量子密码迁移、移动驾驶证在线身份核验以及欧盟《网络韧性法案》全生命周期安全标准与数字教育主权基建，并非美国国家标准与技术研究院或欧盟委员会现场照片。
+智能手机屏幕展示的科罗拉多州移动驾驶证（mDL）数字凭证界面。摄影：N. Hanacek/NIST；图源：[NIST 官方新闻公报](https://www.nist.gov/news-events/news/2026/11/nist-project-aims-accelerate-mobile-drivers-license-adoption)，[美国联邦政府公有领域作品与版权说明](https://www.nist.gov/oism/copyrights)。
 
 ## NIST收紧TLS 1.2淘汰时间表并联合美五大银行验证移动驾照在线核验架构
 

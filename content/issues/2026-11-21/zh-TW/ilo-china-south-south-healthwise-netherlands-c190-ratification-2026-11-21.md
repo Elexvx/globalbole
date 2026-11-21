@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "資料整理"
 date: "2026-11-21"
 description: "國際勞工組織（ILO）與中國人力資源和社會保障部在日內瓦召開第十二屆合作聯合委員會會議，聚焦人工智慧與平台經濟挑戰並銜接2027年中國金磚主席國議程；ILO同期總結HealthWISE工具在華十餘年覆蓋六省區逾1200名醫務人員的成效，並通報荷蘭成為全球第58個、歐盟第17個批准第190號《暴力與騷擾公約》的成員國。"
-cover: "/news-media/2026-11-21/ilo-china-south-south-healthwise-netherlands-c190-ratification-2026-11-21-editorial.webp"
-coverAlt: "深色胡桃木平板底座上擺放無標不鏽鋼聽診器胸件、兩枚青銅交扣圓環與磨砂玻璃磚的靜物攝影"
+cover: "/news-media/2026-11-21/ilo-china-joint-committee-geneva-2026-11-20.jpg"
+coverAlt: "國際勞工組織總幹事吉爾伯特·洪博（左）與中國人力資源和社會保障部副部長顏清輝在日內瓦第十二屆合作聯委會上握手（© ILO）"
 tags: ["勞動力市場","就業","經濟數據"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日至20日，國際勞工組織（ILO）圍繞全球南方技能合作、醫療衛生工作者職業安全以及職場反暴力公約批約接連發布三項重要官方通報。11月20日，[國際勞工組織與中國人力資源和社會保障部在日內瓦舉行第十二屆合作聯合委員會會議](https://www.ilo.org/resource/news/ilo-and-china-reaffirm-commitment-south-south-cooperation-decent-work-and)，全面回顧2021年上一屆聯委會以來的亞太技能與社保合作成果並規劃面向人工智慧與平台經濟的南南合作新框架。此前一日，[國際勞工組織專題公報](https://www.ilo.org/resource/news/ilo-healthwise-tool-supports-decent-work-health-workers-china)系統總結了ILO與世衛組織聯合開發的HealthWISE工具在華推廣十餘年來累計舉辦12期培訓、覆蓋逾1,200名醫務人員的實踐經驗，並宣布[荷蘭正式交存2019年《暴力與騷擾公約》（第190號）批准書](https://www.ilo.org/resource/news/netherlands-ratifies-ilo-convention-violence-and-harassment-world-work)[^1][^2][^3]。
 
-![深色胡桃木平板底座上擺放無標不鏽鋼聽診器胸件、兩枚青銅交扣圓環與磨砂玻璃磚的靜物攝影](/news-media/2026-11-21/ilo-china-south-south-healthwise-netherlands-c190-ratification-2026-11-21-editorial.webp)
+![國際勞工組織總幹事吉爾伯特·洪博（左）與中國人力資源和社會保障部副部長顏清輝在日內瓦第十二屆合作聯委會上握手（© ILO）](/news-media/2026-11-21/ilo-china-joint-committee-geneva-2026-11-20.jpg)
 
-AI生成概念示意圖：深色胡桃木平板底座上的無標拉絲不鏽鋼聽診器胸件、兩枚交扣緞面青銅圓環與磨砂玻璃方磚靜物，象徵國際勞工組織與中國人力資源和社會保障部第十二屆合作聯委會南南合作、中國醫療衛生機構HealthWISE職業安全衛生十年推廣以及荷蘭批准第190號《暴力與騷擾公約》，並非日內瓦或南寧會議現場照片。
+2026年11月20日，國際勞工組織（ILO）總幹事吉爾伯特·洪博（左）與中國人力資源和社會保障部副部長顏清輝在日內瓦出席第十二屆合作聯合委員會會議時握手。攝影：© ILO；圖源：[ILO 官方新聞公報](https://www.ilo.org/resource/news/ilo-and-china-reaffirm-commitment-south-south-cooperation-decent-work-and)，[ILO 版權與許可說明](https://www.ilo.org/rights-and-permissions)。
 
 ## ILO與中國在日內瓦召開第12屆合作聯委會，結合HealthWISE在華十年經驗拓展數位與平台經濟南南合作
 

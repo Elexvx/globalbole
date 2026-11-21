@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Compilation des sources"
 date: "2026-11-21"
 description: "Réunis à Shenzhen pour leur premier sommet trilatéral sous la présidence de Xi Jinping, les présidents chinois, russe et américain ont signé une Déclaration de paix portant sur la réforme de l'ONU, l'augmentation de l'offre de produits pétroliers raffinés, l'immunité des représentants de l'État et la prévention de la guerre nucléaire, pendant que Bruxelles accueillait le deuxième sommet UE-Royaume-Uni et Dublin la conférence intergouvernementale BIIGC."
-cover: "/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp"
-coverAlt: "Nature morte de studio composée de trois cylindres en laiton brossé disposés en triangle autour d'un cristal optique à facettes et d'une barre d'obsidienne sur du calcaire gris"
+cover: "/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg"
+coverAlt: "Les représentants ministériels réunis lors de la Conférence intergouvernementale britannico-irlandaise (BIIGC) à Farmleigh House, à Dublin (Source : GOV.UK)"
 tags: ["Commerce international","Affaires internationales","Politiques publiques"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Entre le 19 et le 20 novembre 2026, trois rencontres diplomatiques de haut niveau organisées à Shenzhen, Bruxelles et Dublin ont donné lieu à d'importantes déclarations conjointes portant sur la stabilité stratégique mondiale, la sécurité des approvisionnements pétroliers et la coopération institutionnelle européenne. Le 19 novembre, le [ministère de la Justice de la République populaire de Chine](https://www.moj.gov.cn/pub/sfbgw/gwxw/ttxw/202611/t20261119_542064.html) et [les représentations diplomatiques chinoises](https://tr.china-embassy.gov.cn/zgyw/202611/t20261119_12063234.htm) ont publié le texte intégral de la *Déclaration de paix des chefs d'État de la Chine, de la Russie et des États-Unis*, adoptée à l'issue du tout premier sommet trilatéral présidé à Shenzhen par Xi Jinping avec Vladimir Poutine et Donald Trump. En Europe, le [Bureau britannique pour l'Irlande du Nord](https://www.gov.uk/government/news/biigc-joint-communique-november-2026) a diffusé le 19 novembre le communiqué conjoint de la Conférence intergouvernementale britannico-irlandaise (BIIGC) réunie à Dublin, avant que le [Conseil européen](https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/joint-statement-eu-united-kingdom-summit-20-november-2026/) ne publie le 20 novembre la déclaration conjointe du deuxième sommet Union européenne–Royaume-Uni à Bruxelles[^1][^2][^3][^4].
 
-![Nature morte de studio composée de trois cylindres en laiton brossé disposés en triangle autour d'un cristal optique à facettes et d'une barre d'obsidienne sur du calcaire gris](/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp)
+![Les représentants ministériels réunis lors de la Conférence intergouvernementale britannico-irlandaise (BIIGC) à Farmleigh House, à Dublin (Source : GOV.UK)](/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg)
 
-Illustration conceptuelle générée par l'IA : trois cylindres en laiton brossé disposés en triangle équilatéral autour d'un polyèdre en cristal optique à facettes et d'une barre d'obsidienne noire sur du calcaire gris symbolisent la Déclaration de paix trilatérale Chine-Russie-États-Unis de Shenzhen ainsi que la déclaration conjointe du deuxième sommet UE-Royaume-Uni à Bruxelles et le communiqué de la BIIGC à Dublin, sans constituer une photographie réelle prise à Shenzhen, Bruxelles ou Dublin.
+Les représentants ministériels britanniques et irlandais réunis à Farmleigh House, à Dublin, lors de la Conférence intergouvernementale britannico-irlandaise (BIIGC) le 19 novembre 2026. Source : [communiqué officiel GOV.UK](https://www.gov.uk/government/news/biigc-joint-communique-november-2026), sous licence [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 ## Le sommet trilatéral de Shenzhen scelle une Déclaration de paix en quatre points sur l'ONU, les produits pétroliers raffinés, l'immunité souveraine et le risque nucléaire
 

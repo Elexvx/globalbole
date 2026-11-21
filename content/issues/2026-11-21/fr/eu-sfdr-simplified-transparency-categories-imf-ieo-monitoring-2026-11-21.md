@@ -10,7 +10,7 @@ authorRole: "Compilation des sources"
 date: "2026-11-21"
 description: "Le Conseil de l'Union européenne et le Parlement européen ont conclu un accord provisoire réformant le règlement SFDR autour de trois catégories de produits financiers soumis à un seuil minimal d'investissement de 70 %, pendant que le Conseil d'administration du FMI validait son 16e rapport de suivi des plans de mise en œuvre des recommandations du Bureau indépendant d'évaluation."
 cover: "/news-media/2026-11-21/eu-sfdr-simplified-transparency-categories-imf-ieo-monitoring-2026-11-21-editorial.webp"
-coverAlt: "Nature morte de studio composée de trois blocs gradués en laiton brossé, d'un prisme en verre transparent et d'un cylindre en jadéite vert foncé sur du marbre blanc"
+coverAlt: "Illustration conceptuelle générée par l'IA : représentation conceptuelle des catégories de produits financiers durables et du suivi de gouvernance du FMI, et non photographie d'actualité."
 tags: ["Données économiques","Innovation industrielle","Politiques publiques"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Le 19 novembre 2026, les colégislateurs européens et le Fonds monétaire international ont annoncé deux réformes majeures visant à clarifier la transparence des produits financiers durables et à renforcer la redevabilité des politiques macrofinancière multilatérales. À Bruxelles, le [Conseil de l'Union européenne](https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/sustainability-council-and-parliament-strike-deal-on-simpler-transparency-rules-for-financial-product/) a conclu un accord politique provisoire avec le Parlement européen pour refondre le règlement sur la publication d'informations en matière de durabilité dans le secteur des services financiers (SFDR), en vigueur depuis mars 2021, autour de trois catégories soumises à un seuil minimal d'investissement de 70 %. Le même jour à Washington, le [Conseil d'administration du Fonds monétaire international (FMI)](https://www.imf.org/en/news/articles/2026/11/19/pr26372-imf-concl-16th-periodic-monitoring-rep-stat-mgmt-implements-plans-board-endorsed-ieo-recs) a publié le communiqué PR 26/372 clôturant le 16e rapport périodique de suivi (PMR) des plans de mise en œuvre des recommandations du Bureau indépendant d'évaluation (IEO)[^1][^2].
 
-![Nature morte de studio composée de trois blocs gradués en laiton brossé, d'un prisme en verre transparent et d'un cylindre en jadéite vert foncé sur du marbre blanc](/news-media/2026-11-21/eu-sfdr-simplified-transparency-categories-imf-ieo-monitoring-2026-11-21-editorial.webp)
+![Illustration conceptuelle générée par l'IA : représentation conceptuelle des catégories de produits financiers durables et du suivi de gouvernance du FMI, et non photographie d'actualité.](/news-media/2026-11-21/eu-sfdr-simplified-transparency-categories-imf-ieo-monitoring-2026-11-21-editorial.webp)
 
-Illustration conceptuelle générée par l'IA : trois blocs rectangulaires gradués en laiton brossé, un prisme triangulaire en verre optique et un cylindre en jadéite vert foncé sur du marbre blanc veiné symbolisent la réforme européenne du règlement SFDR instaurant trois catégories de produits financiers durables au seuil de 70 % ainsi que le 16e rapport de suivi du FMI sur les recommandations de son Bureau indépendant d'évaluation, sans constituer une photographie réelle du Conseil de l'UE ou du FMI.
+Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de la réforme européenne des trois catégories du règlement SFDR et du suivi de gouvernance du FMI, sans constituer une photographie réelle du Conseil de l'UE ou du FMI.
 
 ## La réforme européenne du règlement SFDR crée trois catégories (« durable », « transition », « fondamentaux ESG ») et encadre strictement les sociétés fossiles
 

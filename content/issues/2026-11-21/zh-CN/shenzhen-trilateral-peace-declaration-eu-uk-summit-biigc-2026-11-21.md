@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "资料整理"
 date: "2026-11-21"
 description: "中国国家主席习近平在深圳主持中俄美元首首次三方会晤并与普京、特朗普共同签署涵盖联合国改革、成品油增产稳供、国家官员管辖豁免与防止核战争的四点《中俄美元首和平宣言》；欧洲理事会、欧盟委员会与英国首相同期在布鲁塞尔举行第二届欧英峰会并发表联合声明，英爱政府间会议（BIIGC）亦在都柏林发布联合公报。"
-cover: "/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp"
-coverAlt: "灰色石灰岩平板底座上呈三角形排列的三枚拉丝黄铜圆柱、透明多面体水晶与黑曜石条的静物摄影"
+cover: "/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg"
+coverAlt: "英爱政府间会议（BIIGC）部长级代表在都柏林法姆利庄园会晤合影（图源：英国北爱尔兰事务部 / GOV.UK）"
 tags: ["国际贸易","国际局势","公共政策"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日至20日，亚太与欧洲多边外交舞台接连举行两场高规格领导人峰会与双边政府间机制会议。11月19日，[中华人民共和国司法部](https://www.moj.gov.cn/pub/sfbgw/gwxw/ttxw/202611/t20261119_542064.html)与[驻外使领馆](https://tr.china-embassy.gov.cn/zgyw/202611/t20261119_12063234.htm)全文播发《中俄美元首和平宣言》及会晤通稿：中国国家主席习近平在深圳主持中俄美元首首次三方会晤，与俄罗斯总统普京、美国总统特朗普共同签署并发表四点联合宣言。与此同时，在欧洲方向，[英国北爱尔兰事务部](https://www.gov.uk/government/news/biigc-joint-communique-november-2026)于11月19日公布在都柏林伊维格大厦（Iveagh House）举行的英爱政府间会议（BIIGC）联合公报，而[欧洲理事会](https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/joint-statement-eu-united-kingdom-summit-20-november-2026/)则于11月20日在布鲁塞尔发布第二届欧盟—英国峰会联合声明[^1][^2][^3][^4]。
 
-![灰色石灰岩平板底座上呈三角形排列的三枚拉丝黄铜圆柱、透明多面体水晶与黑曜石条的静物摄影](/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp)
+![英爱政府间会议（BIIGC）部长级代表在都柏林法姆利庄园会晤合影（图源：英国北爱尔兰事务部 / GOV.UK）](/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg)
 
-AI生成概念示意图：灰色磨光石灰岩平板底座上的三枚等边三角形排列拉丝黄铜圆柱、多面体透明光学水晶与黑色黑曜石长条静物，象征中俄美元首深圳会晤发表四点《和平宣言》以及第二届欧英布鲁塞尔峰会联合声明与英爱政府间会议（BIIGC）都柏林联合公报，并非深圳、布鲁塞尔或都柏林外交会场现场照片。
+2026年11月19日，英国与爱尔兰部长级代表在都柏林法姆利庄园出席英爱政府间会议（BIIGC）并发布联合公报。图源：[英国北爱尔兰事务部官方公报（GOV.UK）](https://www.gov.uk/government/news/biigc-joint-communique-november-2026)，依 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授权使用。
 
 ## 中俄美元首深圳历史性会晤签署四点《和平宣言》：推进安理会改革、成品油稳供、国家豁免与防核战对话
 

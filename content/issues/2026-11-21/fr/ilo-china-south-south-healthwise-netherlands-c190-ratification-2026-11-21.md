@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Compilation des sources"
 date: "2026-11-21"
 description: "L'Organisation internationale du Travail et le ministère chinois des Ressources humaines et de la Sécurité sociale ont tenu à Genève leur 12e Comité conjoint axé sur l'IA, l'économie des plateformes et la présidence chinoise des BRICS en 2027, pendant que l'OIT saluait dix ans de déploiement de l'outil HealthWISE dans les hôpitaux chinois et la ratification par les Pays-Bas de la convention n° 190."
-cover: "/news-media/2026-11-21/ilo-china-south-south-healthwise-netherlands-c190-ratification-2026-11-21-editorial.webp"
-coverAlt: "Nature morte de studio composée d'un pavillon de stéthoscope en acier brossé sans marquage, de deux anneaux entrelacés en bronze et d'un bloc en verre dépoli sur du noyer foncé"
+cover: "/news-media/2026-11-21/ilo-china-joint-committee-geneva-2026-11-20.jpg"
+coverAlt: "Le Directeur général de l’OIT Gilbert F. Houngbo (à gauche) serre la main du vice-ministre chinois des Ressources humaines et de la Sécurité sociale Yan Qinghui à Genève (© OIT)"
 tags: ["Marché du travail","Emploi","Données économiques"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Du 19 au 20 novembre 2026, l'Organisation internationale du Travail (OIT) a publié trois communications officielles consacrées à la coopération Sud-Sud en matière d'emploi, à la santé et à la sécurité des personnels soignants ainsi qu'à la lutte contre la violence au travail. Réunis à Genève le 20 novembre, l'[OIT et le ministère chinois des Ressources humaines et de la Sécurité sociale (MOHRSS)](https://www.ilo.org/resource/news/ilo-and-china-reaffirm-commitment-south-south-cooperation-decent-work-and) ont tenu la 12e réunion du Comité conjoint de coopération OIT–Chine afin d'évaluer cinq années de programmes en Asie-Pacifique et d'encadrer les transformations liées à l'intelligence artificielle et à l'économie des plateformes. La veille, l'agence onusienne avait dressé le bilan de [plus d'une décennie d'application de l'outil conjoint OIT–OMS HealthWISE dans les hôpitaux chinois](https://www.ilo.org/resource/news/ilo-healthwise-tool-supports-decent-work-health-workers-china) et annoncé que [les Pays-Bas ont ratifié la convention (n° 190) sur la violence et le harcèlement, 2019](https://www.ilo.org/resource/news/netherlands-ratifies-ilo-convention-violence-and-harassment-world-work)[^1][^2][^3].
 
-![Nature morte de studio composée d'un pavillon de stéthoscope en acier brossé sans marquage, de deux anneaux entrelacés en bronze et d'un bloc en verre dépoli sur du noyer foncé](/news-media/2026-11-21/ilo-china-south-south-healthwise-netherlands-c190-ratification-2026-11-21-editorial.webp)
+![Le Directeur général de l’OIT Gilbert F. Houngbo (à gauche) serre la main du vice-ministre chinois des Ressources humaines et de la Sécurité sociale Yan Qinghui à Genève (© OIT)](/news-media/2026-11-21/ilo-china-joint-committee-geneva-2026-11-20.jpg)
 
-Illustration conceptuelle générée par l'IA : un pavillon de stéthoscope en acier inoxydable brossé sans marquage, deux anneaux entrelacés en bronze satiné et un bloc rectangulaire en verre dépoli sur du noyer foncé symbolisent la 12e réunion du Comité conjoint OIT-Chine sur la coopération Sud-Sud, dix ans de déploiement de l'outil de santé au travail HealthWISE dans les hôpitaux chinois et la ratification par les Pays-Bas de la convention n° 190 de l'OIT, sans constituer une photographie réelle prise à Genève ou à Nanning.
+Le Directeur général de l’OIT Gilbert F. Houngbo (à gauche) et le vice-ministre chinois des Ressources humaines et de la Sécurité sociale Yan Qinghui lors de la 12e réunion du Comité conjoint OIT-Chine à Genève, le 20 novembre 2026. Crédit : © OIT ; source : [communiqué officiel de l’OIT](https://www.ilo.org/resource/news/ilo-and-china-reaffirm-commitment-south-south-cooperation-decent-work-and), [droits et autorisations de l’OIT](https://www.ilo.org/rights-and-permissions).
 
 ## Le 12e Comité conjoint OIT-Chine articule coopération Sud-Sud sur l'IA et le travail de plateforme avec dix ans de prévention hospitalière HealthWISE
 

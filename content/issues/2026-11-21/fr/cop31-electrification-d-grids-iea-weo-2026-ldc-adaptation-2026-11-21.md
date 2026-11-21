@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Compilation des sources"
 date: "2026-11-21"
 description: "À la COP31 d'Antalya, l'IRENA a présenté le paquet d'électrification réunissant plus de 150 pays, 37 villes et 156 milliards de dollars d'engagements annuels des compagnies électriques ainsi que l'initiative D-GRIDs, pendant que l'Agence internationale de l'énergie modélisait dans son World Energy Outlook 2026 la contraction des flux pétroliers d'Ormuz et que la CCNUCC célébrait 25 ans de soutien à l'adaptation des pays les moins avancés."
-cover: "/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp"
-coverAlt: "Nature morte de studio composée d'une bobine de conducteur en cuivre tressé, d'un isolateur en porcelaine blanche et d'un bloc transparent sur de l'ardoise anthracite"
+cover: "/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg"
+coverAlt: "Panneaux photovoltaïques, éoliennes et pylône de transport d’électricité à haute tension (Source : IRENA)"
 tags: ["Énergies renouvelables","Réseau électrique","Sécurité énergétique"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Entre le 19 et le 20 novembre 2026, les négociateurs réunis à la COP31 d'Antalya et l'Agence internationale de l'énergie (AIE) à Paris ont publié une série d'engagements financiers et de projections stratégiques redéfinissant l'investissement dans les réseaux électriques, la sécurité des corridors pétroliers et le financement de l'adaptation climatique. L'[Agence internationale pour les énergies renouvelables (IRENA)](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification) a dévoilé le paquet de livraison pour l'électrification (Electrification Delivery Package) fédérant plus de 150 pays et l'Union européenne, 37 métropoles et plus de 260 entreprises. Le même jour, l'[Agence internationale de l'énergie (AIE)](https://www.iea.org/news/as-an-unprecedented-shock-reshapes-the-energy-world-its-duration-will-determine-the-scale-of-the-change) a publié son rapport annuel *World Energy Outlook 2026 (WEO-2026)* consacré aux répercussions du blocage du détroit d'Ormuz, avant que le [secrétariat de la CCNUCC (UNFCCC)](https://unfccc.int/zh/node/665826) ne célèbre le 20 novembre le 25e anniversaire du programme d'adaptation des pays les moins avancés (PMA)[^1][^2][^3].
 
-![Nature morte de studio composée d'une bobine de conducteur en cuivre tressé, d'un isolateur en porcelaine blanche et d'un bloc transparent sur de l'ardoise anthracite](/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp)
+![Panneaux photovoltaïques, éoliennes et pylône de transport d’électricité à haute tension (Source : IRENA)](/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg)
 
-Illustration conceptuelle générée par l'IA : une bobine de conducteur haute tension en cuivre tressé nu, un isolateur à ailettes en porcelaine blanche émaillée et un cube massif transparent sur une dalle d'ardoise anthracite symbolisent le paquet d'électrification de la COP31 et l'initiative D-GRIDs de l'IRENA, les scénarios du World Energy Outlook 2026 de l'AIE ainsi que les 25 ans de soutien à l'adaptation des pays les moins avancés de la CCNUCC, sans constituer une photographie réelle d'Antalya ou de Paris.
+Champs photovoltaïques, éoliennes et ligne de transport à haute tension illustrant le communiqué de l’IRENA sur le paquet d’électrification de la COP31. Source : [communiqué officiel de l’IRENA](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification), [conditions d’utilisation de l’IRENA](https://www.irena.org/Terms-and-conditions).
 
 ## Le paquet d'électrification de la COP31 mobilise 156 milliards de dollars par an auprès des opérateurs de réseaux vers la cible de 10 000 milliards d'ici 2035
 

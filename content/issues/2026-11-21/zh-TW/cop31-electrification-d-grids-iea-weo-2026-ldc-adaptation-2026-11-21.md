@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "資料整理"
 date: "2026-11-21"
 description: "國際可再生能源署在安塔利亞COP31大會發布涵蓋逾150個國家和歐盟的電氣化交付方案及D-GRIDs配電網倡議，淨零公用事業聯盟承諾年投1560億美元；國際能源署《2026年世界能源展望》評估荷姆茲海峽長期受阻將令2035年海峽石油流量降至日均200萬桶以下，《聯合國氣候變化框架公約》秘書處同期紀念最不發達國家氣候適應支持機制建立25周年。"
-cover: "/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp"
-coverAlt: "深炭色板岩平板底座上擺放紫銅高壓編織線圈、白色瓷絕緣子與透明方塊的靜物攝影"
+cover: "/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg"
+coverAlt: "太陽光電陣列、風力發電機組與高壓輸電鐵塔併網運行的清潔電力基礎設施景觀（圖源：IRENA）"
 tags: ["新能源","電網","能源安全"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日至20日，在土耳其安塔利亞舉行的《聯合國氣候變化框架公約》第三十一屆締約方大會（COP31）與巴黎能源智庫密集發布決定全球電力系統投資與氣候韌性走向的核心數據。[國際可再生能源署（IRENA）發布的COP31電氣化公報](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification)宣布推出全球氣候行動議程《電氣化交付方案》，匯聚逾150個國家及歐盟、37座城市與260餘家跨國企業。同日，[國際能源署（IEA）正式發布旗艦報告《2026年世界能源展望》（WEO-2026）](https://www.iea.org/news/as-an-unprecedented-shock-reshapes-the-energy-world-its-duration-will-determine-the-scale-of-the-change)，量化中東衝突與荷姆茲海峽航運受阻對全球油氣與電力份額的結構性重塑；11月20日，[《聯合國氣候變化框架公約》秘書處（UNFCCC）](https://unfccc.int/zh/node/665826)在COP31高級別活動上隆重紀念最不發達國家（LDCs）適應工作方案、專家組（LEG）與專項基金（LDCF）設立25周年[^1][^2][^3]。
 
-![深炭色板岩平板底座上擺放紫銅高壓編織線圈、白色瓷絕緣子與透明方塊的靜物攝影](/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp)
+![太陽光電陣列、風力發電機組與高壓輸電鐵塔併網運行的清潔電力基礎設施景觀（圖源：IRENA）](/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg)
 
-AI生成概念示意圖：深炭色板岩平板底座上的裸紫銅編織高壓導體線圈、白色上釉瓷質傘裙絕緣子與透明實心壓克力方體靜物，象徵安塔利亞COP31全球電氣化交付方案與IRENA「35-by-35」十兆美元電網投資倡議、國際能源署《2026年世界能源展望》荷姆茲海峽流量情景及聯合國最不發達國家氣候適應支持25周年機制，並非COP31或能源機構現場照片。
+國際可再生能源署（IRENA）COP31 全球電氣化交付方案新聞公報配圖：太陽光電陣列、風力發電與高壓輸電網絡協同運行。圖源：[IRENA 官方新聞公報](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification)，[IRENA 使用條款說明](https://www.irena.org/Terms-and-conditions)。
 
 ## COP31電氣化交付方案撬動年均1560億美元公用事業電網投入與「35-by-35」十兆美元配網目標
 

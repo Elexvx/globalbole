@@ -10,7 +10,7 @@ authorRole: "資料整理"
 date: "2026-11-21"
 description: "歐盟理事會與歐洲議會就修訂《可持續金融揭露條例》（SFDR）達成臨時政治協議，確立「可持續」、「轉型」與「ESG基礎」三類70%最低投資門檻產品並收緊化石燃料企業准入；國際貨幣基金組織執董會同期審結第16期管理層落實計畫監測報告，行動結項率升至58%並首次啟用「執行滑坡框架」。"
 cover: "/news-media/2026-11-21/eu-sfdr-simplified-transparency-categories-imf-ieo-monitoring-2026-11-21-editorial.webp"
-coverAlt: "白色紋理大理石平板底座上擺放三塊遞進拉絲黃銅塊、透明玻璃三稜鏡與深綠玉石圓柱的靜物攝影"
+coverAlt: "AI生成概念示意圖：可持續金融產品分類規則與國際金融機構治理監測的概念畫面，並非新聞現場照片。"
 tags: ["經濟數據","產業創新","公共政策"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日，歐洲資本市場監管機構與多邊國際金融機構同步收緊可持續資產揭露規則與政策問責機制。[歐盟理事會發布的官方新聞公報](https://www.consilium.europa.eu/en/press/press-releases/2026/11/19/sustainability-council-and-parliament-strike-deal-on-simpler-transparency-rules-for-financial-product/)宣布，歐盟理事會輪值主席國與歐洲議會談判代表已就修訂自2021年3月生效的《可持續金融揭露條例》（SFDR）達成臨時協議，以全新的三檔產品分類體系取代複雜的舊版揭露規則。同日，[國際貨幣基金組織（IMF）發布第26/372號新聞公報](https://www.imf.org/en/news/articles/2026/11/19/pr26372-imf-concl-16th-periodic-monitoring-rep-stat-mgmt-implements-plans-board-endorsed-ieo-recs)，通報執董會完成對響應獨立評估辦公室（IEO）建議的管理層落實計畫（MIPs）第16期定期監測報告審查，以58%的年度結項率創下近八個周期以來的顯著高位[^1][^2]。
 
-![白色紋理大理石平板底座上擺放三塊遞進拉絲黃銅塊、透明玻璃三稜鏡與深綠玉石圓柱的靜物攝影](/news-media/2026-11-21/eu-sfdr-simplified-transparency-categories-imf-ieo-monitoring-2026-11-21-editorial.webp)
+![AI生成概念示意圖：可持續金融產品分類規則與國際金融機構治理監測的概念畫面，並非新聞現場照片。](/news-media/2026-11-21/eu-sfdr-simplified-transparency-categories-imf-ieo-monitoring-2026-11-21-editorial.webp)
 
-AI生成概念示意圖：灰白紋理大理石平板底座上的三塊遞進高度拉絲黃銅方柱、透明光學玻璃三稜鏡與深翠綠色軟玉圓柱靜物，象徵歐盟《可持續金融揭露條例》（SFDR）三檔70%門檻金融產品分類改革以及國際貨幣基金組織（IMF）管理層落實獨立評估辦公室建議的第16期監測報告，並非歐盟理事會或國際貨幣基金組織現場照片。
+AI生成概念示意圖：用於說明歐盟《可持續金融揭露條例》（SFDR）三檔產品分類改革與國際貨幣基金組織治理落實監測主題，並非歐盟理事會或國際貨幣基金組織現場照片。
 
 ## 歐盟SFDR新規確立「可持續、轉型、ESG基礎」三檔70%持倉紅線並限制未分類基金使用ESG命名
 

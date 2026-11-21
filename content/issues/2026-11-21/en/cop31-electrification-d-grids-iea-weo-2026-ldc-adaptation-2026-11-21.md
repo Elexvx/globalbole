@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Source compilation"
 date: "2026-11-21"
 description: "At COP31 in Antalya, IRENA presented the Global Electrification Delivery Package backed by over 150 countries, 37 cities, and $156 billion in annual utility commitments alongside the D-GRIDs initiative, while the IEA World Energy Outlook 2026 modeled Strait of Hormuz oil flow contractions and the UNFCCC marked 25 years of Least Developed Countries adaptation support."
-cover: "/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp"
-coverAlt: "Studio tabletop still life of a braided bare copper conductor coil, a white porcelain insulator bell, and a clear solid block on dark charcoal slate"
+cover: "/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg"
+coverAlt: "Solar photovoltaic arrays, wind turbines, and high-voltage power transmission towers operating together (Source: IRENA)"
 tags: ["Renewable energy","Power grid","Energy security"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Between November 19 and November 20, 2026, multilateral energy agencies and climate negotiators at COP31 in Antalya released landmark capital commitments and scenario assessments reshaping global power grids, fossil-fuel trade routes, and climate adaptation finance. The [International Renewable Energy Agency (IRENA)](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification) unveiled the COP31 Global Climate Action Agenda Electrification Delivery Package uniting more than 150 countries and the European Union, 37 cities, and over 260 corporations. On the same day, the [International Energy Agency (IEA)](https://www.iea.org/news/as-an-unprecedented-shock-reshapes-the-energy-world-its-duration-will-determine-the-scale-of-the-change) launched its flagship *World Energy Outlook 2026 (WEO-2026)* evaluating how prolonged Strait of Hormuz disruptions accelerate electrification, while on November 20 the [UNFCCC secretariat](https://unfccc.int/zh/node/665826) commemorated 25 years of the Least Developed Countries (LDCs) adaptation framework[^1][^2][^3].
 
-![Studio tabletop still life of a braided bare copper conductor coil, a white porcelain insulator bell, and a clear solid block on dark charcoal slate](/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp)
+![Solar photovoltaic arrays, wind turbines, and high-voltage power transmission towers operating together (Source: IRENA)](/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg)
 
-AI-generated editorial illustration: a braided bare copper high-voltage conductor coil, a glazed white porcelain ribbed insulator bell, and a clear solid acrylic block on dark charcoal slate symbolize the COP31 Global Electrification Delivery Package and IRENA D-GRIDs initiative, the IEA World Energy Outlook 2026 scenarios, and 25 years of UNFCCC Least Developed Countries adaptation support, not an actual photograph from Antalya or Paris.
+Solar arrays, wind turbines, and high-voltage transmission infrastructure accompanying IRENA’s COP31 Global Electrification Delivery Package release. Source: [IRENA official press release](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification), [IRENA terms and conditions](https://www.irena.org/Terms-and-conditions).
 
 ## COP31 Electrification Delivery Package Mobilizes $156 Billion in Annual Utility Investments Toward $10 Trillion 2035 Grid Goal
 

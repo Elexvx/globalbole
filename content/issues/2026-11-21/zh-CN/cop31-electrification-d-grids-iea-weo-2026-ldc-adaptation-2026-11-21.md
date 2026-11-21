@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "资料整理"
 date: "2026-11-21"
 description: "国际可再生能源署在安塔利亚COP31大会发布涵盖逾150个国家和欧盟的电气化交付方案及D-GRIDs配电网倡议，净零公用事业联盟承诺年投1560亿美元；国际能源署《2026年世界能源展望》评估霍尔木兹海峡长期受阻将令2035年海峡石油流量降至日均200万桶以下，《联合国气候变化框架公约》秘书处同期纪念最不发达国家气候适应支持机制建立25周年。"
-cover: "/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp"
-coverAlt: "深炭色板岩平板底座上摆放紫铜高压编织线圈、白色瓷绝缘子与透明方块的静物摄影"
+cover: "/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg"
+coverAlt: "光伏阵列、风力发电机组与高压输电铁塔并网运行的清洁电力基础设施景观（图源：IRENA）"
 tags: ["新能源","电网","能源安全"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 2026年11月19日至20日，在土耳其安塔利亚举行的《联合国气候变化框架公约》第三十一届缔约方大会（COP31）与巴黎能源智库密集发布决定全球电力系统投资与气候韧性走向的核心数据。[国际可再生能源署（IRENA）发布的COP31电气化公报](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification)宣布推出全球气候行动议程《电气化交付方案》，汇聚逾150个国家及欧盟、37座城市与260余家跨国企业。同日，[国际能源署（IEA）正式发布旗舰报告《2026年世界能源展望》（WEO-2026）](https://www.iea.org/news/as-an-unprecedented-shock-reshapes-the-energy-world-its-duration-will-determine-the-scale-of-the-change)，量化中东冲突与霍尔木兹海峡航运受阻对全球油气与电力份额的结构性重塑；11月20日，[《联合国气候变化框架公约》秘书处（UNFCCC）](https://unfccc.int/zh/node/665826)在COP31高级别活动上隆重纪念最不发达国家（LDCs）适应工作方案、专家组（LEG）与专项基金（LDCF）设立25周年[^1][^2][^3]。
 
-![深炭色板岩平板底座上摆放紫铜高压编织线圈、白色瓷绝缘子与透明方块的静物摄影](/news-media/2026-11-21/cop31-electrification-d-grids-iea-weo-2026-ldc-adaptation-2026-11-21-editorial.webp)
+![光伏阵列、风力发电机组与高压输电铁塔并网运行的清洁电力基础设施景观（图源：IRENA）](/news-media/2026-11-21/irena-cop31-electrification-grids-2026-11-19.jpg)
 
-AI生成概念示意图：深炭色板岩平板底座上的裸紫铜编织高压导体线圈、白色上釉瓷质伞裙绝缘子与透明实心亚克力方体静物，象征安塔利亚COP31全球电气化交付方案与IRENA“35-by-35”十万亿美元电网投资倡议、国际能源署《2026年世界能源展望》霍尔木兹海峡流量情景及联合国最不发达国家气候适应支持25周年机制，并非COP31或能源机构现场照片。
+国际可再生能源署（IRENA）COP31 全球电气化交付方案新闻公报配图：光伏阵列、风力发电与高压输电网络协同运行。图源：[IRENA 官方新闻公报](https://www.irena.org/News/pressreleases/2026/Nov/COP31-Businesses-governments-investors-cities-and-initiatives-rally-behind-electrification)，[IRENA 使用条款说明](https://www.irena.org/Terms-and-conditions)。
 
 ## COP31电气化交付方案撬动年均1560亿美元公用事业电网投入与“35-by-35”十万亿美元配网目标
 

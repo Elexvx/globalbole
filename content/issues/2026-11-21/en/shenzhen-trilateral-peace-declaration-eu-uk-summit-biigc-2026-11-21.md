@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Source compilation"
 date: "2026-11-21"
 description: "Presidents Xi Jinping, Vladimir Putin, and Donald Trump held their first trilateral summit in Shenzhen and issued a four-point Peace Declaration on UN reform, refined petroleum supply, state official immunity, and nuclear risk reduction, while European and British leaders concluded the second EU-UK Summit in Brussels and the British-Irish Intergovernmental Conference in Dublin."
-cover: "/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp"
-coverAlt: "Studio tabletop still life of three brushed-brass cylinders in a triangle around a faceted optical crystal polyhedron and a dark obsidian bar on grey limestone"
+cover: "/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg"
+coverAlt: "Ministers attending the British-Irish Intergovernmental Conference (BIIGC) at Farmleigh House in Dublin (Source: UK Northern Ireland Office / GOV.UK)"
 tags: ["International trade","International affairs","Public policy"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Between November 19 and November 20, 2026, high-level summitry in Shenzhen, Brussels, and Dublin produced three major diplomatic declarations addressing strategic stability, global energy supply, and European institutional cooperation. On November 19, the [Ministry of Justice of the People's Republic of China](https://www.moj.gov.cn/pub/sfbgw/gwxw/ttxw/202611/t20261119_542064.html) and [Chinese diplomatic missions](https://tr.china-embassy.gov.cn/zgyw/202611/t20261119_12063234.htm) published the full text of the *China-Russia-U.S. Heads of State Peace Declaration* following the first-ever trilateral summit chaired by President Xi Jinping with Russian President Vladimir Putin and U.S. President Donald Trump in Shenzhen. In Europe, the [UK Northern Ireland Office](https://www.gov.uk/government/news/biigc-joint-communique-november-2026) issued the November 2026 British-Irish Intergovernmental Conference (BIIGC) Joint Communiqué from Iveagh House in Dublin on November 19, followed on November 20 by the [European Council's Joint Statement of the second EU–United Kingdom Summit in Brussels](https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/joint-statement-eu-united-kingdom-summit-20-november-2026/)[^1][^2][^3][^4].
 
-![Studio tabletop still life of three brushed-brass cylinders in a triangle around a faceted optical crystal polyhedron and a dark obsidian bar on grey limestone](/news-media/2026-11-21/shenzhen-trilateral-peace-declaration-eu-uk-summit-biigc-2026-11-21-editorial.webp)
+![Ministers attending the British-Irish Intergovernmental Conference (BIIGC) at Farmleigh House in Dublin (Source: UK Northern Ireland Office / GOV.UK)](/news-media/2026-11-21/uk-ireland-biigc-dublin-2026-11-19.jpg)
 
-AI-generated editorial illustration: three brushed-brass cylinders arranged in an equilateral triangle around a faceted optical crystal polyhedron and a dark obsidian bar on honed grey limestone symbolize the Shenzhen China-Russia-US Trilateral Peace Declaration alongside the second EU-UK Brussels Summit Joint Statement and the Dublin BIIGC Joint Communiqué, not an actual photograph from Shenzhen, Brussels, or Dublin.
+UK and Irish ministerial representatives at Farmleigh House in Dublin for the British-Irish Intergovernmental Conference (BIIGC) on November 19, 2026. Source: [UK Northern Ireland Office / GOV.UK](https://www.gov.uk/government/news/biigc-joint-communique-november-2026), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 
 ## Shenzhen Trilateral Summit Produces Four-Point Peace Declaration on UN Reform, Refined Petroleum Supply, State Immunity, and Nuclear Risk Reduction
 

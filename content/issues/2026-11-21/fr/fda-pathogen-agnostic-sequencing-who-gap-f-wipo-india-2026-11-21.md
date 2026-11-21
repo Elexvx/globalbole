@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Compilation des sources"
 date: "2026-11-21"
 description: "Le comité consultatif de la FDA américaine sur les dispositifs de microbiologie a examiné l'encadrement du séquençage agnostique des pathogènes et des systèmes bio-informatiques agiles, pendant que l'OMS présentait l'avancement de la feuille de route pédiatrique GAP-f 2025-2030 et que l'OMPI concluait avec l'Inde un plan d'action 2027-2029 axé sur l'analytique de brevets, l'IA et le règlement alternatif des différends."
-cover: "/news-media/2026-11-21/fda-pathogen-agnostic-sequencing-who-gap-f-wipo-india-2026-11-21-editorial.webp"
-coverAlt: "Nature morte de studio composée d'une lame microfluidique en verre transparent, de deux ampoules en verre ambré et d'un cylindre en laiton sur une dalle de travertin clair"
+cover: "/news-media/2026-11-21/wipo-india-action-plan-2026-11-19.jpg"
+coverAlt: "Le Directeur général de l’OMPI Daren Tang (à droite) rencontre le ministre indien du Commerce et de l’Industrie Piyush Goyal à Visakhapatnam"
 tags: ["Innovation industrielle","Politiques publiques","Union européenne"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Du 19 au 20 novembre 2026, les autorités sanitaires et les institutions internationales de propriété intellectuelle ont présenté trois avancées majeures portant sur le diagnostic génomique des épidémies, la formulation de médicaments pédiatriques et la valorisation industrielle de la recherche. À Silver Spring (Maryland), le [groupe d'experts sur les dispositifs de microbiologie du Comité consultatif des dispositifs médicaux de la FDA américaine](https://www.fda.gov/advisory-committees/advisory-committee-calendar/november-19-2026-microbiology-devices-panel-medical-devices-advisory-committee-meeting-announcement) s'est réuni pour définir le cadre d'évaluation du « séquençage agnostique des pathogènes (pathogen-agnostic sequencing) » et des systèmes bio-informatiques agiles face aux mutations rapides d'agents infectieux. Le 20 novembre, à l'occasion de la Journée mondiale de l'enfance, le [réseau de l'Accélérateur mondial pour les formulations pédiatriques (GAP-f) hébergé par l'OMS](https://www.who.int/news/item/20-11-2026-better-medicines-for-every-child--gap-f-partners-accelerate-action-on-world-children-s-day) a détaillé le déploiement de sa feuille de route stratégique 2025-2030, tandis que l'[Organisation mondiale de la propriété intellectuelle (OMPI)](https://www.wipo.int/en/web/director-general/w/daren-tang/news/2026/wipo-and-india-deepen-cooperation-on-ip-and-innovation) officialisait la signature du plan d'action OMPI–Inde pour la période 2027-2029[^1][^2][^3].
 
-![Nature morte de studio composée d'une lame microfluidique en verre transparent, de deux ampoules en verre ambré et d'un cylindre en laiton sur une dalle de travertin clair](/news-media/2026-11-21/fda-pathogen-agnostic-sequencing-who-gap-f-wipo-india-2026-11-21-editorial.webp)
+![Le Directeur général de l’OMPI Daren Tang (à droite) rencontre le ministre indien du Commerce et de l’Industrie Piyush Goyal à Visakhapatnam](/news-media/2026-11-21/wipo-india-action-plan-2026-11-19.jpg)
 
-Illustration conceptuelle générée par l'IA : une lame microfluidique en verre transparent sans marquage, deux ampoules de réactif scellées en verre ambré et un cylindre de sceau en laiton massif sur du travertin clair symbolisent l'évaluation réglementaire du séquençage agnostique des pathogènes, le réseau pédiatrique GAP-f de l'OMS et le plan d'action 2027-2029 sur la propriété intellectuelle entre l'OMPI et l'Inde, sans constituer une photographie réelle de la FDA, de l'OMS ou de l'OMPI.
+Le Directeur général de l’OMPI Daren Tang (à droite) s’entretient avec le ministre indien du Commerce et de l’Industrie Piyush Goyal à Visakhapatnam. Photo : Office of Piyush Goyal ; source : [communiqué officiel de l’OMPI](https://www.wipo.int/en/web/director-general/w/daren-tang/news/2026/wipo-and-india-deepen-cooperation-on-ip-and-innovation), [conditions d’utilisation de l’OMPI](https://www.wipo.int/tools/en/disclaim.html).
 
 ## Le comité de microbiologie de la FDA examine le séquençage sans hypothèse préalable et la validation bio-informatique agile face aux mutations
 
