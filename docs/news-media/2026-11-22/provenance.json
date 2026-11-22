@@ -1,0 +1,353 @@
+{
+  "issue": "2026-11-22",
+  "generatedAt": "2026-11-22T04:00:00Z",
+  "assets": [
+    {
+      "slug": "cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22",
+      "article": "cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22",
+      "category": "technology",
+      "localPath": "/news-media/2026-11-22/cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22-editorial.webp",
+      "publicPath": "/news-media/2026-11-22/cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22-editorial.webp",
+      "fileName": "cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22-editorial.webp",
+      "filename": "cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 18992,
+      "byteSize": 18992,
+      "sha256": "ba86c6114382db371e64f63b8d8de34f237c77b6b4166ab93e7ae69743da0294",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明美国网络安全和基础设施安全局（CISA）已知被利用漏洞（KEV）紧急修复指令与美国国家标准与技术研究院（NIST）国际智能技术标准化动态主题，并非美国网安局或标准研究院现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明美国网络安全和基础设施安全局（CISA）已知被利用漏洞（KEV）紧急修复指令与美国国家标准与技术研究院（NIST）国际智能技术标准化动态主题，并非美国网安局或标准研究院现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明美國網路安全和基礎設施安全局（CISA）已知被利用漏洞（KEV）緊急修復指令與美國國家標準與技術研究院（NIST）國際智慧技術標準化動態主題，並非美國網安局或標準研究院現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of CISA Known Exploited Vulnerabilities remediation mandates and NIST international standardization updates for super intelligence, robotics, and automated vehicles, not an actual photograph from CISA or NIST.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу об устранении активно эксплуатируемых уязвимостей CISA KEV и международной стандартизации сверхразума, робототехники и беспилотного транспорта NIST, не являющееся реальной фотографией из CISA или NIST.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse des directives de correction des vulnérabilités exploitées de la CISA et des travaux internationaux de normalisation du NIST sur la superintelligence, la robotique et les véhicules automatisés, sans constituer une photographie réelle de la CISA ou du NIST."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：企业级核心软件漏洞治理与前沿智能技术国际标准化协调的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：企業級核心軟體漏洞治理與前沿智慧技術國際標準化協調的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of enterprise software vulnerability remediation and international technology standardization, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение устранения корпоративных уязвимостей и международной стандартизации цифровых технологий, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la correction des vulnérabilités logicielles critiques et de la normalisation technologique internationale, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing enterprise vulnerability remediation under CISA BOD 26-04 and international standardization for super intelligence, robotics, and automated vehicles.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-22 issue; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+          "publisher": "美国网络安全和基础设施安全局（CISA）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "US and International Standardization News and Activities — November 19, 2026",
+          "url": "https://www.nist.gov/news-events/news/2026/11/us-and-international-standardization-news-and-activities-november-19-2026",
+          "publisher": "美国国家标准与技术研究院（NIST）"
+        }
+      ]
+    },
+    {
+      "slug": "iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22",
+      "article": "iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22",
+      "category": "innovation",
+      "localPath": "/news-media/2026-11-22/iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22-editorial.webp",
+      "publicPath": "/news-media/2026-11-22/iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22-editorial.webp",
+      "fileName": "iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22-editorial.webp",
+      "filename": "iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 19558,
+      "byteSize": 19558,
+      "sha256": "cfd61c00b59c5f149766c36191ea8e69870243e3fe039a3b038b364a8f5f131c",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际原子能机构（IAEA）核社区全生命周期公众参与合作、WIPO—WTO知识产权高管培训及欧洲航天局（ESA）COP31气候卫星遥感应用主题，并非维也纳、日内瓦或安塔利亚现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际原子能机构（IAEA）核社区全生命周期公众参与合作、WIPO—WTO知识产权高管培训及欧洲航天局（ESA）COP31气候卫星遥感应用主题，并非维也纳、日内瓦或安塔利亚现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際原子能總署（IAEA）核社區全生命周期公眾參與合作、WIPO—WTO智慧財產權高階主管培訓及歐洲太空總署（ESA）COP31氣候衛星遙測應用主題，並非維也納、日內瓦或安塔利亞現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of the IAEA Practical Arrangements with the Global Partnership of Nuclear Communities, the WIPO-WTO Executive Programme on Intellectual Property, and ESA satellite climate data at COP31, not an actual photograph from Vienna, Geneva, or Antalya.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу о соглашении МАГАТЭ с Глобальным партнерством атомных муниципалитетов, программе ВОИС и ВТО по интеллектуальной собственности и спутниковых климатических данных ЕКА на COP31, не являющееся реальной фотографией из Вены, Женевы или Антальи.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse des arrangements pratiques de l'AIEA avec le Partenariat mondial des collectivités nucléaires, du programme exécutif OMPI-OMC sur la propriété intellectuelle et des données satellitaires climatiques de l'ESA à la COP31, sans constituer une photographie réelle de Vienne, Genève ou Antalya."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：核能基础设施社区合作、知识产权技术转移与气候卫星遥感观测的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：核能基礎設施社區合作、智慧財產權技術轉移與氣候衛星遙測觀測的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of nuclear host-community cooperation, intellectual property governance, and satellite climate monitoring, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение сотрудничества атомных муниципалитетов, управления интеллектуальной собственностью и спутникового мониторинга климата, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la coopération des collectivités nucléaires, de la propriété intellectuelle et de l'observation satellitaire du climat, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing IAEA nuclear community lifecycle governance, WIPO-WTO intellectual property and technology transfer training, and ESA Earth observation satellite climate monitoring.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-22 issue; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-19",
+          "title": "IAEA and Global Partnership of Nuclear Communities Strengthen Cooperation on Local Engagement",
+          "url": "https://www.iaea.org/newscenter/news/iaea-and-global-partnership-of-nuclear-communities-strengthen-cooperation-on-local-engagement",
+          "publisher": "国际原子能机构（IAEA）"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "Applications open for WIPO-WTO Executive Programme on Intellectual Property Issues",
+          "url": "https://www.wto.org/english/news_e/news26_e/trip_19nov26_557_e.htm",
+          "publisher": "世界贸易组织（WTO）"
+        },
+        {
+          "date": "2026-11-09",
+          "title": "ESA at COP31: Satellite data for climate action",
+          "url": "https://climate.esa.int/en/news-events/esa-at-cop31-satellite-data-for-climate-action/",
+          "publisher": "欧洲航天局（ESA）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22",
+      "article": "imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22",
+      "category": "business",
+      "localPath": "/news-media/2026-11-22/imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22-editorial.webp",
+      "publicPath": "/news-media/2026-11-22/imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22-editorial.webp",
+      "fileName": "imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22-editorial.webp",
+      "filename": "imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 10302,
+      "byteSize": 10302,
+      "sha256": "e0d99144ba655eaf49d20d621839124c39dcdfc91c1a99a594bc2c31d11ac92a",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际货币基金组织（IMF）对马耳他“2050愿景”与多哥ECF第五次审查评估以及亚洲开发银行（ADB）批准2亿美元支持斯里兰卡中小微企业普惠与绿色融资主题，并非瓦莱塔、洛美或科伦坡现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织（IMF）对马耳他“2050愿景”与多哥ECF第五次审查评估以及亚洲开发银行（ADB）批准2亿美元支持斯里兰卡中小微企业普惠与绿色融资主题，并非瓦莱塔、洛美或科伦坡现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織（IMF）對馬爾他「2050願景」與多哥ECF第五次審查評估以及亞洲開發銀行（ADB）批准2億美元支持斯里蘭卡中小微企業普惠與綠色融資主題，並非瓦萊塔、洛美或科倫坡現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of the IMF macroeconomic assessments of Malta Vision 2050 and Togo's fifth Extended Credit Facility review alongside the Asian Development Bank's $200 million MSME resilience loan for Sri Lanka, not an actual photograph from Valletta, Lomé, or Colombo.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу об оценках МВФ программы «Видение Мальты — 2050» и пятого обзора механизма ECF для Того, а также кредите АБР на 200 млн долларов для поддержки ММСП в Шри-Ланке, не являющееся реальной фотографией из Валлетты, Ломе или Коломбо.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse des évaluations du FMI sur la stratégie Vision Malte 2050 et la cinquième revue de la FEC au Togo ainsi que du prêt de 200 millions de dollars de la BAD en faveur des MPME au Sri Lanka, sans constituer une photographie réelle de La Valette, Lomé ou Colombo."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：主权财政结构改革、气候韧性信贷安排与中小微企业普惠绿色金融的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：主權財政結構改革、氣候韌性信貸安排與中小微企業普惠綠色金融的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of sovereign fiscal reform, climate-resilience credit facilities, and inclusive MSME green finance, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение государственных фискальных реформ, кредитных механизмов устойчивости и инклюзивного зеленого финансирования ММСП, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle des réformes budgétaires souveraines, des facilités de résilience climatique et du financement vert inclusif des MPME, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing IMF sovereign fiscal and climate-resilience reviews in Malta and Togo alongside ADB inclusive MSME and green financing in Sri Lanka.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-22 issue; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "Statement by IMF Deputy Managing Director Kenji Okamura at the Conclusion of His Visit to Malta",
+          "url": "https://www.imf.org/en/news/articles/2026/11/20/pr26373-malta-statement-by-imf-deputy-managing-director-kenji-okamura-at-the-conclusion-of-his-visit",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "IMF End-of-Mission Statement on Togo's Fifth Review under the Extended Credit Facility Arrangement",
+          "url": "https://www.imf.org/en/news/articles/2026/11/20/pr26374-togo-imf-end-of-mission-statement-5th-rev-under-ecf-arrangement",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "ADB Approves $200 Million Loan to Boost MSME Financing and Resilience in Sri Lanka",
+          "url": "https://www.adb.org/news/adb-approves-200-million-loan-boost-msme-financing-and-resilience-sri-lanka",
+          "publisher": "亚洲开发银行（ADB）"
+        }
+      ]
+    },
+    {
+      "slug": "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22",
+      "article": "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22",
+      "category": "energy",
+      "localPath": "/news-media/2026-11-22/cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22-editorial.webp",
+      "publicPath": "/news-media/2026-11-22/cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22-editorial.webp",
+      "fileName": "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22-editorial.webp",
+      "filename": "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 26332,
+      "byteSize": 26332,
+      "sha256": "001f670c8265715716a1abd0b57214ad126da51090e8c8dc9757902a10381bce",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明COP31气候透明度部长级对话与第二份双年透明度报告（BTR）提交期限、美国能源部PJM中大西洋电网冬季紧急保供令及华沙第七届跨大西洋能源合作伙伴关系（P-TEC）联合声明主题，并非安塔利亚、宾夕法尼亚或华沙现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明COP31气候透明度部长级对话与第二份双年透明度报告（BTR）提交期限、美国能源部PJM中大西洋电网冬季紧急保供令及华沙第七届跨大西洋能源合作伙伴关系（P-TEC）联合声明主题，并非安塔利亚、宾夕法尼亚或华沙现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明COP31氣候透明度部長級對話與第二份雙年透明度報告（BTR）提交期限、美國能源部PJM中大西洋電網冬季緊急保供令及華沙第七屆跨大西洋能源合作夥伴關係（P-TEC）聯合聲明主題，並非安塔利亞、賓夕法尼亞或華沙現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of the COP31 ministerial dialogue on Biennial Transparency Reports, the U.S. Department of Energy emergency generation order for the PJM Mid-Atlantic grid, and the seventh P-TEC transatlantic energy statement in Warsaw, not an actual photograph from Antalya, Pennsylvania, or Warsaw.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу о министерском диалоге COP31 по двухгодичным докладам о прозрачности (BTR), экстренном распоряжении Минэнерго США по энергосистеме PJM и варшавском заявлении 7-го форума P-TEC, не являющееся реальной фотографией из Антальи, Пенсильвании или Варшавы.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse du dialogue ministériel de la COP31 sur les rapports biennaux de transparence, de l'arrêté d'urgence du département américain de l'Énergie pour le réseau PJM et de la déclaration du 7e forum transatlantique P-TEC à Varsovie, sans constituer une photographie réelle d'Antalya, de Pennsylvanie ou de Varsovie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：全球气候透明度核算、冬季电网调度保供与跨大西洋能源基础设施协作的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：全球氣候透明度核算、冬季電網調度保供與跨大西洋能源基礎設施協作的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of global climate transparency reporting, winter grid reliability dispatch, and transatlantic energy infrastructure cooperation, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение климатической отчетности, зимней диспетчеризации электросетей и трансатлантического энергетического сотрудничества, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la transparence climatique mondiale, de la sécurité hivernale du réseau électrique et de la coopération énergétique transatlantique, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing COP31 Biennial Transparency Reports, U.S. DOE winter emergency generation dispatch in the PJM grid, and 7th P-TEC transatlantic nuclear and LNG supply chain cooperation.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-22 issue; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "Countries reaffirm support for climate transparency ahead of second global stocktake",
+          "url": "https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake",
+          "publisher": "《联合国气候变化框架公约》秘书处（UNFCCC）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Energy Secretary Keeps Critical Generation Available in Mid-Atlantic",
+          "url": "https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0",
+          "publisher": "美国能源部（DOE）"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "Joint Statement from U.S. Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka Regarding Seventh P-TEC",
+          "url": "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka",
+          "publisher": "美国能源部（DOE）"
+        }
+      ]
+    },
+    {
+      "slug": "us-october-state-payroll-employment-ilo-chemical-safety-gfc-2026-11-22",
+      "article": "us-october-state-payroll-employment-ilo-chemical-safety-gfc-2026-11-22",
+      "category": "work-life",
+      "localPath": "/news-media/2026-11-22/ilo-chemical-safety-protective-gear-2026-11-18.jpg",
+      "publicPath": "/news-media/2026-11-22/ilo-chemical-safety-protective-gear-2026-11-18.jpg",
+      "fileName": "ilo-chemical-safety-protective-gear-2026-11-18.jpg",
+      "filename": "ilo-chemical-safety-protective-gear-2026-11-18.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "creator": "Titus Chesir / ILO",
+      "photographer": "Titus Chesir / ILO",
+      "sourcePageURL": "https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals",
+      "sourceURL": "https://www.ilo.org/sites/default/files/2026-11/Titus%20Chesir____WORKERS%20APPLYING%20HERBICIDES%20DONING%20FULL%20PROTECTIVE%20GEAR%20%285%29.JPG",
+      "rightsEvidenceURL": "https://www.ilo.org/rights-and-permissions",
+      "license": "ILO official newsroom photograph (© ILO/Titus Chesir, attributed news reporting)",
+      "licenseURL": "https://www.ilo.org/rights-and-permissions",
+      "width": 1600,
+      "height": 1067,
+      "format": "jpeg",
+      "bytes": 352030,
+      "byteSize": 352030,
+      "sha256": "b7bd53fd2af6b1e8b2e7f72933049d53732649a6708854c6192918da94277567",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "穿戴全套个人防护装备在田间施用除草剂的肯尼亚农业工人。摄影：© ILO/Titus Chesir；图源：[国际劳工组织（ILO）官方新闻公报](https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals)，[ILO 版权与许可说明](https://www.ilo.org/rights-and-permissions)。",
+      "captions": {
+        "zh-CN": "穿戴全套个人防护装备在田间施用除草剂的肯尼亚农业工人。摄影：© ILO/Titus Chesir；图源：[国际劳工组织（ILO）官方新闻公报](https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals)，[ILO 版权与许可说明](https://www.ilo.org/rights-and-permissions)。",
+        "zh-TW": "穿戴全套個人防護裝備在田間施用除草劑的肯亞農業工人。攝影：© ILO/Titus Chesir；圖源：[國際勞工組織（ILO）官方新聞公報](https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals)，[ILO 版權與許可說明](https://www.ilo.org/rights-and-permissions)。",
+        "en": "Agricultural workers in Kenya applying herbicides while wearing full personal protective gear. Credit: © ILO/Titus Chesir; source: [ILO official news release](https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals), [ILO rights and permissions](https://www.ilo.org/rights-and-permissions).",
+        "ru": "Сельскохозяйственные рабочие в Кении в полном комплекте средств индивидуальной защиты при обработке полей гербицидами. Фото: © ILO/Titus Chesir; источник: [официальный пресс-релиз МОТ](https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals), [права и разрешения МОТ](https://www.ilo.org/rights-and-permissions).",
+        "fr": "Travailleurs agricoles au Kenya équipés d'une tenue de protection complète lors de l'application d'herbicides. Crédit : © OIT/Titus Chesir ; source : [communiqué officiel de l'OIT](https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals), [droits et autorisations de l'OIT](https://www.ilo.org/rights-and-permissions)."
+      },
+      "coverAlt": {
+        "zh-CN": "肯尼亚农业工人穿戴防护面罩与黄色防护服在茶园施用除草剂（摄影：© ILO/Titus Chesir）",
+        "zh-TW": "肯亞農業工人穿戴防護面罩與黃色防護服在茶園施用除草劑（攝影：© ILO/Titus Chesir）",
+        "en": "Workers in Kenya wearing respirators and yellow protective gear while applying herbicides in a field (© ILO/Titus Chesir)",
+        "ru": "Рабочие в Кении в респираторах и желтых защитных костюмах при внесении гербицидов на плантации (© ILO/Titus Chesir)",
+        "fr": "Travailleurs au Kenya portant des masques respiratoires et des combinaisons jaunes de protection lors de l'épandage d'herbicides (© OIT/Titus Chesir)"
+      },
+      "rightsBasis": "Official International Labour Organization (ILO) newsroom photograph from the cited November 18, 2026 hazardous chemicals release, credited © ILO/Titus Chesir with rights link.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "State Employment and Unemployment — October 2026",
+          "url": "https://www.bls.gov/news.release/archives/laus_11202026.htm",
+          "publisher": "美国劳工统计局（BLS）"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "ILO calls for stronger action to protect workers from hazardous chemicals",
+          "url": "https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals",
+          "publisher": "国际劳工组织（ILO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-eu-brussels-deal-cbam-sps-youth-mobility-cop31-negotiations-2026-11-22",
+      "article": "uk-eu-brussels-deal-cbam-sps-youth-mobility-cop31-negotiations-2026-11-22",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-11-22/govuk-number10-downing-street-2026-11-20.jpg",
+      "publicPath": "/news-media/2026-11-22/govuk-number10-downing-street-2026-11-20.jpg",
+      "fileName": "govuk-number10-downing-street-2026-11-20.jpg",
+      "filename": "govuk-number10-downing-street-2026-11-20.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "creator": "Prime Minister's Office, 10 Downing Street / GOV.UK",
+      "photographer": "Prime Minister's Office, 10 Downing Street / GOV.UK",
+      "sourcePageURL": "https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year",
+      "sourceURL": "https://assets.publishing.service.gov.uk/media/5a37daeaed915d5a5f96602b/s960_number10.jpg",
+      "rightsEvidenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "Open Government Licence v3.0",
+      "licenseURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "width": 960,
+      "height": 640,
+      "format": "jpeg",
+      "bytes": 150497,
+      "byteSize": 150497,
+      "sha256": "d61e9c07432e94ab34558c21f2b366b3b96460ef057d1b49663b44843d66a8ab",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "英国伦敦唐宁街10号首相府正门外景。图源：[英国首相府官方新闻公报（GOV.UK）](https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year)，依 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授权使用。",
+      "captions": {
+        "zh-CN": "英国伦敦唐宁街10号首相府正门外景。图源：[英国首相府官方新闻公报（GOV.UK）](https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year)，依 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授权使用。",
+        "zh-TW": "英國倫敦唐寧街10號首相府正門外景。圖源：[英國首相府官方新聞公報（GOV.UK）](https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year)，依 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授權使用。",
+        "en": "Exterior view of the front entrance of 10 Downing Street in London. Source: [UK Prime Minister's Office official news release (GOV.UK)](https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year), licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).",
+        "ru": "Фасад и главный вход в резиденцию премьер-министра Великобритании на Даунинг-стрит, 10 в Лондоне. Источник: [официальный пресс-релиз Канцелярии премьер-министра Великобритании (GOV.UK)](https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year), лицензия [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).",
+        "fr": "Façade et entrée principale du 10 Downing Street, résidence officielle du Premier ministre britannique à Londres. Source : [communiqué officiel du Cabinet du Premier ministre (GOV.UK)](https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year), sous licence [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)."
+      },
+      "coverAlt": {
+        "zh-CN": "英国伦敦唐宁街10号首相府黑色正门与砖墙外景（图源：英国首相府 / GOV.UK）",
+        "zh-TW": "英國倫敦唐寧街10號首相府黑色正門與磚牆外景（圖源：英國首相府 / GOV.UK）",
+        "en": "Front door and brick facade of 10 Downing Street, Prime Minister's Office in London (Source: GOV.UK)",
+        "ru": "Входная дверь и кирпичный фасад резиденции на Даунинг-стрит, 10 в Лондоне (Источник: GOV.UK)",
+        "fr": "Porte d'entrée et façade en brique du 10 Downing Street à Londres (Source : GOV.UK)"
+      },
+      "rightsBasis": "Official UK Prime Minister's Office (10 Downing Street) press release photograph published on GOV.UK under Open Government Licence v3.0.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "'Costs cut': Prime Minister secures deal with EU to cut costs, keep prices down and create opportunities for young people worth up to £17 billion per year",
+          "url": "https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year",
+          "publisher": "英国首相府（唐宁街10号）"
+        },
+        {
+          "date": "2026-11-21",
+          "title": "PM meeting with Prime Minister Jetten of the Netherlands: 21 November 2026",
+          "url": "https://www.gov.uk/government/news/pm-meeting-with-prime-minister-jetten-of-the-netherlands-21-november-2026",
+          "publisher": "英国首相府（唐宁街10号）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Transcript of COP31 President of Negotiations' interview with journalists today",
+          "url": "https://unfccc.int/news/transcript-of-cop31-president-of-negotiations-interview-with-journalists-today",
+          "publisher": "《联合国气候变化框架公约》秘书处（UNFCCC）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

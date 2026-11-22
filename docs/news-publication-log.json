@@ -8061,6 +8061,199 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-11-22-zh-CN",
+      "issue": "2026-11-22",
+      "publicationDate": "2026-11-22",
+      "publicationStatus": "release-ready",
+      "dateNote": "Date-only publication metadata. All primary official sources verified on 2026-11-22 with original release dates preserved.",
+      "language": "zh-CN",
+      "languages": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articles": [
+        {
+          "translationKey": "cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22",
+          "path": "content/issues/2026-11-22/zh-CN/cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+              "footnote": 1,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "美国网络安全和基础设施安全局（CISA）"
+            },
+            {
+              "title": "US and International Standardization News and Activities — November 19, 2026",
+              "url": "https://www.nist.gov/news-events/news/2026/11/us-and-international-standardization-news-and-activities-november-19-2026",
+              "footnote": 2,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "美国国家标准与技术研究院（NIST）"
+            }
+          ]
+        },
+        {
+          "translationKey": "iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22",
+          "path": "content/issues/2026-11-22/zh-CN/iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22.md",
+          "eventDate": "2026-11-19",
+          "sourceDate": "2026-11-19",
+          "sources": [
+            {
+              "title": "IAEA and Global Partnership of Nuclear Communities Strengthen Cooperation on Local Engagement",
+              "url": "https://www.iaea.org/newscenter/news/iaea-and-global-partnership-of-nuclear-communities-strengthen-cooperation-on-local-engagement",
+              "footnote": 1,
+              "sourceDate": "2026-11-19",
+              "verificationDate": "2026-11-22",
+              "publisher": "国际原子能机构（IAEA）"
+            },
+            {
+              "title": "Applications open for WIPO-WTO Executive Programme on Intellectual Property Issues",
+              "url": "https://www.wto.org/english/news_e/news26_e/trip_19nov26_557_e.htm",
+              "footnote": 2,
+              "sourceDate": "2026-11-19",
+              "verificationDate": "2026-11-22",
+              "publisher": "世界贸易组织（WTO）"
+            },
+            {
+              "title": "ESA at COP31: Satellite data for climate action",
+              "url": "https://climate.esa.int/en/news-events/esa-at-cop31-satellite-data-for-climate-action/",
+              "footnote": 3,
+              "sourceDate": "2026-11-09",
+              "verificationDate": "2026-11-22",
+              "publisher": "欧洲航天局（ESA）"
+            }
+          ]
+        },
+        {
+          "translationKey": "imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22",
+          "path": "content/issues/2026-11-22/zh-CN/imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "title": "Statement by IMF Deputy Managing Director Kenji Okamura at the Conclusion of His Visit to Malta",
+              "url": "https://www.imf.org/en/news/articles/2026/11/20/pr26373-malta-statement-by-imf-deputy-managing-director-kenji-okamura-at-the-conclusion-of-his-visit",
+              "footnote": 1,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "国际货币基金组织（IMF）"
+            },
+            {
+              "title": "IMF End-of-Mission Statement on Togo's Fifth Review under the Extended Credit Facility Arrangement",
+              "url": "https://www.imf.org/en/news/articles/2026/11/20/pr26374-togo-imf-end-of-mission-statement-5th-rev-under-ecf-arrangement",
+              "footnote": 2,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "国际货币基金组织（IMF）"
+            },
+            {
+              "title": "ADB Approves $200 Million Loan to Boost MSME Financing and Resilience in Sri Lanka",
+              "url": "https://www.adb.org/news/adb-approves-200-million-loan-boost-msme-financing-and-resilience-sri-lanka",
+              "footnote": 3,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "亚洲开发银行（ADB）"
+            }
+          ]
+        },
+        {
+          "translationKey": "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22",
+          "path": "content/issues/2026-11-22/zh-CN/cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "title": "Countries reaffirm support for climate transparency ahead of second global stocktake",
+              "url": "https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake",
+              "footnote": 1,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "《联合国气候变化框架公约》秘书处（UNFCCC）"
+            },
+            {
+              "title": "Energy Secretary Keeps Critical Generation Available in Mid-Atlantic",
+              "url": "https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0",
+              "footnote": 2,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "美国能源部（DOE）"
+            },
+            {
+              "title": "Joint Statement from U.S. Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka Regarding Seventh P-TEC",
+              "url": "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka",
+              "footnote": 3,
+              "sourceDate": "2026-11-19",
+              "verificationDate": "2026-11-22",
+              "publisher": "美国能源部（DOE）"
+            }
+          ]
+        },
+        {
+          "translationKey": "us-october-state-payroll-employment-ilo-chemical-safety-gfc-2026-11-22",
+          "path": "content/issues/2026-11-22/zh-CN/us-october-state-payroll-employment-ilo-chemical-safety-gfc-2026-11-22.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "title": "State Employment and Unemployment — October 2026",
+              "url": "https://www.bls.gov/news.release/archives/laus_11202026.htm",
+              "footnote": 1,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "美国劳工统计局（BLS）"
+            },
+            {
+              "title": "ILO calls for stronger action to protect workers from hazardous chemicals",
+              "url": "https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals",
+              "footnote": 2,
+              "sourceDate": "2026-11-18",
+              "verificationDate": "2026-11-22",
+              "publisher": "国际劳工组织（ILO）"
+            }
+          ]
+        },
+        {
+          "translationKey": "uk-eu-brussels-deal-cbam-sps-youth-mobility-cop31-negotiations-2026-11-22",
+          "path": "content/issues/2026-11-22/zh-CN/uk-eu-brussels-deal-cbam-sps-youth-mobility-cop31-negotiations-2026-11-22.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "title": "'Costs cut': Prime Minister secures deal with EU to cut costs, keep prices down and create opportunities for young people worth up to £17 billion per year",
+              "url": "https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year",
+              "footnote": 1,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "英国首相府（唐宁街10号）"
+            },
+            {
+              "title": "PM meeting with Prime Minister Jetten of the Netherlands: 21 November 2026",
+              "url": "https://www.gov.uk/government/news/pm-meeting-with-prime-minister-jetten-of-the-netherlands-21-november-2026",
+              "footnote": 2,
+              "sourceDate": "2026-11-21",
+              "verificationDate": "2026-11-22",
+              "publisher": "英国首相府（唐宁街10号）"
+            },
+            {
+              "title": "Transcript of COP31 President of Negotiations' interview with journalists today",
+              "url": "https://unfccc.int/news/transcript-of-cop31-president-of-negotiations-interview-with-journalists-today",
+              "footnote": 3,
+              "sourceDate": "2026-11-20",
+              "verificationDate": "2026-11-22",
+              "publisher": "《联合国气候变化框架公约》秘书处（UNFCCC）"
+            }
+          ]
+        }
+      ]
     }
   ],
   "revisions": [

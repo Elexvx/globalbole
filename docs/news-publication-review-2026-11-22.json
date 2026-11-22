@@ -1,0 +1,129 @@
+{
+  "issue": "2026-11-22",
+  "reviewedAt": "2026-11-22T04:00:00Z",
+  "screenedCandidates": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "cisa-kev-enterprise-remediation-nist-ai-robot-av-standards-2026-11-22",
+      "category": "technology",
+      "status": "published",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "primarySources": [
+        "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "https://www.nist.gov/news-events/news/2026/11/us-and-international-standardization-news-and-activities-november-19-2026"
+      ]
+    },
+    {
+      "slug": "iaea-nuclear-communities-engagement-wipo-wto-ip-esa-cop31-2026-11-22",
+      "category": "innovation",
+      "status": "published",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "primarySources": [
+        "https://www.iaea.org/newscenter/news/iaea-and-global-partnership-of-nuclear-communities-strengthen-cooperation-on-local-engagement",
+        "https://www.wto.org/english/news_e/news26_e/trip_19nov26_557_e.htm",
+        "https://climate.esa.int/en/news-events/esa-at-cop31-satellite-data-for-climate-action/"
+      ]
+    },
+    {
+      "slug": "imf-malta-vision-2050-togo-ecf-rsf-adb-sri-lanka-msme-2026-11-22",
+      "category": "business",
+      "status": "published",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "primarySources": [
+        "https://www.imf.org/en/news/articles/2026/11/20/pr26373-malta-statement-by-imf-deputy-managing-director-kenji-okamura-at-the-conclusion-of-his-visit",
+        "https://www.imf.org/en/news/articles/2026/11/20/pr26374-togo-imf-end-of-mission-statement-5th-rev-under-ecf-arrangement",
+        "https://www.adb.org/news/adb-approves-200-million-loan-boost-msme-financing-and-resilience-sri-lanka"
+      ]
+    },
+    {
+      "slug": "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22",
+      "category": "energy",
+      "status": "published",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "primarySources": [
+        "https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake",
+        "https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0",
+        "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka"
+      ]
+    },
+    {
+      "slug": "us-october-state-payroll-employment-ilo-chemical-safety-gfc-2026-11-22",
+      "category": "work-life",
+      "status": "published",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "primarySources": [
+        "https://www.bls.gov/news.release/archives/laus_11202026.htm",
+        "https://www.ilo.org/resource/news/ilo-calls-stronger-action-protect-workers-hazardous-chemicals"
+      ]
+    },
+    {
+      "slug": "uk-eu-brussels-deal-cbam-sps-youth-mobility-cop31-negotiations-2026-11-22",
+      "category": "current-affairs",
+      "status": "published",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "primarySources": [
+        "https://www.gov.uk/government/news/costs-cut-prime-minister-secures-deal-with-eu-to-cut-costs-keep-prices-down-and-create-opportunities-for-young-people-worth-up-to-17-billion-per-year",
+        "https://www.gov.uk/government/news/pm-meeting-with-prime-minister-jetten-of-the-netherlands-21-november-2026",
+        "https://unfccc.int/news/transcript-of-cop31-president-of-negotiations-interview-with-journalists-today"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "slug": "china-mot-marine-weather-bulletin-2026-11-22",
+      "date": "2026-11-21",
+      "title": "2026年11月21日18时海洋天气公报",
+      "sourceUrl": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202611/t20261121_4228225.html",
+      "publisher": "中华人民共和国交通运输部",
+      "status": "deferred",
+      "reason": "系交通运输部转发中央气象台发布的近海海区24至72小时大风与海浪例行气象预警公报，未包含新增航运监管规则、港口基建政策或海事执法调整，故暂缓单列成稿。"
+    },
+    {
+      "slug": "ecb-weekly-public-speaking-schedule-2026-11-22",
+      "date": "2026-11-21",
+      "title": "Weekly schedule of public speaking engagements and other activities",
+      "sourceUrl": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.nl.html",
+      "publisher": "European Central Bank (ECB)",
+      "status": "deferred",
+      "reason": "系欧洲中央银行（ECB）例行更新的执委会成员未来一周公开演讲与活动日程表，属于程序性日历预告，无实质货币政策决议或金融稳定评估增量，故记入暂缓归档。"
+    }
+  ]
+}

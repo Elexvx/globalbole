@@ -1,0 +1,39 @@
+---
+title: "COP31 Ministers Reaffirm Year-End Biennial Transparency Report Deadline as U.S. DOE Extends PJM Winter Generation Order and Seventh P-TEC Statement"
+slug: "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22"
+translationKey: "cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22"
+issue: "2026-11-22"
+lang: "en"
+category: "energy"
+author: "全球伯乐 News"
+authorRole: "Source compilation"
+date: "2026-11-22"
+description: "Sixteen ministers, three vice-ministers, and three climate envoys at COP31 in Antalya reaffirmed the December 31, 2026 deadline for second Biennial Transparency Reports ahead of the second global stocktake, while U.S. Energy Secretary Chris Wright ordered Pennsylvania's Eddystone Units 3 and 4 to remain available through February 18, 2027 and issued the 7th P-TEC Joint Statement with Poland."
+cover: "/news-media/2026-11-22/cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22-editorial.webp"
+coverAlt: "AI-generated editorial illustration: a conceptual depiction of global climate transparency reporting, winter grid reliability dispatch, and transatlantic energy infrastructure cooperation, not a news photograph."
+tags: ["Renewable energy","Power grid","Energy security"]
+readTime: 5
+draft: false
+---
+
+Between November 19 and November 20, 2026, multilateral climate negotiators in Antalya and transatlantic energy ministers in Washington and Warsaw moved to lock in emissions reporting deadlines and winter power-grid reliability safeguards. At COP31 in Antalya, the [UNFCCC secretariat](https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake) convened 22 ministers, vice-ministers, and climate envoys who reaffirmed their commitment to submit second Biennial Transparency Reports (BTRs) by the December 31, 2026 deadline feeding into the second global stocktake. In parallel, the [U.S. Department of Energy (DOE)](https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0) issued a November 20 emergency order keeping Units 3 and 4 of Pennsylvania's Eddystone Generating Station online for the winter peak period, following the November 19 release of the [Seventh Partnership for Transatlantic Energy Cooperation (P-TEC) Joint Statement](https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka) by U.S. Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka[^1][^2][^3].
+
+![AI-generated editorial illustration: a conceptual depiction of global climate transparency reporting, winter grid reliability dispatch, and transatlantic energy infrastructure cooperation, not a news photograph.](/news-media/2026-11-22/cop31-climate-transparency-btr-doe-pjm-emergency-order-ptec-2026-11-22-editorial.webp)
+
+AI-generated editorial illustration: conceptual visual accompanying coverage of the COP31 ministerial dialogue on Biennial Transparency Reports, the U.S. Department of Energy emergency generation order for the PJM Mid-Atlantic grid, and the seventh P-TEC transatlantic energy statement in Warsaw, not an actual photograph from Antalya, Pennsylvania, or Warsaw.
+
+## Twenty-Two Ministerial Envoys at COP31 Reaffirm December 31 Biennial Transparency Report Deadline Ahead of Second Global Stocktake
+
+According to the [UNFCCC November 20 readout on climate transparency at COP31](https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake), the Ministerial High-Level Dialogue titled *From Transparency to Action: Celebrating ETF Progress Ahead of GST2* brought together **16 ministers, 3 vice-ministers, and 3 climate envoys** in Antalya under the moderation of journalist Pilita Clark. The session featured remarks by UN Climate Change Executive Secretary Simon Stiell, COP31 Chief Climate Negotiator and Turkish Deputy Minister of Environment, Urbanization and Climate Change Fatma Varank, and COP31 Presidency of Negotiations Executive Director Kushla Munro[^1].
+
+As detailed in the [UNFCCC Ministerial High-Level Dialogue summary](https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake), participating Parties reaffirmed their political commitment to submit their second Biennial Transparency Reports (BTRs) under the Paris Agreement's Enhanced Transparency Framework (ETF) by the statutory **December 31, 2026 deadline**. Data from the second BTR cycle will provide the primary evidence base for the second global stocktake (GST2)—which launched its information-collection phase in Antalya—and guide the design of next-generation Nationally Determined Contributions (NDCs). Developing countries emphasized the need for predictable, long-term financial and technical assistance to sustain domestic inventory institutions and trained national experts, while Stiell pledged continued secretariat backing through the `#Together4Transparency` initiative[^1].
+
+## U.S. Energy Secretary Orders Eddystone Units 3 and 4 Available Through February 2027 and Issues Seventh P-TEC Warsaw Declaration
+
+To safeguard North American winter grid reliability, the [U.S. Department of Energy's November 20 emergency dispatch announcement](https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0) confirmed that Energy Secretary Chris Wright directed PJM Interconnection L.L.C. (PJM) and Constellation Energy Corporation to keep Units 3 and 4 of the Eddystone Generating Station in Pennsylvania available to operate using economic dispatch from **November 21, 2026 through February 18, 2027**. Originally scheduled for permanent retirement on May 31, 2025 and first ordered to remain available on May 30, 2025, the two Eddystone units provide critical dispatchable reserve capacity across the Mid-Atlantic grid during winter peak demand[^2].
+
+Across the Atlantic, the [Joint Statement from U.S. Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka on the Seventh P-TEC](https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka) outlined conclusions from the Warsaw ministerial and business forum bringing together the United States, 24 European nations, and the European Commission. The declaration prioritizes civil nuclear energy deployment and secure nuclear fuel supply chains, long-term U.S. liquefied natural gas (LNG) supply agreements, dispatchable generation from coal, natural gas, and nuclear power to support industrial competitiveness, regional interconnection under the Three Seas Initiative alongside emergency restoration of Ukraine's energy infrastructure, and implementation of NATO's Hague Summit commitment (further endorsed in Ankara) allocating up to **1.5 percent of GDP** to defense- and security-related investments including extending NATO's eastern fuel supply chain infrastructure[^3].
+
+[^1]: 2026-11-20 · [Countries reaffirm support for climate transparency ahead of second global stocktake](https://unfccc.int/news/countries-reaffirm-support-for-climate-transparency-ahead-of-second-global-stocktake) · United Nations Framework Convention on Climate Change (UNFCCC).
+[^2]: 2026-11-20 · [Energy Secretary Keeps Critical Generation Available in Mid-Atlantic](https://www.energy.gov/articles/energy-secretary-keeps-critical-generation-available-mid-atlantic-0) · U.S. Department of Energy (DOE).
+[^3]: 2026-11-19 · [Joint Statement from U.S. Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka Regarding Seventh P-TEC](https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka) · U.S. Department of Energy (DOE).
