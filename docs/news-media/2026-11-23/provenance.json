@@ -1,6 +1,6 @@
 {
   "issue": "2026-11-23",
-  "generatedAt": "2026-11-23T15:30:00Z",
+  "generatedAt": "2026-11-23T16:00:00Z",
   "assets": [
     {
       "slug": "nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23",
@@ -69,6 +69,272 @@
           "title": "Statement From NVIDIA Board of Directors",
           "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
           "publisher": "英伟达董事会"
+        }
+      ]
+    },
+    {
+      "slug": "oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23",
+      "article": "oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23",
+      "category": "innovation",
+      "localPath": "/news-media/2026-11-23/oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23-editorial.webp",
+      "publicPath": "/news-media/2026-11-23/oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23-editorial.webp",
+      "fileName": "oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23-editorial.webp",
+      "filename": "oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 19296,
+      "byteSize": 19296,
+      "sha256": "2c122c9820df136ae0e4ef6bc2a23347864d7c6d1fed6c67124128473afaa6d3",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明美国食品药品监督管理局（FDA）批准两款罕见神经遗传病突破性新药及发布实体瘤早期临床试验方案指南主题，并非临床试验或监管机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明美国食品药品监督管理局（FDA）批准两款罕见神经遗传病突破性新药及发布实体瘤早期临床试验方案指南主题，并非临床试验或监管机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明美國食品藥物管理局（FDA）核准兩款罕見神經遺傳病突破性新藥及發布實體瘤早期臨床試驗方案指南主題，並非臨床試驗或監管機構現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of U.S. FDA approvals of first-in-class therapies for Type 3 Gaucher disease and infantile-onset Niemann-Pick disease type C alongside early-phase solid tumor IND protocol draft guidance, not an actual clinical or agency photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу об одобрении Управлением по санитарному надзору за качеством пищевых продуктов и медикаментов США (FDA) первых препаратов для лечения болезни Гоше 3-го типа и инфантильной болезни Ниманна — Пика типа C, а также проекта руководства по ранним клиническим исследованиям солидных опухолей, не являющееся реальной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse des homologations par la FDA américaine des premiers traitements ciblant la maladie de Gaucher de type 3 et la maladie de Niemann-Pick de type C à début infantile ainsi que du projet de lignes directrices sur les essais précoces dans les tumeurs solides, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：中枢神经罕见病靶向给药突破与实体瘤早期临床试验研究设计的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：中樞神經罕見病靶向給藥突破與實體瘤早期臨床試驗研究設計的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of rare neurological therapeutics and early-phase oncology clinical trial design, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение таргетной терапии редких неврологических заболеваний и проектирования ранних онкологических исследований, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle des thérapies neurologiques rares et de la conception d'essais cliniques précoces en oncologie, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing U.S. FDA rare neurological disease drug approvals crossing the blood-brain barrier and early-phase solid tumor clinical trial protocol guidance.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-23 issue; all cited primary official sources for this article are text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-18",
+          "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+          "publisher": "美国食品药品监督管理局（FDA）"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+          "publisher": "美国食品药品监督管理局（FDA）"
+        },
+        {
+          "date": "2026-11-10",
+          "title": "Early-Phase IND Protocol Recommendations for Solid Tumors; Draft Guidance for Industry",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
+          "publisher": "美国食品药品监督管理局（FDA）肿瘤卓越中心"
+        }
+      ]
+    },
+    {
+      "slug": "sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23",
+      "article": "sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23",
+      "category": "business",
+      "localPath": "/news-media/2026-11-23/sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23-editorial.webp",
+      "publicPath": "/news-media/2026-11-23/sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23-editorial.webp",
+      "fileName": "sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23-editorial.webp",
+      "filename": "sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 10686,
+      "byteSize": 10686,
+      "sha256": "469500646c6083c2ad156f5905102b67df294d9e7603cd381f07bdf047a4c69e",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧洲中央银行（ECB）批准将分布式账本技术（DLT）平台发行资产纳入欧元体系合格抵押品及中国财政部在香港发行20亿美元主权债券主题，并非法兰克福或香港交易现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧洲中央银行（ECB）批准将分布式账本技术（DLT）平台发行资产纳入欧元体系合格抵押品及中国财政部在香港发行20亿美元主权债券主题，并非法兰克福或香港交易现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐洲中央銀行（ECB）批准將分散式帳本技術（DLT）平台發行資產納入歐元體系合格擔保品及中國財政部在香港發行20億美元主權債券主題，並非法蘭克福或香港交易現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of the European Central Bank expanding Eurosystem collateral eligibility to DLT-based marketable assets and the Ministry of Finance of China issuing $2 billion in USD sovereign bonds in Hong Kong, not an actual photograph from Frankfurt or Hong Kong.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу о решении Европейского центрального банка (ЕЦБ) включить активы на базе технологии распределенного реестра (DLT) в перечень приемлемого обеспечения Евросистемы и размещении Минфином КНР долларовых суверенных облигаций на 2 млрд долларов в Гонконге, не являющееся реальной фотографией из Франкфурта или Гонконга.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de la décision de la Banque centrale européenne (BCE) d'accepter les actifs émis sur des plateformes DLT comme garanties éligibles de l'Eurosystème et de l'émission par le ministère chinois des Finances de 2 milliards de dollars d'obligations souveraines à Hong Kong, sans constituer une photographie réelle de Francfort ou de Hong Kong."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：央行代币化证券合格抵押品清算机制与离岸主权债券发行的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：央行代幣化證券合格擔保品清算機制與離岸主權債券發行的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of central bank tokenized collateral settlement and offshore sovereign bond issuance, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение расчетов по токенизированному залоговому обеспечению центробанка и размещения суверенных облигаций, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle du règlement de garanties financières tokénisées de banque centrale et d'émission obligataire souveraine, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing European Central Bank acceptance of DLT-based tokenized securities as Eurosystem collateral and China Ministry of Finance USD sovereign bond issuance in Hong Kong.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-23 issue; all cited primary official sources for this article are text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-23",
+          "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+          "publisher": "欧洲中央银行（ECB）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "财政部在香港成功发行美元主权债券",
+          "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202611/t20261120_4005035.htm",
+          "publisher": "中华人民共和国财政部"
+        }
+      ]
+    },
+    {
+      "slug": "summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23",
+      "article": "summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-11-23/summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23-editorial.webp",
+      "publicPath": "/news-media/2026-11-23/summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23-editorial.webp",
+      "fileName": "summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23-editorial.webp",
+      "filename": "summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 17510,
+      "byteSize": 17510,
+      "sha256": "8ed62582ec7b5d5a5049c2e742c9d1d5cd0a6435f5a23535b845b331c05146de",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧英布鲁塞尔峰会达成民事危机管理行动《框架参与协定》（FPA）与欧盟就塔吉克斯坦退出国际刑事法院《罗马规约》发表正式声明主题，并非布鲁塞尔或海牙现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧英布鲁塞尔峰会达成民事危机管理行动《框架参与协定》（FPA）与欧盟就塔吉克斯坦退出国际刑事法院《罗马规约》发表正式声明主题，并非布鲁塞尔或海牙现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐英布魯塞爾峰會達成民事危機管理行動《框架參與協定》（FPA）與歐盟就塔吉克退出國際刑事法院《羅馬規約》發表正式聲明主題，並非布魯塞爾或海牙現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of the EU-UK summit concluding negotiations on a Framework Participation Agreement for civilian crisis-management missions and the European Union statement on Tajikistan withdrawing from the Rome Statute of the International Criminal Court, not an actual photograph from Brussels or The Hague.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу о завершении переговоров на саммите ЕС — Великобритания по Рамочному соглашению об участии в гражданских миссиях кризисного урегулирования и заявлении Евросоюза в связи с выходом Таджикистана из Римского статута Международного уголовного суда, не являющееся реальной фотографией из Брюсселя или Гааги.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de la conclusion au sommet UE-Royaume-Uni de l'accord-cadre de participation aux missions civiles de gestion de crise et de la déclaration de l'Union européenne sur le retrait du Tadjikistan du Statut de Rome de la Cour pénale internationale, sans constituer une photographie réelle de Bruxelles ou de La Haye."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：欧洲跨区域安全危机管理机制协同与国际司法条约义务边界的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：歐洲跨區域安全危機管理機制協同與國際司法條約義務邊界的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of European crisis-management cooperation and international treaty jurisdiction governance, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение европейского сотрудничества по антикризисным миссиям и международно-правовых договорных механизмов, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la coopération européenne en gestion de crise et des engagements juridictionnels internationaux, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing EU-UK Brussels summit Framework Participation Agreement on civilian crisis-management missions and European Union statement on Tajikistan withdrawal from the Rome Statute of the International Criminal Court.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-23 issue; all cited primary official sources for this article are text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "Remarks by President António Costa at the press conference following the EU-UK summit of 20 November 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/remarks-by-president-antonio-costa-at-the-press-conference-following-the-eu-uk-summit-of-20-november-2026/",
+          "publisher": "欧洲理事会（European Council）"
+        },
+        {
+          "date": "2026-11-22",
+          "title": "Tajikistan: Statement by the High Representative on behalf of the European Union on Tajikistan's withdrawal from the Rome Statute of the International Criminal Court",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/22/tajikistan-statement-by-the-high-representative-on-behalf-of-the-european-union-on-tajikistan-s-withdrawal-from-the-rome-statute-of-the-international-criminal-court/",
+          "publisher": "欧盟理事会（Council of the European Union）"
+        }
+      ]
+    },
+    {
+      "slug": "unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23",
+      "article": "unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23",
+      "category": "energy",
+      "localPath": "/news-media/2026-11-23/unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23-editorial.webp",
+      "publicPath": "/news-media/2026-11-23/unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23-editorial.webp",
+      "fileName": "unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23-editorial.webp",
+      "filename": "unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 14540,
+      "byteSize": 14540,
+      "sha256": "52b9ff46f09c359795c8633aad3116e5996cdd7febea004fdd16efdbc12bde45",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明安塔利亚《联合国气候变化框架公约》第三十一次缔约方大会（COP31）闭幕全会成果与分歧及美国联邦能源管理委员会（FERC）11月电网与液化天然气基础设施审批令主题，并非安塔利亚或华盛顿现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明安塔利亚《联合国气候变化框架公约》第三十一次缔约方大会（COP31）闭幕全会成果与分歧及美国联邦能源管理委员会（FERC）11月电网与液化天然气基础设施审批令主题，并非安塔利亚或华盛顿现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明安塔利亞《聯合國氣候變化綱要公約》第三十一次締約方大會（COP31）閉幕全會成果與分歧及美國聯邦能源管理委員會（FERC）11月電網與液化天然氣基礎設施審批令主題，並非安塔利亞或華盛頓現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of UNFCCC Executive Secretary Simon Stiell's closing plenary remarks at COP31 in Antalya and the U.S. Federal Energy Regulatory Commission November 2026 grid and LNG infrastructure orders, not an actual photograph from Antalya or Washington.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу о заключительном пленарном заседании климатической конференции COP31 в Анталье и ноябрьских решениях Федеральной комиссии по регулированию энергетики США (FERC) по электросетям и газовой инфраструктуре, не являющееся реальной фотографией из Антальи или Вашингтона.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de la plénière de clôture de la COP31 à Antalya et des décisions de novembre 2026 de la Federal Energy Regulatory Commission (FERC) américaine sur les réseaux électriques et les infrastructures gazières, sans constituer une photographie réelle d'Antalya ou de Washington."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：全球电气化转型路线与跨区域输电网及天然气基础设施调度的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：全球電氣化轉型路線與跨區域輸電網及天然氣基礎設施調度的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of global electrification delivery and electric transmission and gas infrastructure regulation, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение глобальной электрификации и регулирования магистральных электросетей и газовой инфраструктуры, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle des engagements mondiaux d'électrification et de la régulation des réseaux électriques et gaziers, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing COP31 Antalya closing plenary climate and electrification outcomes alongside U.S. FERC November 2026 natural gas liquefaction, pipeline, and electric grid transmission orders.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-23 issue; all cited primary official sources for this article are text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-22",
+          "title": "UN Climate Change Executive Secretary Simon Stiell remarks at the Closing Plenary of COP31",
+          "url": "https://unfccc.int/news/un-climate-change-executive-secretary-simon-stiell-remarks-at-the-closing-plenary-of-cop31",
+          "publisher": "《联合国气候变化框架公约》秘书处（UNFCCC）"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "Summaries | November 2026 Commission Meeting",
+          "url": "https://www.ferc.gov/news-events/news/summaries-november-2026-commission-meeting",
+          "publisher": "美国联邦能源管理委员会（FERC）"
+        }
+      ]
+    },
+    {
+      "slug": "workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23",
+      "article": "workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23",
+      "category": "work-life",
+      "localPath": "/news-media/2026-11-23/workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23-editorial.webp",
+      "publicPath": "/news-media/2026-11-23/workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23-editorial.webp",
+      "fileName": "workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23-editorial.webp",
+      "filename": "workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 8662,
+      "byteSize": 8662,
+      "sha256": "dbdbe2b316a7b9729a96a31c7566a59f94bc2d0c76a012b1a575d187be5c31f0",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明中国人力资源社会保障部推进2026年全国城市联合招聘高校毕业生秋季专场活动释放551.5万个岗位及《技能人才评价条例（征求意见稿）》公开征求意见主题，并非招聘会或政务机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明中国人力资源社会保障部推进2026年全国城市联合招聘高校毕业生秋季专场活动释放551.5万个岗位及《技能人才评价条例（征求意见稿）》公开征求意见主题，并非招聘会或政务机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明中國人力資源社會保障部推進2026年全國城市聯合招聘高校畢業生秋季專場活動釋放551.5萬個職缺及《技能人才評價條例（徵求意見稿）》公開徵求意見主題，並非徵才活動或政務機構現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of China's Ministry of Human Resources and Social Security 2026 autumn urban joint graduate recruitment campaign providing 5.515 million job openings and public consultation on China's first administrative regulation governing skilled talent evaluation, not an actual job fair photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу об осенней общенациональной кампании трудоустройства выпускников вузов Министерства трудовых ресурсов и социального обеспечения КНР (5,515 млн вакансий) и общественном обсуждении первого административного регламента об оценке квалифицированных кадров, не являющееся реальной фотографией с ярмарки вакансий.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de la campagne nationale d'automne 2026 de recrutement des jeunes diplômés du ministère chinois des Ressources humaines et de la Sécurité sociale (5,515 millions de postes) et de la consultation sur le premier règlement administratif encadrant l'évaluation des talents qualifiés, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：青年高校毕业生重点产业链岗位对接与技能人才等级评价法治化的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：青年高校畢業生重點產業鏈職缺對接與技能人才等級評價法治化的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of graduate labor-market matching across emerging industries and standardized occupational skill certification governance, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение кадрового сопряжения выпускников с высокотехнологичными отраслями и правового регулирования сертификации профессиональных навыков, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de l'appariement professionnel des diplômés dans les filières émergentes et de l'encadrement juridique des certifications de compétences, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing China Ministry of Human Resources and Social Security 2026 autumn joint urban graduate recruitment campaign supplying 5.515 million jobs and draft administrative regulation standardizing skilled talent evaluation.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-23 issue; all cited primary official sources for this article are text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "2026年全国城市联合招聘高校毕业生秋季专场活动扎实推进",
+          "url": "https://chrm.mohrss.gov.cn/?post_type=post&p=17555",
+          "publisher": "中华人民共和国人力资源和社会保障部（中国人力资源市场网）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "规范技能人才评价活动首部行政法规征求意见",
+          "url": "https://chrm.mohrss.gov.cn/?post_type=post&p=17546",
+          "publisher": "中国人力资源市场网（新华社）"
         }
       ]
     }

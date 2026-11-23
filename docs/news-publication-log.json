@@ -8260,7 +8260,7 @@
       "issue": "2026-11-23",
       "publicationDate": "2026-11-23",
       "publicationStatus": "release-candidate",
-      "dateNote": "Standalone special report on NVIDIA Board reinstating Jensen Huang as President, CEO, and Director on November 23, 2026, grounded in official NVIDIA Newsroom, SEC Form 8-K Exhibit 99.1, NVIDIA China official blog, and November 8/12 board releases.",
+      "dateNote": "Full 6-desk five-locale daily issue led by the standalone special report on NVIDIA Board reinstating Jensen Huang as President, CEO, and Director on November 23, 2026, alongside 5 primary-source reports across innovation, business, energy, work-life, and current-affairs.",
       "language": "zh-CN",
       "languages": [
         "zh-CN",
@@ -8314,6 +8314,134 @@
               "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
               "publisher": "英伟达董事会",
               "footnote": 5,
+              "verificationDate": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "translationKey": "oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23",
+          "path": "content/issues/2026-11-23/zh-CN/oncology-fda-solid-tumor-ind-rare-neuro-drug-approvals-2026-11-23.md",
+          "eventDate": "2026-11-18",
+          "sourceDate": "2026-11-18",
+          "sources": [
+            {
+              "date": "2026-11-18",
+              "title": "FDA Approves First Drug to Treat Neurological Symptoms of Type 3 Gaucher Disease",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
+              "publisher": "美国食品药品监督管理局（FDA）",
+              "footnote": 1,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "FDA Approves First Drug Shown to Help Patients with Infantile-Onset Niemann-Pick Disease Type C Live Longer",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-shown-help-patients-infantile-onset-niemann-pick-disease-type-c-live-longer",
+              "publisher": "美国食品药品监督管理局（FDA）",
+              "footnote": 2,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-10",
+              "title": "Early-Phase IND Protocol Recommendations for Solid Tumors; Draft Guidance for Industry",
+              "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/early-phase-ind-protocol-recommendations-solid-tumors-draft-guidance-industry",
+              "publisher": "美国食品药品监督管理局（FDA）肿瘤卓越中心",
+              "footnote": 3,
+              "verificationDate": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "translationKey": "sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23",
+          "path": "content/issues/2026-11-23/zh-CN/sovereign-usd-bond-china-mof-hk-ecb-dlt-collateral-2026-11-23.md",
+          "eventDate": "2026-11-23",
+          "sourceDate": "2026-11-23",
+          "sources": [
+            {
+              "date": "2026-11-23",
+              "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+              "publisher": "欧洲中央银行（ECB）",
+              "footnote": 1,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "财政部在香港成功发行美元主权债券",
+              "url": "https://www.mof.gov.cn/zhengwuxinxi/caizhengxinwen/202611/t20261120_4005035.htm",
+              "publisher": "中华人民共和国财政部",
+              "footnote": 2,
+              "verificationDate": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "translationKey": "summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23",
+          "path": "content/issues/2026-11-23/zh-CN/summit-eu-uk-civilian-missions-fpa-tajikistan-icc-withdrawal-2026-11-23.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "date": "2026-11-20",
+              "title": "Remarks by President António Costa at the press conference following the EU-UK summit of 20 November 2026",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/remarks-by-president-antonio-costa-at-the-press-conference-following-the-eu-uk-summit-of-20-november-2026/",
+              "publisher": "欧洲理事会（European Council）",
+              "footnote": 1,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-22",
+              "title": "Tajikistan: Statement by the High Representative on behalf of the European Union on Tajikistan's withdrawal from the Rome Statute of the International Criminal Court",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/22/tajikistan-statement-by-the-high-representative-on-behalf-of-the-european-union-on-tajikistan-s-withdrawal-from-the-rome-statute-of-the-international-criminal-court/",
+              "publisher": "欧盟理事会（Council of the European Union）",
+              "footnote": 2,
+              "verificationDate": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "translationKey": "unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23",
+          "path": "content/issues/2026-11-23/zh-CN/unfccc-cop31-antalya-closing-ferc-grid-gas-orders-2026-11-23.md",
+          "eventDate": "2026-11-22",
+          "sourceDate": "2026-11-22",
+          "sources": [
+            {
+              "date": "2026-11-22",
+              "title": "UN Climate Change Executive Secretary Simon Stiell remarks at the Closing Plenary of COP31",
+              "url": "https://unfccc.int/news/un-climate-change-executive-secretary-simon-stiell-remarks-at-the-closing-plenary-of-cop31",
+              "publisher": "《联合国气候变化框架公约》秘书处（UNFCCC）",
+              "footnote": 1,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-19",
+              "title": "Summaries | November 2026 Commission Meeting",
+              "url": "https://www.ferc.gov/news-events/news/summaries-november-2026-commission-meeting",
+              "publisher": "美国联邦能源管理委员会（FERC）",
+              "footnote": 2,
+              "verificationDate": "2026-11-23"
+            }
+          ]
+        },
+        {
+          "translationKey": "workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23",
+          "path": "content/issues/2026-11-23/zh-CN/workforce-mohrss-autumn-graduate-hiring-skill-regulation-2026-11-23.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "date": "2026-11-20",
+              "title": "2026年全国城市联合招聘高校毕业生秋季专场活动扎实推进",
+              "url": "https://chrm.mohrss.gov.cn/?post_type=post&p=17555",
+              "publisher": "中华人民共和国人力资源和社会保障部（中国人力资源市场网）",
+              "footnote": 1,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "规范技能人才评价活动首部行政法规征求意见",
+              "url": "https://chrm.mohrss.gov.cn/?post_type=post&p=17546",
+              "publisher": "中国人力资源市场网（新华社）",
+              "footnote": 2,
               "verificationDate": "2026-11-23"
             }
           ]
