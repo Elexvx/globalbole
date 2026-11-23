@@ -8254,6 +8254,73 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-11-23-zh-CN",
+      "issue": "2026-11-23",
+      "publicationDate": "2026-11-23",
+      "publicationStatus": "release-candidate",
+      "dateNote": "Standalone special report on NVIDIA Board reinstating Jensen Huang as President, CEO, and Director on November 23, 2026, grounded in official NVIDIA Newsroom, SEC Form 8-K Exhibit 99.1, NVIDIA China official blog, and November 8/12 board releases.",
+      "language": "zh-CN",
+      "languages": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articles": [
+        {
+          "translationKey": "nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23",
+          "path": "content/issues/2026-11-23/zh-CN/nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23.md",
+          "eventDate": "2026-11-23",
+          "sourceDate": "2026-11-23",
+          "sources": [
+            {
+              "date": "2026-11-23",
+              "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+              "publisher": "英伟达新闻中心（NVIDIA Newsroom）",
+              "footnote": 1,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "EX-99.1: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+              "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+              "publisher": "美国证券交易委员会（SEC）EDGAR档案",
+              "footnote": 2,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "NVIDIA 董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
+              "url": "https://blogs.nvidia.cn/blog/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director/",
+              "publisher": "英伟达中国官方博客",
+              "footnote": 3,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-12",
+              "title": "NVIDIA Announces CEO Transition",
+              "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/",
+              "publisher": "英伟达投资者关系部",
+              "footnote": 4,
+              "verificationDate": "2026-11-23"
+            },
+            {
+              "date": "2026-11-08",
+              "title": "Statement From NVIDIA Board of Directors",
+              "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+              "publisher": "英伟达董事会",
+              "footnote": 5,
+              "verificationDate": "2026-11-23"
+            }
+          ]
+        }
+      ],
+      "review": "docs/news-publication-review-2026-11-23.json",
+      "mediaAudit": "docs/news-media/2026-11-23/provenance.json"
     }
   ],
   "revisions": [

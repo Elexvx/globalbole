@@ -1,0 +1,74 @@
+{
+  "issue": "2026-11-23",
+  "mode": "standalone_special_report",
+  "screenedCandidates": 3,
+  "publishedCount": 1,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23",
+      "category": "technology",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "mediaKind": "ai_generated_editorial_illustration",
+      "mediaPath": "/news-media/2026-11-23/nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23-editorial.webp",
+      "sources": [
+        {
+          "date": "2026-11-23",
+          "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "publisher": "英伟达新闻中心（NVIDIA Newsroom）"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "EX-99.1: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+          "publisher": "美国证券交易委员会（SEC）EDGAR档案"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "NVIDIA 董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
+          "url": "https://blogs.nvidia.cn/blog/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director/",
+          "publisher": "英伟达中国官方博客"
+        },
+        {
+          "date": "2026-11-12",
+          "title": "NVIDIA Announces CEO Transition",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/",
+          "publisher": "英伟达投资者关系部"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Statement From NVIDIA Board of Directors",
+          "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+          "publisher": "英伟达董事会"
+        }
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "slug": "oecd-indonesia-economic-survey-media-advisory-2026-11-23",
+      "category": "business",
+      "sourceDate": "2026-11-20",
+      "title": "OECD Economic Survey of Indonesia 2026 — Media Advisory for Thursday 26 November",
+      "url": "https://www.oecd.org/en/about/news/media-advisories/2026/11/oecd-economic-survey-of-indonesia-2026-thursday-26-november.html",
+      "publisher": "经济合作与发展组织（OECD）",
+      "reason": "系定于2026年11月26日在雅加达举行的印尼经济调查发布会事先媒体预告，尚无正式调查报告数据发布，暂缓成稿。"
+    },
+    {
+      "slug": "ema-pms-pui-api-qa-clinic-notice-2026-11-23",
+      "category": "innovation",
+      "sourceDate": "2026-11-12",
+      "title": "PMS Q&A clinic: Product User Interface (PUI) and Application Programming Interface (API) — November 2026",
+      "url": "https://www.ema.europa.eu/en/events/pms-qa-clinic-product-user-interface-pui-application-programming-interface-api-november-2026",
+      "publisher": "欧洲药品管理局（EMA）",
+      "reason": "系定于2026年11月25日举行的产品管理系统（PMS）用户界面与API常规1小时技术答疑线上活动报名通知，无新增药品监管审批或临床政策增量，暂缓成稿。"
+    }
+  ]
+}

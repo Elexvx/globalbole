@@ -1,0 +1,77 @@
+{
+  "issue": "2026-11-23",
+  "generatedAt": "2026-11-23T15:30:00Z",
+  "assets": [
+    {
+      "slug": "nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23",
+      "article": "nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23",
+      "category": "technology",
+      "localPath": "/news-media/2026-11-23/nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23-editorial.webp",
+      "publicPath": "/news-media/2026-11-23/nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23-editorial.webp",
+      "fileName": "nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23-editorial.webp",
+      "filename": "nvidia-board-reinstates-jensen-huang-ceo-governance-2026-11-23-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 23800,
+      "byteSize": 23800,
+      "sha256": "0c235d90be5d52328d00962b007192b729ff518426971ca06fbcd879e908168d",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英伟达（NVIDIA）董事会一致投票恢复黄仁勋总裁、首席执行官及董事职务与配套国家安全合规治理架构主题，并非英伟达总部或董事会现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英伟达（NVIDIA）董事会一致投票恢复黄仁勋总裁、首席执行官及董事职务与配套国家安全合规治理架构主题，并非英伟达总部或董事会现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明輝達（NVIDIA）董事會一致投票恢復黃仁勳總裁、執行長及董事職務與配套國家安全合規治理架構主題，並非輝達總部或董事會現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of the NVIDIA Board of Directors unanimously reinstating Jensen Huang as President, Chief Executive Officer, and Board Director alongside enhanced national security compliance governance, not an actual photograph from NVIDIA headquarters.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение к материалу о единогласном решении совета директоров NVIDIA восстановить Дженсена Хуанга в должностях президента, генерального директора и члена совета директоров на фоне усиления комплаенс-архитектуры национальной безопасности, не являющееся реальной фотографией из штаб-квартиры NVIDIA.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de la décision unanime du conseil d'administration de NVIDIA de réintégrer Jensen Huang aux fonctions de président, directeur général et administrateur avec une architecture renforcée de conformité et de sécurité nationale, sans constituer une photographie réelle du siège de NVIDIA."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：半导体算力核心架构与董事会合规治理监督体系协同的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：半導體算力核心架構與董事會合規治理監督體系協同的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of accelerated computing leadership and board-level compliance governance oversight, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение руководства вычислительной инфраструктурой и корпоративного комплаенс-надзора совета директоров, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la direction des infrastructures de calcul accéléré et de la gouvernance de conformité du conseil d'administration, et non photographie d'actualité."
+      },
+      "prompt": "Conceptual editorial illustration representing accelerated computing governance and board-level national security compliance oversight following NVIDIA Board reinstatement of Jensen Huang as President, CEO, and Director.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-23 standalone special report; all five cited official NVIDIA and SEC primary sources are text-only releases with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-23",
+          "title": "NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+          "publisher": "英伟达新闻中心（NVIDIA Newsroom）"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "EX-99.1: NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm",
+          "publisher": "美国证券交易委员会（SEC）EDGAR档案"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "NVIDIA 董事会恢复黄仁勋总裁、首席执行官及董事会成员职务",
+          "url": "https://blogs.nvidia.cn/blog/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director/",
+          "publisher": "英伟达中国官方博客"
+        },
+        {
+          "date": "2026-11-12",
+          "title": "NVIDIA Announces CEO Transition",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-CEO-Transition/",
+          "publisher": "英伟达投资者关系部"
+        },
+        {
+          "date": "2026-11-08",
+          "title": "Statement From NVIDIA Board of Directors",
+          "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+          "publisher": "英伟达董事会"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}
