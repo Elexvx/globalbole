@@ -1,0 +1,330 @@
+{
+  "issue": "2026-11-24",
+  "generatedAt": "2026-11-24T04:20:00Z",
+  "assets": [
+    {
+      "slug": "uk-sovereign-ai-social-care-cyber-standards-2026-11-24",
+      "article": "uk-sovereign-ai-social-care-cyber-standards-2026-11-24",
+      "category": "technology",
+      "localPath": "/news-media/2026-11-24/uk-sovereign-ai-social-care-cyber-standards-2026-11-24-editorial.webp",
+      "publicPath": "/news-media/2026-11-24/uk-sovereign-ai-social-care-cyber-standards-2026-11-24-editorial.webp",
+      "fileName": "uk-sovereign-ai-social-care-cyber-standards-2026-11-24-editorial.webp",
+      "filename": "uk-sovereign-ai-social-care-cyber-standards-2026-11-24-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 76934,
+      "byteSize": 76934,
+      "sha256": "7dcb6a821e76b39f4cfefa16015aeb6c5e58ddbb23265aaa41f6ee6d785fb3f9",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明主权人工智能防务仿真基础设施、公共服务AI合规导则与消费级终端网络安全标识标准主题，并非官方机构或实验现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明主权人工智能防务仿真基础设施、公共服务AI合规导则与消费级终端网络安全标识标准主题，并非官方机构或实验现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明主權人工智慧防務仿真基礎設施、公共服務AI合規導則與消費級終端網路安全標識標準主題，並非官方機構或實驗現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of sovereign AI simulation infrastructure, public social care AI governance, and smart-home cybersecurity labeling standards, not an actual on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение инфраструктуры симуляции суверенного ИИ, норм применения ИИ в социальном обеспечении и стандартов кибермаркировки бытовых смарт-устройств, не являющееся реальной фотографией с места событий.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de l'infrastructure souveraine de simulation d'IA, des lignes directrices pour l'IA dans l'action sociale et des normes d'étiquetage de cybersécurité pour appareils connectés, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：主权人工智能仿真基础设施、公共社会照护数字治理与消费级智能终端网络安全标识标准的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：主權人工智慧仿真基礎設施、公共社會照護數位治理與消費級智慧終端網路安全標識標準的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of sovereign AI simulation infrastructure, public social care AI governance, and smart-home cybersecurity labeling standards, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение инфраструктуры симуляции суверенного ИИ, регулирования ИИ в социальной сфере и стандартов кибермаркировки умных устройств, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de l'infrastructure souveraine de simulation d'IA, de la gouvernance de l'IA dans les services sociaux et des normes d'étiquetage de cybersécurité, et non photographie d'actualité."
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of deep slate blue and warm alabaster matte cardstock. On a low rectangular slab of honed charcoal basalt sit an unbranded brushed titanium computing core module, a translucent sapphire optical lens block, and a precision solid brass mortise lock cylinder. Crisp directional studio side-lighting casts soft geometric shadows across the matte tabletop with shallow depth of field. Pure physical objects only, no circular tiered pedestals, no text, no letters, no numbers, no measurement scales, no logos, no faces, no flags, no maps, no charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-24 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-23",
+          "title": "Sovereign AI and National Security Strategic Investment Fund backing British autonomous defence systems firm",
+          "url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+          "publisher": "英国政府内阁办公厅（Cabinet Office）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "New AI guidance to cut paperwork and free more time for care",
+          "url": "https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care",
+          "publisher": "英国卫生与社会保障部及英国教育部（DHSC & DfE）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "关于对《网络安全标识消费类智能门锁安全要求》等3项网络安全标准实践指南公开征求意见的通知",
+          "url": "https://www.cac.gov.cn/2026-11/20/c_1796931128243078.htm",
+          "publisher": "中央网络安全和信息化委员会办公室（全国网络安全标准化技术委员会秘书处）"
+        }
+      ]
+    },
+    {
+      "slug": "wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24",
+      "article": "wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24",
+      "category": "innovation",
+      "localPath": "/news-media/2026-11-24/wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24-editorial.webp",
+      "publicPath": "/news-media/2026-11-24/wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24-editorial.webp",
+      "fileName": "wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24-editorial.webp",
+      "filename": "wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 77402,
+      "byteSize": 77402,
+      "sha256": "7f75f5ec00eb7775f6b7b4e83bbc117d79dbfd019524da3c20c8b250e2a5435c",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明全球新通用顶级域名知识产权争议解决机制与科技创新集群专利协同格局主题，并非官方机构或实验现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明全球新通用顶级域名知识产权争议解决机制与科技创新集群专利协同格局主题，并非官方机构或实验现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明全球新通用頂級網域名稱智慧財產權爭議解決機制與科技創新集群專利協同格局主題，並非官方機構或實驗現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of global top-level domain intellectual property dispute resolution and science cluster patent networks, not an actual on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение механизмов разрешения споров по новым доменам верхнего уровня и структуры патентной активности инновационных кластеров, не являющееся реальной фотографией с места событий.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse des mécanismes de règlement des litiges sur les nouveaux domaines de premier niveau et des réseaux de brevets des pôles d'innovation, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：全球顶级域名知识产权争议解决机制与半导体光电创新集群专利产学研网络的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：全球頂級網域名稱智慧財產權爭議解決機制與半導體光電創新集群專利產學研網路的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of global top-level domain intellectual property dispute resolution and science cluster semiconductor patent networks, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение разрешения споров по доменным именам верхнего уровня и патентных сетей научно-технологических кластеров, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle du règlement des litiges relatifs aux noms de domaine de premier niveau et des réseaux de brevets semi-conducteurs des pôles scientifiques, et non photographie d'actualité."
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of muted cobalt blue and warm cream matte cardstock. On a low rectangular slab of frosted architectural glass sit three unbranded interlocked clear optical glass prisms, an unbranded polished silicon wafer fragment with iridescent micro-grid reflection, and a solid brushed bronze routing node cube. Soft directional studio side-lighting creates delicate refraction and clean shadows across the tabletop. Pure physical objects only, no circular tiered pedestals, no text, no letters, no numbers, no measurement scales, no logos, no faces, no flags, no maps, no charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-24 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-19",
+          "title": "ICANN's 2026 New gTLD Program Reaches String Confirmation Day and Opens Objection Filing Period",
+          "url": "https://www.wipo.int/en/web/amc/w/news-domain-name-disputes/2026/icann-2026-new-gtld-program-reaches-string-confirmation-day-and-opens-objection-filing-period",
+          "publisher": "世界知识产权组织仲裁与调解中心（WIPO AMC）"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "WIPO China: Wuhan – No. 17 in the 2026 GII Top 100 Clusters",
+          "url": "https://www.wipo.int/en/web/office-china/w/news/2026/wipo-china-wuhan-no.-17-in-the-2026-gii-top-100-clusters",
+          "publisher": "世界知识产权组织中国办事处（WIPO China）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-botswana-dominican-republic-fiscal-anchors-2026-11-24",
+      "article": "imf-botswana-dominican-republic-fiscal-anchors-2026-11-24",
+      "category": "business",
+      "localPath": "/news-media/2026-11-24/imf-botswana-dominican-republic-fiscal-anchors-2026-11-24-editorial.webp",
+      "publicPath": "/news-media/2026-11-24/imf-botswana-dominican-republic-fiscal-anchors-2026-11-24-editorial.webp",
+      "fileName": "imf-botswana-dominican-republic-fiscal-anchors-2026-11-24-editorial.webp",
+      "filename": "imf-botswana-dominican-republic-fiscal-anchors-2026-11-24-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 94992,
+      "byteSize": 94992,
+      "sha256": "e7d422257bbc76ada7d3f2f110b68fcc4b04be31e893de4a9e03b05f0ce9240b",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明新兴经济体中期财政规则锚定、能源价格补贴改革与私营部门多元化转型主题，并非官方机构或实验现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明新兴经济体中期财政规则锚定、能源价格补贴改革与私营部门多元化转型主题，并非官方机构或实验现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明新興經濟體中期財政規則錨定、能源價格補貼改革與私營部門多元化轉型主題，並非官方機構或實驗現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of medium-term fiscal rules, energy subsidy reform, and private-sector diversification in emerging economies, not an actual on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение среднесрочных бюджетных правил, реформы энергетических субсидий и диверсификации развивающихся экономик, не являющееся реальной фотографией с места событий.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse des règles budgétaires à moyen terme, de la réforme des subventions énergétiques et de la diversification du secteur privé dans les économies émergentes, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：新兴经济体中期财政规则锚定、能源补贴机制改革与非资源型增长转型的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：新興經濟體中期財政規則錨定、能源補貼機制改革與非資源型增長轉型的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of medium-term fiscal rules, debt anchors, energy subsidy reform, and economic diversification in emerging markets, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение среднесрочных бюджетных правил, долговых якорей, реформы энергетических субсидий и диверсификации экономики, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle des règles budgétaires à moyen terme, des ancrages d'endettement, de la réforme des subventions énergétiques et de la diversification économique, et non photographie d'actualité."
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of warm terracotta and pale sand matte cardstock. On a low rectangular slab of unpolished beige travertine stone sit an Octahedral clear quartz crystal specimen, a pair of unbranded precision cylindrical brass balance weights, and a stepped architectural block of brushed steel. Warm directional studio side-lighting casts clean diagonal shadows with shallow depth of field. Pure physical objects only, no circular tiered pedestals, no text, no letters, no numbers, no measurement scales, no logos, no faces, no flags, no maps, no charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-24 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-23",
+          "title": "IMF Staff Completes 2026 Article IV Mission to Botswana",
+          "url": "https://www.imf.org/en/news/articles/2026/11/23/pr26375-imf-staff-completes-2026-article-iv-mission-to-botswana",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "Dominican Republic: Staff Concluding Statement of the 2026 Article IV Mission",
+          "url": "https://www.imf.org/en/news/articles/2026/11/23/cs-112326-dominican-republic-staff-concluding-statement-of-2026-aiv-mission",
+          "publisher": "国际货币基金组织（IMF）"
+        }
+      ]
+    },
+    {
+      "slug": "china-engineering-continuing-education-ecb-wage-tracker-2026-11-24",
+      "article": "china-engineering-continuing-education-ecb-wage-tracker-2026-11-24",
+      "category": "work-life",
+      "localPath": "/news-media/2026-11-24/china-engineering-continuing-education-ecb-wage-tracker-2026-11-24-editorial.webp",
+      "publicPath": "/news-media/2026-11-24/china-engineering-continuing-education-ecb-wage-tracker-2026-11-24-editorial.webp",
+      "fileName": "china-engineering-continuing-education-ecb-wage-tracker-2026-11-24-editorial.webp",
+      "filename": "china-engineering-continuing-education-ecb-wage-tracker-2026-11-24-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 72894,
+      "byteSize": 72894,
+      "sha256": "322c16571c1b58e599d53370ef56baad684d9f1b77693ad8621783ecdf5327b3",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明工程技术人员继续教育学时制度建设与跨国集体谈判结构性薪资演变主题，并非官方机构或职场现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明工程技术人员继续教育学时制度建设与跨国集体谈判结构性薪资演变主题，并非官方机构或职场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明工程技術人員繼續教育學時制度建設與跨國集體談判結構性薪資演變主題，並非官方機構或職場現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of engineering professional continuing-education standards and euro area collective wage bargaining trends, not an actual on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение стандартов непрерывного повышения квалификации инженеров и динамики тарифных зарплат в еврозоне, не являющееся реальной фотографией с места событий.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de l'encadrement des heures de formation continue des ingénieurs et de l'évolution des salaires négociés dans la zone euro, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：工程技术人员终身学习学时考核制度与欧元区集体谈判结构性薪资增长轨迹的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：工程技術人員終身學習學時考核制度與歐元區集體談判結構性薪資增長軌跡的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of engineering continuing-education credit frameworks and euro area structural negotiated wage dynamics, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение системы аттестации непрерывного обучения инженеров и динамики структурного роста зарплат по коллективным договорам в еврозоне, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la réglementation sur la formation continue des ingénieurs et de la trajectoire des salaires négociés dans la zone euro, et non photographie d'actualité."
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of sage green and warm ivory matte cardstock. On a low rectangular slab of pale oiled ash wood sit an unbranded solid brass drafting compass, a precision machined stainless steel vernier caliper jaw without any numbers or markings, and three ascending rectangular blocks of warm copper. Soft natural studio window light from the left creates gentle shadows and crisp metallic highlights. Pure physical objects only, no circular tiered pedestals, no text, no letters, no numbers, no measurement scales, no logos, no faces, no flags, no maps, no charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-24 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-12",
+          "title": "人力资源社会保障部等7部门印发《工程技术人员继续教育规定》",
+          "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-12/640360.shtml",
+          "publisher": "中华人民共和国人力资源和社会保障部（中国就业网）"
+        },
+        {
+          "date": "2026-11-04",
+          "title": "ECB wage tracker suggests slightly higher wage growth in first three quarters of 2027 compared with the full year of 2026",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
+          "publisher": "欧洲中央银行（ECB）"
+        }
+      ]
+    },
+    {
+      "slug": "eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24",
+      "article": "eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-11-24/eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24-editorial.webp",
+      "publicPath": "/news-media/2026-11-24/eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24-editorial.webp",
+      "fileName": "eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24-editorial.webp",
+      "filename": "eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 83896,
+      "byteSize": 83896,
+      "sha256": "3b940629d78645c15444bcefdcc8d78ed2c3d7f4b318eb775f92e20b1f2d25ee",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟多年期财政框架特别峰会议程与跨国人道主义医疗救援协同机制主题，并非官方峰会或医疗现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟多年期财政框架特别峰会议程与跨国人道主义医疗救援协同机制主题，并非官方峰会或医疗现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟多年期財政框架特別峰會議程與跨國人道主義醫療救援協同機制主題，並非官方峰會或醫療現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of European Council multilateral budget governance and international humanitarian medical evacuation coordination, not an actual on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение повестки внеочередного саммита Европейского совета по многолетнему бюджету и международной гуманитарной медицинской координации, не являющееся реальной фотографией с места событий.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse du calendrier du Conseil européen extraordinaire sur le cadre financier pluriannuel et de la coordination médicale humanitaire internationale, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：欧洲理事会多年期财政框架峰会议程与跨国人道主义医疗转运机制的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：歐洲理事會多年期財政框架峰會議程與跨國人道主義醫療轉運機制的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of European Council multilateral budget governance and international humanitarian medical evacuation coordination, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение многостороннего бюджетного планирования Европейского совета и международной гуманитарной медицинской эвакуации, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la gouvernance budgétaire multilatérale du Conseil européen et de la coordination humanitaire d'évacuation médicale, et non photographie d'actualité."
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of deep navy blue and soft dove grey matte cardstock. On a low rectangular slab of honed white Carrara marble sit a row of unbranded architectural brass columns, a clear borosilicate glass medical ampoule resting on a folded white linen square, and a smooth olivewood gavel head. Balanced studio side-lighting casts calm architectural shadows with shallow depth of field. Pure physical objects only, no circular tiered pedestals, no text, no letters, no numbers, no measurement scales, no logos, no faces, no flags, no maps, no charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-24 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-20",
+          "title": "Forward look: 23 November - 6 December 2026",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/forward-look-2026/",
+          "publisher": "欧盟理事会与欧洲理事会总秘书处（Consilium）"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "Second wave of Gaza children arrive for specialist NHS treatment",
+          "url": "https://www.gov.uk/government/news/second-wave-of-gaza-children-arrive-for-specialist-nhs-treatment",
+          "publisher": "英国卫生与社会保障部及英国外交、联邦和发展事务部（DHSC & FCDO）"
+        }
+      ]
+    },
+    {
+      "slug": "us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24",
+      "article": "us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24",
+      "category": "energy",
+      "localPath": "/news-media/2026-11-24/us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24-editorial.webp",
+      "publicPath": "/news-media/2026-11-24/us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24-editorial.webp",
+      "fileName": "us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24-editorial.webp",
+      "filename": "us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 117364,
+      "byteSize": 117364,
+      "sha256": "ec1160a9364b9c580f5baebc41a122716a5d0ca92db0ca6308c845bff961b7f9",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明冬季负荷高峰下区域电网紧急可靠性调度与可调度基荷容量保障主题，并非电厂或变电站现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明冬季负荷高峰下区域电网紧急可靠性调度与可调度基荷容量保障主题，并非电厂或变电站现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明冬季負荷高峰下區域電網緊急可靠性調度與可調度基載容量保障主題，並非電廠或變電站現場照片。",
+        "en": "AI-generated editorial illustration: conceptual visual accompanying coverage of regional high-voltage grid emergency dispatch and winter baseload generation reliability, not an actual on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение экстренной диспетчеризации региональных энергосистем и обеспечения резервов базовой мощности в зимний пик, не являющееся реальной фотографией с места событий.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel conceptuel accompagnant l'analyse de la régulation d'urgence des réseaux électriques régionaux et du maintien de la capacité de base pilotable en période de pointe hivernale, sans constituer une photographie réelle."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：冬季负荷高峰跨区域输电网可靠性调度与可调度基荷发电容量储备的概念画面，并非新闻现场照片。",
+        "zh-TW": "AI生成概念示意圖：冬季負荷高峰跨區域輸電網可靠性調度與可調度基載發電容量儲備的概念畫面，並非新聞現場照片。",
+        "en": "AI-generated editorial illustration: a conceptual depiction of regional high-voltage transmission grid reliability and dispatchable winter baseload generation capacity, not a news photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальное изображение надежности высоковольтных энергосетей и диспетчеризируемой базовой генерации в период зимних пиковых нагрузок, не репортажная фотография.",
+        "fr": "Illustration conceptuelle générée par l'IA : représentation conceptuelle de la fiabilité des réseaux de transport à haute tension et de la capacité de production électrique de base pilotable en hiver, et non photographie d'actualité."
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of dark storm grey and warm amber-ochre matte cardstock. On a low rectangular slab of dark anthracite slate sit a heavy unbranded braided copper high-voltage busbar segment, a ribbed glazed porcelain electrical transmission insulator disc, and a frosted acrylic block catching a warm golden rim light. Dramatic studio side-lighting emphasizes the metallic copper weave and ceramic glaze texture against cool winter shadows. Pure physical objects only, no circular tiered pedestals, no text, no letters, no numbers, no measurement scales, no logos, no faces, no flags, no maps, no charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-24 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-18",
+          "title": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
+          "url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        },
+        {
+          "date": "2026-11-14",
+          "title": "Energy Secretary Keeps Critical, Coal-Fired Generation Operational Ahead of Winter in the Midwest",
+          "url": "https://www.energy.gov/articles/energy-secretary-keeps-critical-coal-fired-generation-operational-ahead-winter-midwest",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": [],
+  "sourceDocument": {
+    "title": "Globalbole_2026_11_24_Illustrations",
+    "documentId": "1NfMns4sXCGkQ6PZh46DIKjN2zh4GZza_0Ft40KpaimU",
+    "url": "https://docs.google.com/document/d/1NfMns4sXCGkQ6PZh46DIKjN2zh4GZza_0Ft40KpaimU/edit"
+  }
+}

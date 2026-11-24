@@ -8449,6 +8449,177 @@
       ],
       "review": "docs/news-publication-review-2026-11-23.json",
       "mediaAudit": "docs/news-media/2026-11-23/provenance.json"
+    },
+    {
+      "id": "2026-11-24-zh-CN",
+      "issue": "2026-11-24",
+      "publicationDate": "2026-11-24",
+      "publicationStatus": "release-candidate",
+      "dateNote": "Full 6-desk five-locale daily issue for 2026-11-24 covering UK Sovereign AI Fund & NSSIF defense simulation investment + social care AI guidance + CAC smart-home cybersecurity label standards, WIPO ICANN 2026 New gTLD objection window & GII Wuhan cluster analysis, IMF 2026 Article IV consultations for Botswana and the Dominican Republic, China 7-ministry Continuing Education Regulations for Engineering Professionals & ECB Wage Tracker through Q3 2027, EU Special European Council MFF/Ukraine agenda & UK-WHO second wave Gaza children medical evacuation, and U.S. DOE PJM/MISO winter grid emergency orders.",
+      "language": "zh-CN",
+      "languages": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articles": [
+        {
+          "translationKey": "uk-sovereign-ai-social-care-cyber-standards-2026-11-24",
+          "path": "content/issues/2026-11-24/zh-CN/uk-sovereign-ai-social-care-cyber-standards-2026-11-24.md",
+          "eventDate": "2026-11-23",
+          "sourceDate": "2026-11-23",
+          "sources": [
+            {
+              "date": "2026-11-23",
+              "title": "Sovereign AI and National Security Strategic Investment Fund backing British autonomous defence systems firm",
+              "url": "https://www.gov.uk/government/news/sovereign-ai-and-national-security-strategic-investment-fund-backing-british-autonomous-defence-systems-firm",
+              "publisher": "英国政府内阁办公厅（Cabinet Office）",
+              "footnote": 1,
+              "verificationDate": "2026-11-24"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "New AI guidance to cut paperwork and free more time for care",
+              "url": "https://www.gov.uk/government/news/new-ai-guidance-to-cut-paperwork-and-free-more-time-for-care",
+              "publisher": "英国卫生与社会保障部及英国教育部（DHSC & DfE）",
+              "footnote": 2,
+              "verificationDate": "2026-11-24"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "关于对《网络安全标识消费类智能门锁安全要求》等3项网络安全标准实践指南公开征求意见的通知",
+              "url": "https://www.cac.gov.cn/2026-11/20/c_1796931128243078.htm",
+              "publisher": "中央网络安全和信息化委员会办公室（全国网络安全标准化技术委员会秘书处）",
+              "footnote": 3,
+              "verificationDate": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "translationKey": "wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24",
+          "path": "content/issues/2026-11-24/zh-CN/wipo-icann-new-gtld-string-confirmation-gii-wuhan-cluster-2026-11-24.md",
+          "eventDate": "2026-11-19",
+          "sourceDate": "2026-11-19",
+          "sources": [
+            {
+              "date": "2026-11-19",
+              "title": "ICANN's 2026 New gTLD Program Reaches String Confirmation Day and Opens Objection Filing Period",
+              "url": "https://www.wipo.int/en/web/amc/w/news-domain-name-disputes/2026/icann-2026-new-gtld-program-reaches-string-confirmation-day-and-opens-objection-filing-period",
+              "publisher": "世界知识产权组织仲裁与调解中心（WIPO AMC）",
+              "footnote": 1,
+              "verificationDate": "2026-11-24"
+            },
+            {
+              "date": "2026-11-18",
+              "title": "WIPO China: Wuhan – No. 17 in the 2026 GII Top 100 Clusters",
+              "url": "https://www.wipo.int/en/web/office-china/w/news/2026/wipo-china-wuhan-no.-17-in-the-2026-gii-top-100-clusters",
+              "publisher": "世界知识产权组织中国办事处（WIPO China）",
+              "footnote": 2,
+              "verificationDate": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "translationKey": "imf-botswana-dominican-republic-fiscal-anchors-2026-11-24",
+          "path": "content/issues/2026-11-24/zh-CN/imf-botswana-dominican-republic-fiscal-anchors-2026-11-24.md",
+          "eventDate": "2026-11-23",
+          "sourceDate": "2026-11-23",
+          "sources": [
+            {
+              "date": "2026-11-23",
+              "title": "IMF Staff Completes 2026 Article IV Mission to Botswana",
+              "url": "https://www.imf.org/en/news/articles/2026/11/23/pr26375-imf-staff-completes-2026-article-iv-mission-to-botswana",
+              "publisher": "国际货币基金组织（IMF）",
+              "footnote": 1,
+              "verificationDate": "2026-11-24"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "Dominican Republic: Staff Concluding Statement of the 2026 Article IV Mission",
+              "url": "https://www.imf.org/en/news/articles/2026/11/23/cs-112326-dominican-republic-staff-concluding-statement-of-2026-aiv-mission",
+              "publisher": "国际货币基金组织（IMF）",
+              "footnote": 2,
+              "verificationDate": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "translationKey": "china-engineering-continuing-education-ecb-wage-tracker-2026-11-24",
+          "path": "content/issues/2026-11-24/zh-CN/china-engineering-continuing-education-ecb-wage-tracker-2026-11-24.md",
+          "eventDate": "2026-11-12",
+          "sourceDate": "2026-11-12",
+          "sources": [
+            {
+              "date": "2026-11-12",
+              "title": "人力资源社会保障部等7部门印发《工程技术人员继续教育规定》",
+              "url": "https://chinajob.mohrss.gov.cn/h5/c/2026-11-12/640360.shtml",
+              "publisher": "中华人民共和国人力资源和社会保障部（中国就业网）",
+              "footnote": 1,
+              "verificationDate": "2026-11-24"
+            },
+            {
+              "date": "2026-11-04",
+              "title": "ECB wage tracker suggests slightly higher wage growth in first three quarters of 2027 compared with the full year of 2026",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261104~caf181d7ac.en.html",
+              "publisher": "欧洲中央银行（ECB）",
+              "footnote": 2,
+              "verificationDate": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "translationKey": "eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24",
+          "path": "content/issues/2026-11-24/zh-CN/eu-special-council-mff-ukraine-uk-gaza-medical-evacuation-2026-11-24.md",
+          "eventDate": "2026-11-20",
+          "sourceDate": "2026-11-20",
+          "sources": [
+            {
+              "date": "2026-11-20",
+              "title": "Forward look: 23 November - 6 December 2026",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/forward-look-2026/",
+              "publisher": "欧盟理事会与欧洲理事会总秘书处（Consilium）",
+              "footnote": 1,
+              "verificationDate": "2026-11-24"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "Second wave of Gaza children arrive for specialist NHS treatment",
+              "url": "https://www.gov.uk/government/news/second-wave-of-gaza-children-arrive-for-specialist-nhs-treatment",
+              "publisher": "英国卫生与社会保障部及英国外交、联邦和发展事务部（DHSC & FCDO）",
+              "footnote": 2,
+              "verificationDate": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "translationKey": "us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24",
+          "path": "content/issues/2026-11-24/zh-CN/us-doe-pjm-miso-winter-grid-emergency-orders-2026-11-24.md",
+          "eventDate": "2026-11-18",
+          "sourceDate": "2026-11-18",
+          "sources": [
+            {
+              "date": "2026-11-18",
+              "title": "Energy Secretary Acts to Protect Mid-Atlantic Grid",
+              "url": "https://www.energy.gov/articles/energy-secretary-acts-protect-mid-atlantic-grid-0",
+              "publisher": "美国能源部（U.S. Department of Energy）",
+              "footnote": 1,
+              "verificationDate": "2026-11-24"
+            },
+            {
+              "date": "2026-11-14",
+              "title": "Energy Secretary Keeps Critical, Coal-Fired Generation Operational Ahead of Winter in the Midwest",
+              "url": "https://www.energy.gov/articles/energy-secretary-keeps-critical-coal-fired-generation-operational-ahead-winter-midwest",
+              "publisher": "美国能源部（U.S. Department of Energy）",
+              "footnote": 2,
+              "verificationDate": "2026-11-24"
+            }
+          ]
+        }
+      ],
+      "review": "docs/news-publication-review-2026-11-24.json",
+      "mediaAudit": "docs/news-media/2026-11-24/provenance.json"
     }
   ],
   "revisions": [
