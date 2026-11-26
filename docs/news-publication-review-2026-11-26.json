@@ -1,0 +1,171 @@
+{
+  "issue": "2026-11-26",
+  "reviewedAt": "2026-11-26T04:22:00Z",
+  "totalCandidatesEvaluated": 8,
+  "selectedCount": 6,
+  "deferredCount": 2,
+  "selectedArticles": [
+    {
+      "slug": "eu-quantum-act-sovereign-tech-fund-uk-drone-digital-plates-2026-11-26",
+      "category": "technology",
+      "title": "欧盟提案《量子法案》并筹建主权科技股权基金，英国启动近200万英镑无人机“数字牌照”远距追踪试点",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-26/eu-quantum-act-sovereign-tech-fund-uk-drone-digital-plates-2026-11-26-editorial.webp",
+      "sha256": "ca9f33a68fa2fe95340d250420cdf88cb37ea5fe2f1ab52a26107e71400578ef",
+      "sources": [
+        {
+          "date": "2026-11-25",
+          "title": "Commission proposes Quantum Act and new Sovereign Tech Equity Fund to strengthen Europe's industrial capacity and security",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-proposes-quantum-act-and-new-sovereign-tech-equity-fund-strengthen-europes-industrial",
+          "publisher": "欧盟委员会通信网络、内容和技术总司（European Commission DG CONNECT）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "New digital number plates to help police crackdown on criminal drone use",
+          "url": "https://www.gov.uk/government/news/new-digital-number-plates-to-help-police-crackdown-on-criminal-drone-use",
+          "publisher": "英国交通部与监管创新办公室（UK Department for Transport & Regulatory Innovation Office）"
+        }
+      ]
+    },
+    {
+      "slug": "who-wipo-wto-health-manufacturing-symposium-nasa-compass-awards-2026-11-26",
+      "category": "innovation",
+      "title": "世卫、产权组织与世贸组织联合召开第十三届技术研讨会，NASA遴选23支非R1高校COMPASS科研团队",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-26/who-wipo-wto-health-manufacturing-symposium-nasa-compass-awards-2026-11-26-editorial.webp",
+      "sha256": "819592dc4f6a3b01d055130a33b3a1e1e71986bdd7055438c47f4b264f8beffd",
+      "sources": [
+        {
+          "date": "2026-10-29",
+          "title": "WHO, WIPO, and the WTO to hold 13th Joint Technical Symposium",
+          "url": "https://www.wipo.int/en/web/global-health/w/news/2026/who-wipo-and-the-wto-to-hold-13th-joint-technical-symposium",
+          "publisher": "世界知识产权组织、世界卫生组织与世界贸易组织（WIPO, WHO & WTO）"
+        },
+        {
+          "date": "2026-11-16",
+          "title": "NASA Selects 23 U.S. Research Teams to Advance Science Priorities, Develop Future STEM Workforce",
+          "url": "https://science.nasa.gov/researchers/solicitations/roses-2025/nasa-selects-23-u-s-research-teams-to-advance-science-priorities-develop-future-stem-workforce/",
+          "publisher": "美国国家航空航天局科学任务理事会（NASA Science Mission Directorate）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-bolivia-eff-first-review-madagascar-comoros-2026-11-26",
+      "category": "business",
+      "title": "IMF与玻利维亚达成2.12亿美元中期贷款首次审查协议，并推进科摩罗与马达加斯加主权项目审评",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-26/imf-bolivia-eff-first-review-madagascar-comoros-2026-11-26-editorial.webp",
+      "sha256": "3aea9661c6ebe762639d70f27ae48e40b4c2a9884ff0bef78e9c0ae30e34b10c",
+      "sources": [
+        {
+          "date": "2026-11-25",
+          "title": "IMF Reaches Staff-Level Agreement on the First Review under Bolivia's Extended Fund Facility Arrangement",
+          "url": "https://www.imf.org/en/news/articles/2026/11/25/pr26380-imf-staff-level-agreement-first-review-under-bolivias-extended-fund-facility-arrange",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "IMF Reaches Staff-Level Agreement on the Combined Sixth and Seventh Reviews of the Extended Credit Facility with the Union of the Comoros",
+          "url": "https://www.imf.org/en/news/articles/2026/11/25/pr26281-comoros-imf-reaches-sla-combined-6th-and-7th-revi-the-ecf",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "IMF Staff Completes Review Mission to Madagascar",
+          "url": "https://www.imf.org/en/news/articles/2026/11/25/pr26378-imf-staff-completes-review-mission-to-madagascar",
+          "publisher": "国际货币基金组织（IMF）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-ofsted-unregistered-school-convictions-opss-construction-safety-2026-11-26",
+      "category": "work-life",
+      "title": "英国教育标准局查处伯明翰无证学校累计获24项定罪，产品安全办公室重罚燃气工程钢结构伪造合格文件案",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-26/uk-ofsted-unregistered-school-convictions-opss-construction-safety-2026-11-26-editorial.webp",
+      "sha256": "4e0efd954de47f56007de8a8f9c63dfa1ee13fd6121e9664dfa3d87bd84661a1",
+      "sources": [
+        {
+          "date": "2026-11-25",
+          "title": "Two people convicted of running an illegal school in central Birmingham",
+          "url": "https://www.gov.uk/government/news/two-people-convicted-of-running-an-illegal-school-in-central-birmingham",
+          "publisher": "英国教育标准局（Ofsted）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Steel Fabrication Company Fined for Supplying False Documentation",
+          "url": "https://www.gov.uk/government/news/steel-fabrication-company-fined-for-supplying-false-documentation",
+          "publisher": "英国产品安全与标准办公室（OPSS）"
+        }
+      ]
+    },
+    {
+      "slug": "who-health-inequality-monitoring-atlas-uk-epr-waste-crime-enforcement-2026-11-26",
+      "category": "current-affairs",
+      "title": "世卫组织发布全球161国健康不平等监测图集，英国正式确认2026/27年度EPR包装三色阶梯费率并严打废物犯罪",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-26/who-health-inequality-monitoring-atlas-uk-epr-waste-crime-enforcement-2026-11-26-editorial.webp",
+      "sha256": "5176fc24a1ac3410c9e6ff62fc12e61d8ee7420058f782118eea1bd54a7d82e1",
+      "sources": [
+        {
+          "date": "2026-11-24",
+          "title": "Countries face critical gaps in health inequality monitoring systems",
+          "url": "https://www.who.int/news/item/24-11-2026-countries-face-critical-gaps-in-health-inequality-monitoring-systems",
+          "publisher": "世界卫生组织（WHO）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Confirmed 2026/27 EPR for packaging fees now available",
+          "url": "https://www.gov.uk/government/news/confirmed-202627-epr-for-packaging-fees-now-available",
+          "publisher": "英国包装生产者责任管理局（PackUK）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Man arrested for waste dumping at notorious Kidlington site",
+          "url": "https://www.gov.uk/government/news/man-arrested-for-waste-dumping-at-notorious-kidlington-site",
+          "publisher": "英国环境署与环境、食品和农村事务部（Environment Agency & Defra）"
+        }
+      ]
+    },
+    {
+      "slug": "us-doe-transatlantic-energy-fact-sheet-world-bank-bulgaria-ccdr-2026-11-26",
+      "category": "energy",
+      "title": "美国能源部披露前九月对欧盟能源出口增38%至820亿美元并推进波兰核电协议，世行发布保加利亚97亿美元脱碳路线图",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-26/us-doe-transatlantic-energy-fact-sheet-world-bank-bulgaria-ccdr-2026-11-26-editorial.webp",
+      "sha256": "7edeaf0eb6fc9b0e2af6ae4dba58152804f057411310f69ab60a2e6e5ca67ba1",
+      "sources": [
+        {
+          "date": "2026-11-23",
+          "title": "FACT SHEET: The Energy Department is Strengthening Transatlantic Energy Security",
+          "url": "https://www.energy.gov/articles/fact-sheet-energy-department-strengthening-transatlantic-energy-security",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Faster Green Transition Can Boost Bulgaria's Growth, Energy Security and Resilience",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/11/24/faster-green-transition-can-boost-bulgaria-s-growth-energy-security-and-resilience",
+          "publisher": "世界银行（World Bank Group）"
+        }
+      ]
+    }
+  ],
+  "deferredCandidates": [
+    {
+      "date": "2026-10-22",
+      "title": "WIPO and Algeria Venture Join Forces to Launch a Joint IP for Business Center for Algerian Startups and SMEs",
+      "url": "https://www.wipo.int/en/web/business/w/news/2026/wipo-and-algeria-venture-join-forces-to-launch-a-joint-ip-for-business-center-for-algerian-startups-and-smes",
+      "publisher": "世界知识产权组织（WIPO）",
+      "category": "innovation",
+      "reason": "该备忘录通告发布于2026年10月下旬，其首场单日知识产权工作坊报名已于11月5日截止且尚未披露后续成果报告，时效性与增量不足，故予暂缓收录。"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "APHA marks World AMR Awareness Week 2026",
+      "url": "https://www.gov.uk/government/news/apha-marks-world-amr-awareness-week-2026",
+      "publisher": "英国动植物卫生局（APHA）",
+      "category": "current-affairs",
+      "reason": "该文系世界提高抗微生物药物耐药性认识周（WAAW 2026）科普宣教与既有Fleming基金结项回顾，未包含新增法定监管措施或专项拨款，故予暂缓收录。"
+    }
+  ]
+}

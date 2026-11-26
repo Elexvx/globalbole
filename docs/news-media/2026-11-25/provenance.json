@@ -1,0 +1,330 @@
+{
+  "issue": "2026-11-25",
+  "generatedAt": "2026-11-25T04:35:00Z",
+  "assets": [
+    {
+      "slug": "us-doe-genesis-mission-lux-supercomputer-eu-chips-design-platform-2026-11-25",
+      "article": "us-doe-genesis-mission-lux-supercomputer-eu-chips-design-platform-2026-11-25",
+      "category": "technology",
+      "localPath": "/news-media/2026-11-25/us-doe-genesis-mission-lux-supercomputer-eu-chips-design-platform-2026-11-25-editorial.webp",
+      "publicPath": "/news-media/2026-11-25/us-doe-genesis-mission-lux-supercomputer-eu-chips-design-platform-2026-11-25-editorial.webp",
+      "fileName": "us-doe-genesis-mission-lux-supercomputer-eu-chips-design-platform-2026-11-25-editorial.webp",
+      "filename": "us-doe-genesis-mission-lux-supercomputer-eu-chips-design-platform-2026-11-25-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 94998,
+      "byteSize": 94998,
+      "sha256": "5aeab3f269eabe186d1873b93aa3ea57d68dd2ed016a0b97c32890d08a099901",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国家级超级计算平台与半导体芯片设计基础设施协同演进主题，并非橡树岭国家实验室或布鲁塞尔现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国家级超级计算平台与半导体芯片设计基础设施协同演进主题，并非橡树岭国家实验室或布鲁塞尔现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國家級超級計算平台與半導體晶片設計基礎設施協同演進主題，並非橡樹嶺國家實驗室或布魯塞爾現場照片。",
+        "en": "AI-generated conceptual illustration depicting national supercomputing infrastructure and semiconductor chip design platforms, not a photograph from Oak Ridge National Laboratory or Brussels.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация: визуализация национальной суперкомпьютерной инфраструктуры и платформ проектирования полупроводников, не фотография из Национальной лаборатории Оук-Ридж или Брюсселя.",
+        "fr": "Illustration conceptuelle générée par IA : représentation des infrastructures nationales de supercalcul et des plateformes de conception de semi-conducteurs, et non une photographie prise au laboratoire national d'Oak Ridge ou à Bruxelles."
+      },
+      "coverAlt": {
+        "zh-CN": "美国能源部创世纪使命Lux超级计算机与欧盟芯片设计平台概念示意图",
+        "zh-TW": "美國能源部創世紀使命Lux超級電腦與歐盟晶片設計平台概念示意圖",
+        "en": "Conceptual illustration of the U.S. DOE Genesis Mission Lux supercomputer and the European Chip Design Platform",
+        "ru": "Концептуальная иллюстрация суперкомпьютера Lux миссии Genesis Минэнерго США и Европейской платформы проектирования чипов",
+        "fr": "Illustration conceptuelle du supercalculateur Lux de la mission Genesis du DOE américain et de la plateforme européenne de conception de puces"
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of deep slate blue and warm alabaster matte cardstock. On a low rectangular slab of honed charcoal basalt sit an unbranded brushed titanium supercomputer blade heatsink module, a polished silicon wafer prism block, and an optical glass lens cube. Crisp directional studio side-lighting casts soft geometric shadows across the matte tabletop with shallow depth of field. Pure physical objects only, no text, no logos, no faces.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-25 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-24",
+          "title": "FACT SHEET: The Energy Department is Delivering on President Trump's Genesis Mission",
+          "url": "https://www.energy.gov/articles/fact-sheet-energy-department-delivering-president-trumps-genesis-mission",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        },
+        {
+          "date": "2026-11-11",
+          "title": "€525 million investment set to drive new generation of European chip design companies",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu525-million-investment-set-drive-new-generation-european-chip-design-companies",
+          "publisher": "欧盟委员会通信网络、内容和技术总司（European Commission DG CONNECT）"
+        }
+      ]
+    },
+    {
+      "slug": "eu-apply-ai-summit-wipo-pct-outage-relief-2026-11-25",
+      "article": "eu-apply-ai-summit-wipo-pct-outage-relief-2026-11-25",
+      "category": "innovation",
+      "localPath": "/news-media/2026-11-25/eu-apply-ai-summit-wipo-pct-outage-relief-2026-11-25-editorial.webp",
+      "publicPath": "/news-media/2026-11-25/eu-apply-ai-summit-wipo-pct-outage-relief-2026-11-25-editorial.webp",
+      "fileName": "eu-apply-ai-summit-wipo-pct-outage-relief-2026-11-25-editorial.webp",
+      "filename": "eu-apply-ai-summit-wipo-pct-outage-relief-2026-11-25-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 125510,
+      "byteSize": 125510,
+      "sha256": "59ad51f64583efdc6b40137a82c50bc8f1894868671f910e56611ccef83b414f",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明人工智能行业应用治理与国际专利申报数字韧性主题，并非布鲁塞尔或日内瓦现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明人工智能行业应用治理与国际专利申报数字韧性主题，并非布鲁塞尔或日内瓦现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明人工智慧行業應用治理與國際專利申報數位韌性主題，並非布魯塞爾或日內瓦現場照片。",
+        "en": "AI-generated conceptual illustration representing artificial intelligence sectoral adoption governance and international patent filing resilience, not a photograph from Brussels or Geneva.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация: визуализация отраслевого внедрения искусственного интеллекта и устойчивости международных патентных процедур, не фотография из Брюсселя или Женевы.",
+        "fr": "Illustration conceptuelle générée par IA : représentation de la gouvernance de l'adoption sectorielle de l'IA et de la résilience des procédures internationales de brevets, et non une photographie prise à Bruxelles ou à Genève."
+      },
+      "coverAlt": {
+        "zh-CN": "欧盟应用人工智能峰会与世界知识产权组织PCT国际专利期限救济机制概念示意图",
+        "zh-TW": "歐盟應用人工智慧峰會與世界智慧財產權組織PCT國際專利期限救濟機制概念示意圖",
+        "en": "Conceptual illustration of the European Commission Apply AI Summit and WIPO Patent Cooperation Treaty procedural relief guidelines",
+        "ru": "Концептуальная иллюстрация саммита Apply AI Европейской комиссии и механизма процессуальной защиты заявителей PCT ВОИС",
+        "fr": "Illustration conceptuelle du sommet Apply AI de la Commission européenne et du dispositif de secours procédural PCT de l'OMPI"
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of warm sand and deep navy matte cardstock. On a rectangular plinth of honed travertine stone rest an unbranded anodized aluminum neural routing block, a clear optical glass prism, and a solid brushed brass cylindrical seal weight. Soft golden-hour directional sidelight with shallow depth of field. Pure physical objects only, no text, no logos, no faces.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-25 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-18",
+          "title": "Commission hosts Apply AI Summit to boost Europe's AI innovation and uptake",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-hosts-apply-ai-summit-boost-europes-ai-innovation-and-uptake",
+          "publisher": "欧盟委员会通信网络、内容和技术总司（European Commission DG CONNECT）"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Microsoft Outage: Possible Relief for PCT Users",
+          "url": "https://www.wipo.int/en/web/pct-system/w/news/2026/microsoft-outage-relief-for-pct-users",
+          "publisher": "世界知识产权组织（WIPO）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-ecuador-eff-rsf-tanzania-article-iv-2026-11-25",
+      "article": "imf-ecuador-eff-rsf-tanzania-article-iv-2026-11-25",
+      "category": "business",
+      "localPath": "/news-media/2026-11-25/imf-ecuador-eff-rsf-tanzania-article-iv-2026-11-25-editorial.webp",
+      "publicPath": "/news-media/2026-11-25/imf-ecuador-eff-rsf-tanzania-article-iv-2026-11-25-editorial.webp",
+      "fileName": "imf-ecuador-eff-rsf-tanzania-article-iv-2026-11-25-editorial.webp",
+      "filename": "imf-ecuador-eff-rsf-tanzania-article-iv-2026-11-25-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 156906,
+      "byteSize": 156906,
+      "sha256": "09b3ebaf0d63f187e9568a50e6f2ec9dd800704169e22b007f1ff010bf815f54",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际主权融资机制、外汇储备重塑与新兴市场货币政策审慎监管主题，并非华盛顿、基多或达累斯萨拉姆现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际主权融资机制、外汇储备重塑与新兴市场货币政策审慎监管主题，并非华盛顿、基多或达累斯萨拉姆现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際主權融資機制、外匯儲備重塑與新興市場貨幣政策審慎監管主題，並非華盛頓、基多或達累斯薩拉姆現場照片。",
+        "en": "AI-generated conceptual illustration depicting international sovereign financing facilities, reserve accumulation, and emerging-market monetary policy surveillance, not a photograph from Washington, Quito, or Dar es Salaam.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация: визуализация механизмов международного суверенного финансирования, накопления резервов и макроэкономического надзора на развивающихся рынках, не фотография из Вашингтона, Кито или Дар-эс-Салама.",
+        "fr": "Illustration conceptuelle générée par IA : représentation des mécanismes de financement souverain international, de reconstitution des réserves et de surveillance monétaire des marchés émergents, et non une photographie prise à Washington, Quito ou Dar es Salam."
+      },
+      "coverAlt": {
+        "zh-CN": "国际货币基金组织厄瓜多尔双项主权融资安排与坦桑尼亚第四条宏观经济磋商概念示意图",
+        "zh-TW": "國際貨幣基金組織厄瓜多爾雙項主權融資安排與坦尚尼亞第四條宏觀經濟磋商概念示意圖",
+        "en": "Conceptual illustration of IMF sovereign financing arrangements for Ecuador and Article IV macroeconomic consultation for Tanzania",
+        "ru": "Концептуальная иллюстрация суверенных программ финансирования МВФ для Эквадора и макроэкономических консультаций по статье IV для Танзании",
+        "fr": "Illustration conceptuelle des accords de financement souverain du FMI pour l'Équateur et des consultations macroéconomiques au titre de l'article IV pour la Tanzanie"
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of forest green and warm cream matte cardstock. On a rectangular slab of honed dark green marble sit two unbranded brushed brass balance weights, a precision machined bronze monetary bar, and a clearfaceted optical crystal block. Crisp directional studio sidelight with shallow depth of field. Pure physical objects only, no text, no logos, no faces.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-25 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-24",
+          "title": "The IMF Executive Board Concludes Sixth Review of the Extended Fund Facility Arrangement and Approves Resilience and Sustainability Facility Arrangement for Ecuador",
+          "url": "https://www.imf.org/en/news/articles/2026/11/24/pr26377-imf-exec-board-concludes-sixth-review-of-the-extended-fund-facility-arrangement",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Tanzania: Staff Concluding Statement of the 2026 Article IV Mission",
+          "url": "https://www.imf.org/en/news/articles/2026/11/24/mcs112426-tanzania-staff-concluding-statement-of-the-2026-article-iv-mission",
+          "publisher": "国际货币基金组织（IMF）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-dwp-timms-pip-review-final-report-overhaul-2026-11-25",
+      "article": "uk-dwp-timms-pip-review-final-report-overhaul-2026-11-25",
+      "category": "work-life",
+      "localPath": "/news-media/2026-11-25/uk-dwp-timms-pip-review-final-report-overhaul-2026-11-25-editorial.webp",
+      "publicPath": "/news-media/2026-11-25/uk-dwp-timms-pip-review-final-report-overhaul-2026-11-25-editorial.webp",
+      "fileName": "uk-dwp-timms-pip-review-final-report-overhaul-2026-11-25-editorial.webp",
+      "filename": "uk-dwp-timms-pip-review-final-report-overhaul-2026-11-25-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 115322,
+      "byteSize": 115322,
+      "sha256": "dff4a468a2d5641520d8034e187e02b63ec5ffbab159b39bf473218267d618ae",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国个人独立津贴评估机制改革与公共社会保障体系重构主题，并非伦敦白厅现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国个人独立津贴评估机制改革与公共社会保障体系重构主题，并非伦敦白厅现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國個人獨立津貼評估機制改革與公共社會保障體系重構主題，並非倫敦白廳現場照片。",
+        "en": "AI-generated conceptual illustration representing the UK Personal Independence Payment assessment reform and social security modernization, not a photograph from Whitehall in London.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация: визуализация реформы системы оценки пособия Personal Independence Payment и модернизации социального обеспечения в Великобритании, не фотография из Уайтхолла в Лондоне.",
+        "fr": "Illustration conceptuelle générée par IA : représentation de la réforme du système d'évaluation de l'allocation Personal Independence Payment et de la modernisation de la protection sociale au Royaume-Uni, et non une photographie prise à Whitehall à Londres."
+      },
+      "coverAlt": {
+        "zh-CN": "英国工作与养老金部蒂姆斯个人独立津贴审查最终报告与残障福利体系改革概念示意图",
+        "zh-TW": "英國工作與養老金部蒂姆斯個人獨立津貼審查最終報告與殘障福利體系改革概念示意圖",
+        "en": "Conceptual illustration of the UK DWP Timms Review final report on Personal Independence Payment and disability benefits reform",
+        "ru": "Концептуальная иллюстрация итогового доклада обзора Тиммса Министерства труда и пенсий Великобритании по реформе пособия PIP",
+        "fr": "Illustration conceptuelle du rapport final de la revue Timms du ministère britannique du Travail et des Retraites sur la réforme de l'allocation PIP"
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of warm terracotta and cream cotton cardstock. On a rectangular plinth of honed limestone rest an unbranded stack of thick embossed cotton archival folios without readable text, a brushed brass architectural accessibility ramp miniature, and a clear glass smoothing block. Warm studio sidelight with shallow depth of field. Pure physical objects only, no text, no logos, no faces.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-25 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-24",
+          "title": "Timms Review recommends overhaul of disability benefits system",
+          "url": "https://www.gov.uk/government/news/timms-review-recommends-overhaul-of-disability-benefits-system",
+          "publisher": "英国工作与养老金部（DWP）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Timms Review of Personal Independence Payment: what you need to know",
+          "url": "https://www.gov.uk/government/news/timms-review-of-personal-independence-payment-what-you-need-to-know",
+          "publisher": "英国工作与养老金部（DWP）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Final report of the Timms Review of Personal Independence Payment",
+          "url": "https://www.gov.uk/government/publications/the-timms-review-final-report/final-report-of-the-timms-review-of-personal-independence-payment",
+          "publisher": "英国工作与养老金部（DWP）"
+        }
+      ]
+    },
+    {
+      "slug": "who-cuba-immunization-medical-support-uk-pm-earthshot-cop31-2026-11-25",
+      "article": "who-cuba-immunization-medical-support-uk-pm-earthshot-cop31-2026-11-25",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-11-25/who-cuba-immunization-medical-support-uk-pm-earthshot-cop31-2026-11-25-editorial.webp",
+      "publicPath": "/news-media/2026-11-25/who-cuba-immunization-medical-support-uk-pm-earthshot-cop31-2026-11-25-editorial.webp",
+      "fileName": "who-cuba-immunization-medical-support-uk-pm-earthshot-cop31-2026-11-25-editorial.webp",
+      "filename": "who-cuba-immunization-medical-support-uk-pm-earthshot-cop31-2026-11-25-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 144838,
+      "byteSize": 144838,
+      "sha256": "9a2252881788d0225f1d3755f25fce17dc08c42f3743f1157383ef09c1e5bd45",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际公共卫生免疫援助与全球气候治理高层对话主题，并非哈瓦那或伦敦唐宁街10号现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际公共卫生免疫援助与全球气候治理高层对话主题，并非哈瓦那或伦敦唐宁街10号现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際公共衛生免疫援助與全球氣候治理高層對話主題，並非哈瓦那或倫敦唐寧街10號現場照片。",
+        "en": "AI-generated conceptual illustration depicting international public health immunization cooperation and high-level climate diplomacy, not a photograph from Havana or 10 Downing Street in London.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация: визуализация международного сотрудничества в сфере вакцинации и климатической дипломатии, не фотография из Гаваны или с Даунинг-стрит в Лондоне.",
+        "fr": "Illustration conceptuelle générée par IA : représentation de la coopération internationale en matière de vaccination et de diplomatie climatique, et non une photographie prise à La Havane ou au 10 Downing Street à Londres."
+      },
+      "coverAlt": {
+        "zh-CN": "世界卫生组织支持古巴国家免疫计划与英国首相府COP31多边气候与社会议程会晤概念示意图",
+        "zh-TW": "世界衛生組織支持古巴國家免疫計畫與英國首相府COP31多邊氣候與社會議程會晤概念示意圖",
+        "en": "Conceptual illustration of WHO immunization and medical equipment support in Cuba and UK Downing Street consultations on COP31 and global sustainability",
+        "ru": "Концептуальная иллюстрация поддержки ВОЗ программы иммунизации на Кубе и переговоров на Даунинг-стрит по итогам климатического саммита COP31",
+        "fr": "Illustration conceptuelle du soutien de l'OMS au programme de vaccination à Cuba et de l'entretien à Downing Street consacré à la COP31"
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of teal blue and warm ivory matte cardstock. On a rectangular slab of white Carrara marble sit two unbranded borosilicate glass apothecary vials with brushed aluminum caps, a precision stainless-steel acoustic stethoscope chestpiece, and a translucent emerald glass globe prism. Crisp directional sidelight with shallow depth of field. Pure physical objects only, no text, no logos, no faces.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-25 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-24",
+          "title": "WHO Director-General announces support for vaccines, medical equipment during official visit to Cuba",
+          "url": "https://www.who.int/news/item/24-11-2026-who-director-general--announces-support-for-vaccines--medical-equipment-during-official-visit-to-cuba",
+          "publisher": "世界卫生组织（WHO）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "PM meeting with His Royal Highness The Prince of Wales: 24 November 2026",
+          "url": "https://www.gov.uk/government/news/pm-meeting-with-his-royal-highness-the-prince-of-wales-24-november-2026",
+          "publisher": "英国首相府（10 Downing Street）"
+        }
+      ]
+    },
+    {
+      "slug": "us-visegrad-ptec-energy-declaration-wyoming-grid-loan-2026-11-25",
+      "article": "us-visegrad-ptec-energy-declaration-wyoming-grid-loan-2026-11-25",
+      "category": "energy",
+      "localPath": "/news-media/2026-11-25/us-visegrad-ptec-energy-declaration-wyoming-grid-loan-2026-11-25-editorial.webp",
+      "publicPath": "/news-media/2026-11-25/us-visegrad-ptec-energy-declaration-wyoming-grid-loan-2026-11-25-editorial.webp",
+      "fileName": "us-visegrad-ptec-energy-declaration-wyoming-grid-loan-2026-11-25-editorial.webp",
+      "filename": "us-visegrad-ptec-energy-declaration-wyoming-grid-loan-2026-11-25-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 65498,
+      "byteSize": 65498,
+      "sha256": "cc069b5bf483e766608d85645919e0d1ff49539349943dcf7dce01e635173e0c",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明跨大西洋油气与核能供应链安全及跨区域高压输电基础设施投资主题，并非华沙或怀俄明州现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明跨大西洋油气与核能供应链安全及跨区域高压输电基础设施投资主题，并非华沙或怀俄明州现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明跨大西洋油氣與核能供應鏈安全及跨區域高壓輸電基礎設施投資主題，並非華沙或懷俄明州現場照片。",
+        "en": "AI-generated conceptual illustration depicting transatlantic LNG and nuclear supply-chain security alongside interregional high-voltage grid transmission financing, not a photograph from Warsaw or Wyoming.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация: визуализация трансатлантической безопасности поставок СПГ и ядерного топлива и финансирования межрегиональных электросетей, не фотография из Варшавы или Вайоминга.",
+        "fr": "Illustration conceptuelle générée par IA : représentation de la sécurité transatlantique des approvisionnements en GNL et en combustible nucléaire ainsi que du financement des interconnexions électriques à haute tension, et non une photographie prise à Varsovie ou dans le Wyoming."
+      },
+      "coverAlt": {
+        "zh-CN": "美欧第七届跨大西洋能源合作华沙部长级宣言与美国怀俄明跨区电网互联贷款概念示意图",
+        "zh-TW": "美歐第七屆跨大西洋能源合作華沙部長級宣言與美國懷俄明跨區電網互聯貸款概念示意圖",
+        "en": "Conceptual illustration of the Seventh P-TEC Transatlantic Energy Cooperation declaration in Warsaw and the U.S. DOE Wyoming Intertie grid loan",
+        "ru": "Концептуальная иллюстрация Варшавской декларации седьмого форума P-TEC и кредита Минэнерго США на модернизацию электросети Вайоминга",
+        "fr": "Illustration conceptuelle de la déclaration ministérielle du 7e forum P-TEC à Varsovie et du prêt du DOE américain pour l'interconnexion électrique du Wyoming"
+      },
+      "prompt": "A minimalist 16:9 editorial studio tabletop macro still-life photograph set on flat geometric planes of deep copper-slate and warm cream matte cardstock. On a rectangular slab of honed dark basalt sit a section of unbranded braided high-voltage copper transmission conductor, a glazed ceramic grid insulator disc, and a brushed steel pipeline valve wheel miniature. Warm directional sidelight with shallow depth of field. Pure physical objects only, no text, no logos, no faces.",
+      "rightsBasis": "Original AI-generated conceptual editorial illustration created specifically for Globalbole 2026-11-25 issue; all cited primary official sources for this article were inspected in full and confirmed to be text-only announcements with zero embedded news photographs; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-18",
+          "title": "Joint Declaration of the Ministers for Energy of the Visegrad Group Countries and the Secretary of Energy of the United States of America",
+          "url": "https://www.energy.gov/articles/joint-declaration-ministers-energy-visegrad-group-countries-and-secretary-energy-united",
+          "publisher": "美国能源部与维谢格拉德集团四国能源部（U.S. DOE & V4 Energy Ministers）"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "Joint Statement from U.S. Energy Secretary Chris Wright and Polish Energy Minister Miłosz Motyka Regarding Seventh P-TEC",
+          "url": "https://www.energy.gov/articles/joint-statement-us-energy-secretary-chris-wright-and-polish-energy-minister-milosz-motyka",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Energy Department Announces $2.8 Billion Loan to Strengthen Grid Reliability and Help Lower Costs in Wyoming",
+          "url": "https://www.energy.gov/articles/energy-department-announces-28-billion-loan-strengthen-grid-reliability-and-help-lower",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        }
+      ]
+    }
+  ]
+}
