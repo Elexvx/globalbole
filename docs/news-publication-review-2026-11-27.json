@@ -1,0 +1,165 @@
+{
+  "issue": "2026-11-27",
+  "reviewedAt": "2026-11-27T04:15:00Z",
+  "totalCandidatesEvaluated": 8,
+  "selectedCount": 6,
+  "deferredCount": 2,
+  "selectedArticles": [
+    {
+      "slug": "uk-financial-services-ai-champions-world-bank-uzbekistan-digital-dpo-2026-11-27",
+      "category": "technology",
+      "title": "英国连任金融服务人工智能专员推进7亿英镑AI算力与智能体支付方案，世行批出8亿美元支持乌兹别克斯坦数字经济与跨境数据改革",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-27/uk-financial-services-ai-champions-world-bank-uzbekistan-digital-dpo-2026-11-27-editorial.webp",
+      "sha256": "6457f64a6df689ee52265a9603a34089ef6454293cc7689fe54c24433f446609",
+      "sources": [
+        {
+          "date": "2026-11-25",
+          "title": "Government reappoints AI Champions to drive next phase of AI in financial services",
+          "url": "https://www.gov.uk/government/news/government-reappoints-ai-champions-to-drive-next-phase-of-ai-in-financial-services",
+          "publisher": "英国财政部（HM Treasury）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "World Bank Group Supports Uzbekistan's Reforms for Jobs and Greener, Private Sector-led Growth",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-uzbekistan-s-reforms-for-jobs-and-greener-private-sector",
+          "publisher": "世界银行集团（World Bank Group）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-mhra-obicetrapib-evlarco-ubeslo-dual-authorisation-2026-11-27",
+      "category": "innovation",
+      "title": "英国药监局同日批准新型降脂药Obicetrapib单方与复方制剂，52周临床试验降低低密度脂蛋白胆固醇最高达36%",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-27/uk-mhra-obicetrapib-evlarco-ubeslo-dual-authorisation-2026-11-27-editorial.webp",
+      "sha256": "15d2a2f1129065024662c0fc0e80e692a43a7d144d9866347c56162b050a24a5",
+      "sources": [
+        {
+          "date": "2026-11-26",
+          "title": "Obicetrapib approved to lower LDL-cholesterol in adults with primary hypercholesterolaemia and/or mixed dyslipidaemia",
+          "url": "https://www.gov.uk/government/news/obicetrapib-approved-to-lower-ldl-cholesterol-in-adults-with-primary-hypercholesterolaemia-andor-mixed-dyslipidaemia",
+          "publisher": "英国药品和保健品管理局（MHRA）"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "MHRA authorises obicetrapib and ezetimibe for adults with high cholesterol when current treatments are insufficient",
+          "url": "https://www.gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient",
+          "publisher": "英国药品和保健品管理局（MHRA）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-australia-article-iv-fsap-world-bank-sri-lanka-lkr-facility-2026-11-27",
+      "category": "business",
+      "title": "IMF完成澳大利亚第四条磋商与FSAP压力测试支持维持紧缩倾向，世行与汇丰在斯里兰卡推出亚洲首笔本币长期融资机制",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-27/imf-australia-article-iv-fsap-world-bank-sri-lanka-lkr-facility-2026-11-27-editorial.webp",
+      "sha256": "28bbaeca5e570255b51461296647b73a406b95cbdf9bd2bcc7bf14d847c13b7d",
+      "sources": [
+        {
+          "date": "2026-11-26",
+          "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Australia",
+          "url": "https://www.imf.org/en/news/articles/2026/11/25/pr26382-australia-imf-concludes-2026-aiv-consultation",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "World Bank Group Expands Local Currency Financing in Asia with First Sri Lankan Rupee Facility",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/11/26/world-bank-group-expands-local-currency-financing-in-asia-with-first-sri-lankan-ru",
+          "publisher": "世界银行集团与国际金融公司（World Bank Group & IFC）"
+        }
+      ]
+    },
+    {
+      "slug": "ukhsa-clinical-risk-flu-vaccination-warning-uk-cfo-interest-rates-2026-11-27",
+      "category": "work-life",
+      "title": "英国卫生安全局示警流感住院周增近80%而慢病及医护接种率仅三成，司法部同步上调法院基金托管账户利率",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-27/ukhsa-clinical-risk-flu-vaccination-warning-uk-cfo-interest-rates-2026-11-27-editorial.webp",
+      "sha256": "df2879c7fbbe8ecc5f2df0c15931eb8362fd02c7411926b05d997ca415b1aa6c",
+      "sources": [
+        {
+          "date": "2026-11-26",
+          "title": "Just a third of people with long-term health conditions vaccinated against flu",
+          "url": "https://www.gov.uk/government/news/just-a-third-of-people-with-long-term-health-conditions-vaccinated-against-flu",
+          "publisher": "英国卫生安全局（UKHSA）"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "Interest rate increased on the Court Funds Office special and basic accounts: November 2026",
+          "url": "https://www.gov.uk/government/news/interest-rate-increased-on-the-court-funds-office-special-and-basic-accounts-november-2026",
+          "publisher": "英国司法部（Ministry of Justice）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-pm-jordan-king-abdullah-gaza-winter-aid-wto-amis-food-trade-2026-11-27",
+      "category": "current-affairs",
+      "title": "英国首相会晤约旦国王阿卜杜拉二世推进加沙冬季人道准入，世贸组织召开AMIS第30次会议评估全球粮食贸易与厄尔尼诺风险",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-27/uk-pm-jordan-king-abdullah-gaza-winter-aid-wto-amis-food-trade-2026-11-27-editorial.webp",
+      "sha256": "3839a847a4411486c43d05bb551320324b91c8d06f23e3eb695b2e3acacc95e2",
+      "sources": [
+        {
+          "date": "2026-11-26",
+          "title": "PM meeting with King of Jordan Abdullah II: 26 November 2026",
+          "url": "https://www.gov.uk/government/news/pm-meeting-with-king-of-jordan-abdullah-ii-26-november-2026",
+          "publisher": "英国首相府（10 Downing Street）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Agriculture group meeting weighs trends in global food market trade",
+          "url": "https://www.wto.org/english/news_e/news26_e/fsec_23nov26_562_e.htm",
+          "publisher": "世界贸易组织（WTO）"
+        }
+      ]
+    },
+    {
+      "slug": "world-bank-india-uplift-clean-energy-bonds-us-doe-uprise-constitution-pipeline-2026-11-27",
+      "category": "energy",
+      "title": "世界银行批准印度UPLIFT基建债券增信项目撬动1800兆瓦绿电，美国能源部UPRISE计划锁定4.7吉瓦核电扩容并推进宪法号管道",
+      "mediaKind": "ai_generated_editorial_illustration",
+      "cover": "/news-media/2026-11-27/world-bank-india-uplift-clean-energy-bonds-us-doe-uprise-constitution-pipeline-2026-11-27-editorial.webp",
+      "sha256": "0e974dcb80fc1d3848765db1cae508f71ab5d3909311f3eea0f1d410b3f6e099",
+      "sources": [
+        {
+          "date": "2026-11-26",
+          "title": "World Bank Group Supports India's Efforts to Strengthen its Bond Markets to Finance Infrastructure and Create More Jobs",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-india-s-efforts-to-strengthen-its-bond-markets-to-finance-infrastructure-and-create-more-jobs",
+          "publisher": "世界银行集团（World Bank Group）"
+        },
+        {
+          "date": "2026-10-27",
+          "title": "FACT SHEET: Project UPRISE Is Delivering On President Trump's Agenda To Unleash American Nuclear Power",
+          "url": "https://www.energy.gov/articles/fact-sheet-project-uprise-delivering-president-trumps-agenda-unleash-american-nuclear",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        },
+        {
+          "date": "2026-10-21",
+          "title": "FACT SHEET: The Energy Department is Advancing the Constitution Pipeline to Strengthen National Security and Lower Energy Costs in the Northeast",
+          "url": "https://www.energy.gov/articles/fact-sheet-energy-department-advancing-constitution-pipeline-strengthen-national-security",
+          "publisher": "美国能源部（U.S. Department of Energy）"
+        }
+      ]
+    }
+  ],
+  "deferredCandidates": [
+    {
+      "date": "2026-11-26",
+      "title": "RPC statement: impact of Energy Independence Bill from DESNZ",
+      "url": "https://www.gov.uk/government/news/rpc-statement-impact-of-energy-independence-bill-from-desnz",
+      "publisher": "英国监管政策委员会（Regulatory Policy Committee）",
+      "category": "energy",
+      "reason": "该通知仅为英国监管政策委员会关于已发布《能源独立法案》影响评估审查意见的简短程序性状态更新，正文未披露新增定量指标或政策细则，故予暂缓收录。"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Germany contributes EUR 500,000 to strengthen developing economies' trade capacity",
+      "url": "https://www.wto.org/english/news_e/news26_e/tech_09nov26_543_e.htm",
+      "publisher": "世界贸易组织（WTO）",
+      "category": "current-affairs",
+      "reason": "该通告发布于2026年11月上旬，属全球信托基金（Global Trust Fund）常规年度双边捐资简讯，相较于11月23至24日召开的AMIS第30次全球粮食市场信息组会议时效性与宏观增量较低，故予暂缓收录。"
+    }
+  ]
+}

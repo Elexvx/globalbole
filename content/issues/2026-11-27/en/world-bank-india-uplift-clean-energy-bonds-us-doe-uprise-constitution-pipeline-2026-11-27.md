@@ -1,0 +1,42 @@
+---
+title: "World Bank Approves India UPLIFT Bond Guarantee Package Enabling 1,800 MW of Renewables as U.S. DOE Advances 4.7 GW UPRISE Nuclear Scaling and Constitution Pipeline"
+slug: "world-bank-india-uplift-clean-energy-bonds-us-doe-uprise-constitution-pipeline-2026-11-27"
+translationKey: "world-bank-india-uplift-clean-energy-bonds-us-doe-uprise-constitution-pipeline-2026-11-27"
+issue: "2026-11-27"
+lang: "en"
+category: "energy"
+author: "全球伯乐 News"
+authorRole: "Source compilation"
+date: "2026-11-27"
+description: "The World Bank Group approved the UPLIFT Project for India ($500M IBRD loan and guarantee, $20M grant, and proposed $1B MIGA guarantee) to support $2.5B in credit-enhanced infrastructure bonds and over 1,800 MW of renewable energy, while the U.S. Department of Energy detailed 4.7 GW of nuclear capacity under Project UPRISE alongside $42M in Defense Production Act funding for the 125-mile Constitution Pipeline."
+cover: "/news-media/2026-11-27/world-bank-india-uplift-clean-energy-bonds-us-doe-uprise-constitution-pipeline-2026-11-27-editorial.webp"
+coverAlt: "Conceptual illustration of the World Bank India UPLIFT infrastructure bond credit-enhancement facility and U.S. DOE Project UPRISE nuclear and pipeline investments"
+tags:
+  - "Renewable energy"
+  - "Power grid"
+  - "Energy security"
+readTime: 5
+draft: false
+---
+
+On November 26, 2026, the World Bank Group announced Board approval of India's Unlocking Private Capital for Long-Term Infrastructure Financing and Bond-Market Transformation (UPLIFT) Project—combining $500 million in IBRD loan and guarantee commitments, a $20 million Livable Planet Fund grant, and a proposed $1 billion MIGA guarantee to mobilize $1.8 billion in private capital and enable over 1,800 MW of renewable energy capacity—while the U.S. Department of Energy detailed 4.7 gigawatts of nuclear capacity additions under Project UPRISE alongside $42 million in Defense Production Act Title III funding for the 125-mile Constitution natural gas pipeline[^1][^2][^3].
+
+![Conceptual illustration of the World Bank India UPLIFT infrastructure bond credit-enhancement facility and U.S. DOE Project UPRISE nuclear and pipeline investments](/news-media/2026-11-27/world-bank-india-uplift-clean-energy-bonds-us-doe-uprise-constitution-pipeline-2026-11-27-editorial.webp)
+
+AI-generated conceptual illustration depicting renewable infrastructure bond credit enhancement, commercial nuclear reactor uprates and restarts, and interstate natural gas pipeline investment, not a photograph from New Delhi or a U.S. power facility.
+
+## Bridging India's $160 Billion Annual Infrastructure Gap: World Bank UPLIFT Credit-Enhancement Facility Unlocks 1,800 MW of Renewables
+
+According to the [World Bank Group press release approving financing to strengthen India's infrastructure bond market](https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-india-s-efforts-to-strengthen-its-bond-markets-to-finance-infrastructure-and-create-more-jobs), India must invest approximately 10 percent of GDP annually in infrastructure to sustain high economic growth, leaving an annual long-term financing gap of roughly 5 percent of GDP (about $160 billion) because commercial banks primarily lend at short and medium maturities while domestic pension, insurance, and provident funds face strict credit-rating thresholds. To close this gap, the World Bank Board approved the Unlocking Private Capital for Long-Term Infrastructure Financing and Bond-Market Transformation (UPLIFT) Project, backed by a $30 million IBRD loan, a $470 million IBRD guarantee, a $20 million grant from the Livable Planet Fund, and a proposed $1 billion guarantee from the Multilateral Investment Guarantee Agency (MIGA) to expand clean-energy lending capacity, while the Asian Development Bank is considering a parallel $30 million loan and $470 million guarantee[^1].
+
+World Bank Acting Country Director for India Paul Procee explained that under UPLIFT, India's National Bank for Financing Infrastructure and Development (NaBFID) will operate a Credit Enhancement Facility offering partial credit guarantees to infrastructure bond issuers—raising bond ratings, lowering borrowing costs, and extending tenors to match long-lived infrastructure assets. The facility is projected to bring at least 11 issuers to capital markets across roughly $2.5 billion in credit-enhanced bond issuances, mobilizing about $1.8 billion in private capital and enabling more than 1,800 megawatts of new renewable energy capacity alongside electric mobility and urban transit systems[^1].
+
+## U.S. DOE Project UPRISE Secures 4.7 GW of Nuclear Expansion Alongside $42 Million DPA Commitment for the Constitution Pipeline
+
+In parallel U.S. baseload power investments, the [U.S. Department of Energy Fact Sheet on Project UPRISE](https://www.energy.gov/articles/fact-sheet-project-uprise-delivering-president-trumps-agenda-unleash-american-nuclear) reported that DOE's Utility Power Reactor Incremental Scaling Effort (UPRISE)—implementing the Executive Order *Reinvigorating the Nuclear Industrial Base*—has already identified approximately 4.7 gigawatts of additional nuclear capacity, achieving 95 percent of its 5 GW goal by 2029. Financed through the Office of Energy Dominance Financing (EDF), reactor uprate commitments include up to $5 billion for Constellation Energy to add nearly 1.1 GW across Illinois, Maryland, and Pennsylvania (powering over 930,000 homes), up to $4.2 billion for Vistra to add 433 MW and preserve nearly 4 GW in Pennsylvania and Ohio (serving over 3 million homes), and a $26.5 billion loan package closed in February 2026 supporting over 300 MW of Vogtle uprates across 6 GW of existing capacity and license extensions for Hatch and Farley into the 2050s (saving over $7 billion in electricity costs). Concurrently, DOE is financing the historic restart of three shuttered nuclear plants—Michigan's 800 MW Palisades Nuclear Plant ($1.5 billion loan to Holtec), Pennsylvania's 835 MW Crane Restart Project ($1 billion loan to Constellation), and Iowa's 615 MW Duane Arnold Energy Center ($1.9 billion financing to NextEra)—alongside the $17.5 billion American Nuclear Supply Chain Loans initiative to accelerate equipment procurement for 10 new large reactors by up to three years[^2].
+
+To relieve acute natural gas constraints in the U.S. Northeast—where New York imports 85 percent of its total energy needs and New England average residential electricity rates hit 28 cents per kilowatt-hour in July 2026, more than 1.5 times the 18.31 cents/kWh national average—the [U.S. Department of Energy Fact Sheet on advancing the Constitution Pipeline](https://www.energy.gov/articles/fact-sheet-energy-department-advancing-constitution-pipeline-strengthen-national-security) detailed Secretary Chris Wright's commitment of up to $42 million in Defense Production Act Title III funding (drawn from the Working Families Tax Cut's $1 billion national-security energy appropriation under Presidential Determination No. 2026-12) to advance permitting and deployment of the 125-mile Constitution Pipeline from Pennsylvania to New York. Once operational, the pipeline will supply enough natural gas to serve 3 million homes and deliver nearly $5 billion in cumulative energy savings—approximately $165 million per year for Northeast consumers, where households heating with natural gas already save an average of $1,236 per winter compared with heating oil[^3].
+
+[^1]: 2026-11-26 · [World Bank Group Supports India's Efforts to Strengthen its Bond Markets to Finance Infrastructure and Create More Jobs](https://www.worldbank.org/en/news/press-release/2026/11/25/world-bank-group-supports-india-s-efforts-to-strengthen-its-bond-markets-to-finance-infrastructure-and-create-more-jobs) · World Bank Group.
+[^2]: 2026-10-27 · [FACT SHEET: Project UPRISE Is Delivering On President Trump's Agenda To Unleash American Nuclear Power](https://www.energy.gov/articles/fact-sheet-project-uprise-delivering-president-trumps-agenda-unleash-american-nuclear) · U.S. Department of Energy.
+[^3]: 2026-10-21 · [FACT SHEET: The Energy Department is Advancing the Constitution Pipeline to Strengthen National Security and Lower Energy Costs in the Northeast](https://www.energy.gov/articles/fact-sheet-energy-department-advancing-constitution-pipeline-strengthen-national-security) · U.S. Department of Energy.
