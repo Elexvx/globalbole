@@ -1,0 +1,348 @@
+{
+  "issue": "2026-12-05",
+  "generatedAt": "2026-12-05T14:50:00Z",
+  "sourceDocument": {
+    "title": "Globalbole_2026_12_05_Standard_Illustrations_v2",
+    "documentId": "10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls",
+    "url": "https://docs.google.com/document/d/10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls/edit"
+  },
+  "assets": [
+    {
+      "slug": "eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05",
+      "article": "eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-05/eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05-editorial.webp",
+      "publicPath": "/news-media/2026-12-05/eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05-editorial.webp",
+      "fileName": "eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05-editorial.webp",
+      "filename": "eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls",
+      "docxRelationId": "rId6",
+      "docxMediaEntry": "word/media/image5.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 84348,
+      "byteSize": 84348,
+      "sha256": "3cb482541102363ec436ded029f354b7914d17167eb80e1ef5a3a81e330a6d52",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟《数字服务法案》实施评估、全开源主权人工智能软件栈部署与《芯片法案2.0》半导体生态治理主题，并非布鲁塞尔或赫尔辛基会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟《数字服务法案》实施评估、全开源主权人工智能软件栈部署与《芯片法案2.0》半导体生态治理主题，并非布鲁塞尔或赫尔辛基会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟《數位服務法案》實施評估、全開源主權人工智慧軟體棧部署與《晶片法案2.0》半導體生態治理主題，並非布魯塞爾或赫爾辛基會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting the European Commission Digital Services Act evaluation, open-source sovereign AI software stack, and Chips Act 2.0 semiconductor governance; not a conference photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему трехлетней оценки Закона ЕС о цифровых услугах, развертывания открытого суверенного программного стека ИИ и европейской полупроводниковой стратегии Chips Act 2.0, не является фотографией с конференции.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'évaluation triennale du Digital Services Act européen, le déploiement d'une pile logicielle d'IA souveraine open-source et la stratégie Chips Act 2.0, et non une photographie de conférence."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟《数字服务法案》实施评估、全开源主权人工智能软件栈部署与《芯片法案2.0》半导体生态治理主题，并非布鲁塞尔或赫尔辛基会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟《數位服務法案》實施評估、全開源主權人工智慧軟體棧部署與《晶片法案2.0》半導體生態治理主題，並非布魯塞爾或赫爾辛基會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting the European Commission Digital Services Act evaluation, open-source sovereign AI software stack, and Chips Act 2.0 semiconductor governance; not a conference photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему трехлетней оценки Закона ЕС о цифровых услугах, развертывания открытого суверенного программного стека ИИ и европейской полупроводниковой стратегии Chips Act 2.0, не является фотографией с конференции.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'évaluation triennale du Digital Services Act européen, le déploiement d'une pile logicielle d'IA souveraine open-source et la stratégie Chips Act 2.0, et non une photographie de conférence."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on EU Digital Services Act evaluation, open-source sovereign AI software stack, and European semiconductor policy. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench. The background and tabletop consist of softly overlapping large geometric matte cardstock color-block planes in deep navy blue, muted grey-blue, sage green, and warm ivory with a tiny muted amber paper tab accent (no dark black background). Resting directly on the overlapping matte paper planes and a single low, flat pale warm stone slab (no tiered pedestal or circular cake base) are 3 concrete, finely crafted miniature objects grouped cleanly within the central 55% of the 16:9 frame for square and 16:10 crop safety: a compact matte deep-blue metal modular server chassis miniature, an unbranded dark-slate circular silicon wafer disc beside a square graphite microchip enclosed under a clear double-walled frosted-edge glass cube, and a closed blank kraft-paper regulatory folder with a wooden-handled magnifying glass. Soft diffused studio side lighting with gentle, natural contact shadows. Clearly an editorial conceptual still-life model work, not documentary photography or dark glossy commercial macro photography. Strictly no text, letters, numbers, ruler or scale tick marks, logos, watermarks, people, faces, flags, maps, globes, charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-05 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-04",
+          "title": "Commission seeks feedback on Digital Services Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+          "publisher": "欧盟委员会（European Commission）"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+          "publisher": "欧盟委员会（European Commission）"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+          "publisher": "欧盟委员会（European Commission）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05",
+      "article": "uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-05/uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05-editorial.webp",
+      "publicPath": "/news-media/2026-12-05/uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05-editorial.webp",
+      "fileName": "uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05-editorial.webp",
+      "filename": "uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls",
+      "docxRelationId": "rId10",
+      "docxMediaEntry": "word/media/image4.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 92072,
+      "byteSize": 92072,
+      "sha256": "949a11e35963c9a36a32cdfbf3dfb9ad7d5c229de7b5d0ee020bb06826dfc7a1",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国与新西兰在轨服务及主动太空碎片清除国际责任机制以及生命科学监管战略主题，并非航天发射场或监管机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国与新西兰在轨服务及主动太空碎片清除国际责任机制以及生命科学监管战略主题，并非航天发射场或监管机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國與紐西蘭在軌服務及主動太空碎片清除國際責任機制以及生命科學監管戰略主題，並非航太發射場或監管機構現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK–New Zealand in-orbit servicing and active space debris removal liability framework alongside life sciences regulatory strategy; not a spaceport or agency photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британско-новозеландской рамочной договоренности об орбитальном обслуживании и удалении космического мусора, а также стратегии регулирования наук о жизни, не является фотографией космодрома.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'arrangement Royaume-Uni–Nouvelle-Zélande sur la maintenance en orbite et le retrait actif des débris spatiaux ainsi que la stratégie réglementaire en sciences de la vie, et non une photographie de base spatiale."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国与新西兰在轨服务及主动太空碎片清除国际责任机制以及生命科学监管战略主题，并非航天发射场或监管机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國與紐西蘭在軌服務及主動太空碎片清除國際責任機制以及生命科學監管戰略主題，並非航太發射場或監管機構現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK–New Zealand in-orbit servicing and active space debris removal liability framework alongside life sciences regulatory strategy; not a spaceport or agency photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британско-новозеландской рамочной договоренности об орбитальном обслуживании и удалении космического мусора, а также стратегии регулирования наук о жизни, не является фотографией космодрома.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'arrangement Royaume-Uni–Nouvelle-Zélande sur la maintenance en orbite et le retrait actif des débris spatiaux ainsi que la stratégie réglementaire en sciences de la vie, et non une photographie de base spatiale."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on bilateral orbital spacecraft servicing, active space debris removal governance, and life-sciences regulatory strategy. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench. The background and tabletop consist of softly overlapping large geometric matte cardstock color-block planes in slate grey-blue, sage green, warm stone, and warm ivory with a subtle muted burgundy paper accent (no dark black background). Resting directly on a single low, flat pale sandstone slab flush on the matte paper tabletop (no tiered pedestal or circular cake base) are 3 concrete, finely crafted miniature objects grouped cleanly within the central 55% of the 16:9 frame for crop safety: two miniature matte-metal and brushed-brass satellite cube models with folded matte deep-blue solar wing panels linked gently by a smooth unmarked docking collar, two completely smooth ungraduated frosted-and-clear glass apothecary vials with plain matte silver caps in a small pale matte-clay tray, and a closed blank kraft-paper strategy folder. Soft diffused studio side lighting casting gentle contact shadows. Clearly an editorial conceptual still-life model work, not documentary photography. Strictly no text, letters, numbers, graduations, scale tick marks, logos, watermarks, people, faces, flags, maps, globes, charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-05 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-04",
+          "title": "High-level summary of the Arrangement between New Zealand and the United Kingdom to enable in-orbit servicing and active debris removal operations",
+          "url": "https://www.gov.uk/government/news/high-level-summary-of-the-arrangement-between-new-zealand-and-the-united-kingdom-to-enable-in-orbit-servicing-and-active-debris-removal-operations",
+          "publisher": "英国太空署（UK Space Agency）"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
+          "url": "https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
+          "publisher": "英国药品和保健品管理局（MHRA）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05",
+      "article": "imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05",
+      "category": "business",
+      "localPath": "/news-media/2026-12-05/imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05-editorial.webp",
+      "publicPath": "/news-media/2026-12-05/imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05-editorial.webp",
+      "fileName": "imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05-editorial.webp",
+      "filename": "imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls",
+      "docxRelationId": "rId13",
+      "docxMediaEntry": "word/media/image2.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 65040,
+      "byteSize": 65040,
+      "sha256": "20fea5a265c82c2ccc584239a6a977be142a3c9652c73d4282dbc346b17bac2d",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际货币基金组织斯里兰卡债务重组与宏观复苏评估以及联合国“超越GDP”综合发展指标倡议主题，并非执董会或市场现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织斯里兰卡债务重组与宏观复苏评估以及联合国“超越GDP”综合发展指标倡议主题，并非执董会或市场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織斯里蘭卡債務重組與宏觀復甦評估以及聯合國「超越GDP」綜合發展指標倡議主題，並非執董會或市場現場照片。",
+        "en": "AI-generated conceptual illustration depicting Sri Lanka's IMF macroeconomic recovery and debt sustainability alongside the United Nations Beyond GDP development metrics initiative; not a meeting or market photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему макроэкономического восстановления Шри-Ланки по программе МВФ и инициативы ООН по внедрению показателей развития «За пределами ВВП», не является фотографией заседания или рынка.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le redressement macroéconomique du Sri Lanka dans le cadre du programme du FMI ainsi que l'initiative onusienne d'indicateurs de développement « Au-delà du PIB », et non une photographie de réunion ou de marché."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织斯里兰卡债务重组与宏观复苏评估以及联合国“超越GDP”综合发展指标倡议主题，并非执董会或市场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織斯里蘭卡債務重組與宏觀復甦評估以及聯合國「超越GDP」綜合發展指標倡議主題，並非執董會或市場現場照片。",
+        "en": "AI-generated conceptual illustration depicting Sri Lanka's IMF macroeconomic recovery and debt sustainability alongside the United Nations Beyond GDP development metrics initiative; not a meeting or market photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему макроэкономического восстановления Шри-Ланки по программе МВФ и инициативы ООН по внедрению показателей развития «За пределами ВВП», не является фотографией заседания или рынка.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le redressement macroéconomique du Sri Lanka dans le cadre du programme du FMI ainsi que l'initiative onusienne d'indicateurs de développement « Au-delà du PIB », et non une photographie de réunion ou de marché."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on sovereign macroeconomic recovery reviews and Beyond-GDP sustainable development metrics. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench. The background and tabletop consist of softly overlapping large geometric matte cardstock color-block planes in sage green, deep navy, muted grey-blue, and warm ivory with a small low-saturation amber accent (no dark black background). Resting on a single low, flat pale honed limestone slab flush on the overlapping matte paper planes (no tiered staircase pedestal or circular cake base) are 3 concrete, finely crafted miniature objects grouped cleanly within the central 55% of the 16:9 frame with generous headroom and side margins for crop safety: a compact, low-profile matte-brass horizontal balance beam on a simple warm-wood block balancing two smooth unmarked cylindrical brass weights against a tiny sculpted matte-clay house and sage-green leaf block, a miniature ribbed matte slate-blue cargo container block, and a closed blank kraft-paper economic dossier folder. Soft diffused studio side lighting with gentle contact shadows. Clearly an editorial conceptual still-life model work, not documentary photography. Strictly no text, letters, numbers, currency symbols, globes, maps, scale tick marks, logos, watermarks, people, faces, flags, charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-05 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "IMF Executive Board Concludes the 2026 Article IV Consultation with Sri Lanka and Completes the Seventh Review Under the Extended Fund Facility",
+          "url": "https://www.imf.org/en/news/articles/2026/12/02/pr26389-sri-lanka-imf-exec-board-concludes-2026-aiv-consult-completes-seventh-rev-eff",
+          "publisher": "国际货币基金组织（International Monetary Fund, IMF）"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "New initiative to advance Beyond GDP metrics for policymaking",
+          "url": "https://unctad.org/news/new-initiative-advance-beyond-gdp-metrics-policymaking",
+          "publisher": "联合国贸易和发展会议（UNCTAD）"
+        }
+      ]
+    },
+    {
+      "slug": "ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05",
+      "article": "ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-05/ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05-editorial.webp",
+      "publicPath": "/news-media/2026-12-05/ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05-editorial.webp",
+      "fileName": "ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05-editorial.webp",
+      "filename": "ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls",
+      "docxRelationId": "rId16",
+      "docxMediaEntry": "word/media/image3.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 76012,
+      "byteSize": 76012,
+      "sha256": "9ac3ce314cdce302d0406be52313550014c9d1a8f9f2c3e34c660d0eaa0b3269",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明越南人口老龄化长期照护社会保障体系建设与土耳其数字化劳动监察及平台用工合规主题，并非研讨会或办公场所现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明越南人口老龄化长期照护社会保障体系建设与土耳其数字化劳动监察及平台用工合规主题，并非研讨会或办公场所现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明越南人口老齡化長期照護社會保障體系建設與土耳其數位化勞動監察及平台用工合規主題，並非研討會或辦公場所現場照片。",
+        "en": "AI-generated conceptual illustration depicting Viet Nam's ageing long-term care protection system alongside the ILO–EU digital labour inspection modernization project in Türkiye; not a workshop or office photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему развития системы долгосрочного ухода за пожилыми во Вьетнаме и модернизации цифровой инспекции труда в Турции при поддержке МОТ и ЕС, не является фотографией с семинара.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la mise en place d'un système de soins de longue durée face au vieillissement au Viet Nam et la modernisation numérique de l'inspection du travail en Türkiye, et non une photographie d'atelier."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明越南人口老龄化长期照护社会保障体系建设与土耳其数字化劳动监察及平台用工合规主题，并非研讨会或办公场所现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明越南人口老齡化長期照護社會保障體系建設與土耳其數位化勞動監察及平台用工合規主題，並非研討會或辦公場所現場照片。",
+        "en": "AI-generated conceptual illustration depicting Viet Nam's ageing long-term care protection system alongside the ILO–EU digital labour inspection modernization project in Türkiye; not a workshop or office photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему развития системы долгосрочного ухода за пожилыми во Вьетнаме и модернизации цифровой инспекции труда в Турции при поддержке МОТ и ЕС, не является фотографией с семинара.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la mise en place d'un système de soins de longue durée face au vieillissement au Viet Nam et la modernisation numérique de l'inspection du travail en Türkiye, et non une photographie d'atelier."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on ageing-society long-term care social protection systems and digital labour inspection compliance. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench. The background and tabletop consist of softly overlapping large geometric matte cardstock color-block planes in warm ivory, sage green, muted grey-blue, and warm stone with a subtle muted amber accent (no dark black background). Resting directly on a single low, flat pale stone slab flush on the matte paper tabletop (no tiered pedestal or circular cake base) are 3 concrete, finely crafted miniature objects grouped cleanly within the central 55% of the 16:9 frame for crop safety: a sculpted warm-ivory and terracotta matte-clay community care home miniature, a matte black-metal acoustic stethoscope coiled beside a closed blank kraft-paper labour inspection folder, and a braided grey data cable with an unplugged connector resting beside a wooden-handled magnifying glass. Soft diffused studio side lighting casting gentle contact shadows. Clearly an editorial conceptual still-life model work, not documentary photography. Strictly no text, letters, numbers, scale tick marks, logos, watermarks, people, faces, flags, maps, globes, charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-05 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-04",
+          "title": "Viet Nam advances dialogue on building a comprehensive and sustainable long-term care system under the UN Global Accelerator",
+          "url": "https://www.ilo.org/resource/news/viet-nam-advances-dialogue-building-comprehensive-and-sustainable-long-term",
+          "publisher": "国际劳工组织（International Labour Organization, ILO）"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "ILO-EU project strengthens labour inspection, guidance and social dialogue to advance decent work in Türkiye",
+          "url": "https://www.ilo.org/resource/news/ilo-eu-project-strengthens-labour-inspection-guidance-and-social-dialogue",
+          "publisher": "国际劳工组织（International Labour Organization, ILO）"
+        }
+      ]
+    },
+    {
+      "slug": "e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05",
+      "article": "e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-05/e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05-editorial.webp",
+      "publicPath": "/news-media/2026-12-05/e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05-editorial.webp",
+      "fileName": "e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05-editorial.webp",
+      "filename": "e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls",
+      "docxRelationId": "rId19",
+      "docxMediaEntry": "word/media/image1.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 81960,
+      "byteSize": 81960,
+      "sha256": "40d9ad097cc4083dc6f81499e5998b3900e7c30d46d0c0217cc6afbb52a151ac",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧洲五国、美乌、欧盟与北约和平安全磋商以及瑞士、英国与挪威在欧安组织推进军事风险管控主题，并非外交会场现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧洲五国、美乌、欧盟与北约和平安全磋商以及瑞士、英国与挪威在欧安组织推进军事风险管控主题，并非外交会场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐洲五國、美烏、歐盟與北約和平安全磋商以及瑞士、英國與挪威在歐安組織推進軍事風險管控主題，並非外交會場現場照片。",
+        "en": "AI-generated conceptual illustration depicting the E5, NATO, EU, Ukraine, and U.S. peace and security consultation alongside the Switzerland–UK–Norway OSCE military risk reduction initiative; not a diplomatic venue photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему консультаций стран E5, НАТО, ЕС, Украины и США по мирным переговорам и гарантиям безопасности, а также инициативу Швейцарии, Великобритании и Норвегии в ОБСЕ по снижению военных рисков, не является фотографией с переговоров.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la consultation sur la paix et les garanties de sécurité réunissant les pays E5, l'OTAN, l'UE, l'Ukraine et les États-Unis ainsi que l'initiative de réduction des risques militaires à l'OSCE, et non une photographie de conférence."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明欧洲五国、美乌、欧盟与北约和平安全磋商以及瑞士、英国与挪威在欧安组织推进军事风险管控主题，并非外交会场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐洲五國、美烏、歐盟與北約和平安全磋商以及瑞士、英國與挪威在歐安組織推進軍事風險管控主題，並非外交會場現場照片。",
+        "en": "AI-generated conceptual illustration depicting the E5, NATO, EU, Ukraine, and U.S. peace and security consultation alongside the Switzerland–UK–Norway OSCE military risk reduction initiative; not a diplomatic venue photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему консультаций стран E5, НАТО, ЕС, Украины и США по мирным переговорам и гарантиям безопасности, а также инициативу Швейцарии, Великобритании и Норвегии в ОБСЕ по снижению военных рисков, не является фотографией с переговоров.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la consultation sur la paix et les garanties de sécurité réunissant les pays E5, l'OTAN, l'UE, l'Ukraine et les États-Unis ainsi que l'initiative de réduction des risques militaires à l'OSCE, et non une photographie de conférence."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on multilateral European peace and security consultations and OSCE military risk-reduction dialogue. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench. The background and tabletop consist of softly overlapping large geometric matte cardstock color-block planes in deep navy blue, muted grey-blue, pale sage green, and warm ivory with a subtle muted burgundy accent (no dark black background). Resting directly on a single low, flat pale stone frame flush on the matte paper tabletop (no tiered pedestal or circular cake base) are 3 concrete, finely crafted miniature objects grouped cleanly within the central 55% of the 16:9 frame for crop safety: a smooth low oval warm-wood conference table miniature surrounded by minimal unmarked matte slate-blue chairs, two closed blank cream-and-kraft treaty folders tied with plain linen cord, and a sculpted matte sage-green clay olive sprig resting beside a frosted glass protective cube. Soft diffused studio side lighting casting gentle contact shadows. Clearly an editorial conceptual still-life model work, not documentary photography. Strictly no text, letters, numbers, crests, emblems, logos, watermarks, people, faces, flags, maps, globes, charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-05 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-04",
+          "title": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
+          "url": "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation",
+          "publisher": "英国首相府（Prime Minister's Office, 10 Downing Street）"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Reducing military risks through the OSCE: joint statement by Switzerland, the UK and Norway",
+          "url": "https://www.gov.uk/government/speeches/reducing-military-risks-through-the-osce-joint-statement-by-switzerland-the-uk-and-norway",
+          "publisher": "英国外交、联邦和发展事务部（FCDO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05",
+      "article": "uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-05/uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05-editorial.webp",
+      "publicPath": "/news-media/2026-12-05/uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05-editorial.webp",
+      "fileName": "uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05-editorial.webp",
+      "filename": "uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "10n1pBvyxQP4evn6sNFrGAKrw6WF3FlDEvYhdeylcwls",
+      "docxRelationId": "rId22",
+      "docxMediaEntry": "word/media/image6.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 64304,
+      "byteSize": 64304,
+      "sha256": "7700794e255cbced1f52a4788a9d9ec145768683ab6cb1664506e9254fc9bb3a",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国批准首批16个长时储能项目涵盖抽水蓄能、压缩空气与大规模电池储能主题，并非水电站或储能电站现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国批准首批16个长时储能项目涵盖抽水蓄能、压缩空气与大规模电池储能主题，并非水电站或储能电站现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國批准首批16個長時儲能項目涵蓋抽水蓄能、壓縮空氣與大規模電池儲能主題，並非水電站或儲能電站現場照片。",
+        "en": "AI-generated conceptual illustration depicting Britain's approval of 16 long-duration electricity storage projects spanning pumped hydro, compressed air, and grid-scale batteries; not a power station photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему одобрения в Великобритании первых 16 проектов длительного хранения электроэнергии, включая гидроаккумулирующие станции, сжатый воздух и сетевые батареи, не является фотографией электростанции.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'approbation britannique de 16 projets de stockage électrique longue durée associant pompage-turbinage, air comprimé et batteries géantes, et non une photographie de centrale."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国批准首批16个长时储能项目涵盖抽水蓄能、压缩空气与大规模电池储能主题，并非水电站或储能电站现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國批准首批16個長時儲能項目涵蓋抽水蓄能、壓縮空氣與大規模電池儲能主題，並非水電站或儲能電站現場照片。",
+        "en": "AI-generated conceptual illustration depicting Britain's approval of 16 long-duration electricity storage projects spanning pumped hydro, compressed air, and grid-scale batteries; not a power station photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему одобрения в Великобритании первых 16 проектов длительного хранения электроэнергии, включая гидроаккумулирующие станции, сжатый воздух и сетевые батареи, не является фотографией электростанции.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'approbation britannique de 16 projets de stockage électrique longue durée associant pompage-turbinage, air comprimé et batteries géantes, et non une photographie de centrale."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on long-duration grid-scale super batteries and Highland pumped-storage hydropower infrastructure. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench. The background and tabletop consist of softly overlapping large geometric matte cardstock color-block planes in sage green, deep slate blue, warm stone, and warm ivory with a subtle muted amber-copper accent (no dark black background). Resting directly on a single low, flat pale natural stone slab flush on the matte paper tabletop (no tiered pedestal or circular cake base) are 3 concrete, finely crafted miniature objects grouped cleanly within the central 55% of the 16:9 frame for crop safety: two compact matte slate-blue utility battery storage cabinet miniatures linked to a small finned electrical transformer model with ribbed grey ceramic insulator bushings, a tactile matte-clay and frosted-teal-glass stepped Highland reservoir block fitted with a tiny plain matte-brass industrial valve wheel (no gauges or dials), and a neat copper wire winding spool. Soft diffused studio side lighting casting gentle contact shadows. Clearly an editorial conceptual still-life model work, not documentary photography. Strictly no text, letters, numbers, dial gauges, scale tick marks, lightning bolts, logos, watermarks, people, faces, flags, maps, charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-05 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-04",
+          "title": "Britain backs super batteries and first pumped hydro in 40 years",
+          "url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
+          "publisher": "英国能源安全与净零部（Department for Energy Security and Net Zero, DESNZ）"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Ofgem gives green light to first wave of long duration electricity storage projects",
+          "url": "https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects",
+          "publisher": "英国天然气和电力市场办公室（Ofgem）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

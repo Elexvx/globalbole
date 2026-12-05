@@ -1,0 +1,31 @@
+{
+  "issue": "2026-12-02",
+  "reviewedAt": "2026-12-05T15:10:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-pm-manchester-compact-ai-guardrails-cyber-bill-sme-95-percent-ai-discounts-2026-12-02",
+    "uk-vmd-2026-2031-veterinary-vaccine-action-plan-aedr-digital-pharmacovigilance-2026-12-02",
+    "imf-south-africa-2026-article-iv-mission-san-marino-eu-association-article-iv-2026-12-02",
+    "uk-dwp-sme-occupational-health-training-workwell-mod-cadet-cyber-drone-plan-2026-12-02",
+    "uk-pm-kyiv-embassy-residence-statement-defra-10m-surplus-food-redistribution-2026-12-02",
+    "uk-bics-manufacturing-electricity-discount-extension-ea-chief-regulator-report-2026-12-02"
+  ],
+  "deferredCandidates": [
+    {
+      "date": "2026-11-26",
+      "category": "current-affairs",
+      "title": "Food Standards Agency Board meeting papers published for December 2026",
+      "url": "https://www.gov.uk/government/news/food-standards-agency-board-meeting-papers-published-for-december-2026",
+      "publisher": "英国食品标准局（Food Standards Agency, FSA）",
+      "reason": "该公告系定于2026年12月9日在诺里奇举行的英国食品标准局（FSA）公开董事会会议议程与文件预发布（涵盖动植物卫生检疫SPS市场授权服务更新、国家食品犯罪部门年度报告及未来食品监管议题），待12月9日董事会正式审议并公布决议数据后再行跟进编纂。"
+    },
+    {
+      "date": "2026-11-24",
+      "category": "work-life",
+      "title": "New Chairman appointed to the Disclosure and Barring Service",
+      "url": "https://www.gov.uk/government/news/new-chairman-appointed-to-the-disclosure-and-barring-service",
+      "publisher": "英国披露与禁止服务局（Disclosure and Barring Service, DBS）",
+      "reason": "该公告系朱利安·布雷泽比（Julian Blazeby）接替任满8年的吉莉安·费尔菲尔德博士（Dr Gillian Fairfield）、自2026年12月1日起出任英国披露与禁止服务局（DBS）新任主席的常规人事任命通报，暂列为背景候补信源，优先发布覆盖面更广的DWP英格兰中小企业免费职业健康培训与国防部青年学员十年行动计划。"
+    }
+  ]
+}

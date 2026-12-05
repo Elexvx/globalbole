@@ -1,0 +1,342 @@
+{
+  "issue": "2026-12-04",
+  "generatedAt": "2026-12-05T15:10:00Z",
+  "sourceDocument": {
+    "title": "Globalbole_2026_12_04_Standard_Illustrations_v2",
+    "documentId": "1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM",
+    "url": "https://docs.google.com/document/d/1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM/edit"
+  },
+  "assets": [
+    {
+      "slug": "uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04",
+      "article": "uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-04/uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04-editorial.webp",
+      "publicPath": "/news-media/2026-12-04/uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04-editorial.webp",
+      "fileName": "uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04-editorial.webp",
+      "filename": "uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM",
+      "docxRelationId": "rId6",
+      "docxMediaEntry": "word/media/image2.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 78302,
+      "byteSize": 78302,
+      "sha256": "760cc522f17cc5b91bc5ab306e612d0bdcb57db6e77980194df4d992dd00c4c8",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国公共部门勒索软件赎金禁令、代理式AI网络盾牌防御及英印企业级人工智能联合试点主题，并非安全中心现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国公共部门勒索软件赎金禁令、代理式AI网络盾牌防御及英印企业级人工智能联合试点主题，并非安全中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國公共部門勒索軟體贖金禁令、代理式AI網路盾牌防禦及英印企業級人工智慧聯合試點主題，並非安全中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK public-sector ransomware payment ban, the agentic AI Cyber Shield defense program, and UK-India enterprise AI pilots; not a security operations center photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британского запрета на выплату выкупа программам-вымогателям в госсекторе, системы защиты Cyber Shield на базе агентного ИИ и совместных британско-индийских корпоративных ИИ-пилотов, не является фотографией центра кибербезопасности.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'interdiction britannique de payer les rançongiciels dans le secteur public, le bouclier de cyberdéfense par IA agentique et les projets pilotes d'IA industrielle entre le Royaume-Uni et l'Inde, et non une photographie de centre de sécurité."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国公共部门勒索软件赎金禁令、代理式AI网络盾牌防御及英印企业级人工智能联合试点主题，并非安全中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國公共部門勒索軟體贖金禁令、代理式AI網路盾牌防禦及英印企業級人工智慧聯合試點主題，並非安全中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK public-sector ransomware payment ban, the agentic AI Cyber Shield defense program, and UK-India enterprise AI pilots; not a security operations center photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британского запрета на выплату выкупа программам-вымогателям в госсекторе, системы защиты Cyber Shield на базе агентного ИИ и совместных британско-индийских корпоративных ИИ-пилотов, не является фотографией центра кибербезопасности.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'interdiction britannique de payer les rançongiciels dans le secteur public, le bouclier de cyberdéfense par IA agentique et les projets pilotes d'IA industrielle entre le Royaume-Uni et l'Inde, et non une photographie de centre de sécurité."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on public-sector ransomware payment bans, AI cyber shield defense, and bilateral enterprise AI pilot acceleration. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy blue, muted grey-blue, sage green, and warm ivory with a tiny muted amber accent: a matte deep-blue metal cyber defense server chassis block enclosed inside a double-walled clear frosted-edge glass cube beside a smooth unmarked matte-brass padlock with closed shackle, two interlocked square graphite microchip tiles, and an unplugged braided grey network cable on a single low flat pale stone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-04 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-03",
+          "title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+          "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+          "publisher": "英国内阁办公厅（UK Cabinet Office）"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "British AI innovators team up with leading Indian tech firms to put AI to work",
+          "url": "https://www.gov.uk/government/news/british-ai-innovators-team-up-with-leading-indian-tech-firms-to-put-ai-to-work",
+          "publisher": "英国内阁办公厅（UK Cabinet Office）"
+        }
+      ]
+    },
+    {
+      "slug": "who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04",
+      "article": "who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-04/who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04-editorial.webp",
+      "publicPath": "/news-media/2026-12-04/who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04-editorial.webp",
+      "fileName": "who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04-editorial.webp",
+      "filename": "who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM",
+      "docxRelationId": "rId7",
+      "docxMediaEntry": "word/media/image6.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 57624,
+      "byteSize": 57624,
+      "sha256": "1b9585b07012674d385965e3e6334121a3d70c1c0a94435c46fd4c184a765e9d",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明世卫组织、产权组织与世贸组织区域医疗技术制造三方协同及传统医学全球循证研究框架主题，并非日内瓦会议或实验室现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明世卫组织、产权组织与世贸组织区域医疗技术制造三方协同及传统医学全球循证研究框架主题，并非日内瓦会议或实验室现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明世衛組織、產權組織與世貿組織區域醫療技術製造三方協同及傳統醫學全球循證研究框架主題，並非日內瓦會議或實驗室現場照片。",
+        "en": "AI-generated conceptual illustration depicting the WHO-WIPO-WTO trilateral health technology manufacturing symposium alongside WHO's global evidence review for traditional and integrative medicine; not a conference or laboratory photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему трехстороннего симпозиума ВОЗ, ВОИС и ВТО по региональному производству медицинских технологий и глобального систематического обзора ВОЗ по исследованиям в области традиционной медицины, не является фотографией конференции или лаборатории.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le 13e symposium trilatéral OMS-OMPI-OMC sur la fabrication régionale de technologies de santé ainsi que la revue systématique mondiale de l'OMS sur la recherche en médecine traditionnelle, et non une photographie de conférence ou de laboratoire."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明世卫组织、产权组织与世贸组织区域医疗技术制造三方协同及传统医学全球循证研究框架主题，并非日内瓦会议或实验室现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明世衛組織、產權組織與世貿組織區域醫療技術製造三方協同及傳統醫學全球循證研究框架主題，並非日內瓦會議或實驗室現場照片。",
+        "en": "AI-generated conceptual illustration depicting the WHO-WIPO-WTO trilateral health technology manufacturing symposium alongside WHO's global evidence review for traditional and integrative medicine; not a conference or laboratory photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему трехстороннего симпозиума ВОЗ, ВОИС и ВТО по региональному производству медицинских технологий и глобального систематического обзора ВОЗ по исследованиям в области традиционной медицины, не является фотографией конференции или лаборатории.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le 13e symposium trilatéral OMS-OMPI-OMC sur la fabrication régionale de technologies de santé ainsi que la revue systématique mondiale de l'OMS sur la recherche en médecine traditionnelle, et non une photographie de conférence ou de laboratoire."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on regional health-technology manufacturing ecosystems and global traditional medicine research standards. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, warm ivory, muted grey-blue, and warm stone with a subtle muted burgundy accent: two smooth ungraduated frosted-glass pharmaceutical vials with plain matte silver caps, a small sculpted warm-terracotta ceramic mortar and pestle holding a sculpted matte sage-green botanical leaf sprig, and a closed blank kraft-paper research folder with a wooden-handled magnifying glass on a single low flat pale sandstone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-04 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-03",
+          "title": "WHO, WIPO, WTO Symposium explores enabling ecosystems for local and regional manufacturing of health technologies",
+          "url": "https://www.who.int/news/item/03-12-2026-who-wipo-wto-symposium-explores-enabling-ecosystems-for-local-and-regional-manufacturing-of-health-technologies",
+          "publisher": "世界卫生组织（World Health Organization, WHO）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Global review identifies what is needed to strengthen traditional medicine research",
+          "url": "https://www.who.int/news/item/02-12-2026-global-review-identifies-what-is-needed-to-strengthen-traditional-medicine-research",
+          "publisher": "世界卫生组织（World Health Organization, WHO）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04",
+      "article": "imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04",
+      "category": "business",
+      "localPath": "/news-media/2026-12-04/imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04-editorial.webp",
+      "publicPath": "/news-media/2026-12-04/imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04-editorial.webp",
+      "fileName": "imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04-editorial.webp",
+      "filename": "imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM",
+      "docxRelationId": "rId8",
+      "docxMediaEntry": "word/media/image4.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 75826,
+      "byteSize": 75826,
+      "sha256": "9c563fd81604fed09fe871a3b453f0e8e40d1518d28a3fcfc5d42489b78d5103",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际货币基金组织挪威主权财富缓冲与货币政策评估及英国进口镀层钢材反倾销贸易救济调查主题，并非央行或钢铁厂现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织挪威主权财富缓冲与货币政策评估及英国进口镀层钢材反倾销贸易救济调查主题，并非央行或钢铁厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織挪威主權財富緩衝與貨幣政策評估及英國進口鍍層鋼材反傾銷貿易救濟調查主題，並非央行或鋼鐵廠現場照片。",
+        "en": "AI-generated conceptual illustration depicting the IMF 2026 Article IV macroeconomic assessment of Norway's sovereign buffers and monetary policy alongside the UK Trade Remedies Authority anti-dumping investigation into coated steel; not a central bank or steel plant photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему макроэкономической оценки суверенных буферов и денежно-кредитной политики Норвегии со стороны МВФ, а также антидемпингового расследования Великобритании в отношении импорта стали с покрытием, не является фотографией центробанка или металлургического завода.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'évaluation macroéconomique 2026 du FMI sur les réserves souveraines et la politique monétaire de la Norvège ainsi que l'enquête antidumping britannique sur les importations d'acier revêtu, et non une photographie de banque centrale ou d'aciérie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织挪威主权财富缓冲与货币政策评估及英国进口镀层钢材反倾销贸易救济调查主题，并非央行或钢铁厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織挪威主權財富緩衝與貨幣政策評估及英國進口鍍層鋼材反傾銷貿易救濟調查主題，並非央行或鋼鐵廠現場照片。",
+        "en": "AI-generated conceptual illustration depicting the IMF 2026 Article IV macroeconomic assessment of Norway's sovereign buffers and monetary policy alongside the UK Trade Remedies Authority anti-dumping investigation into coated steel; not a central bank or steel plant photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему макроэкономической оценки суверенных буферов и денежно-кредитной политики Норвегии со стороны МВФ, а также антидемпингового расследования Великобритании в отношении импорта стали с покрытием, не является фотографией центробанка или металлургического завода.",
+        "fr": "Illustration conceptuelle générée par IA : illustre l'évaluation macroéconomique 2026 du FMI sur les réserves souveraines et la politique monétaire de la Norvège ainsi que l'enquête antidumping britannique sur les importations d'acier revêtu, et non une photographie de banque centrale ou d'aciérie."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on sovereign financial stability consultations and coated steel anti-dumping trade investigations. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep slate blue, muted grey-blue, pale sage green, and warm ivory with a subtle muted amber accent: two neat miniature rolls of matte silver-grey coated sheet steel resting on tiny wooden cradles beside a miniature steel I-beam section, two smooth unmarked cylindrical matte-brass balance weights, and a closed blank kraft-paper trade policy folder on a single low flat pale honed limestone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-04 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Norway",
+          "url": "https://www.imf.org/en/news/articles/2026/12/02/pr385-imf-executive-board-concludes-2026-article-iv-consultation-with-norway",
+          "publisher": "国际货币基金组织（International Monetary Fund, IMF）"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "TRA to investigate imported coated steel products",
+          "url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+          "publisher": "英国贸易救济署（UK Trade Remedies Authority, TRA）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04",
+      "article": "uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-04/uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04-editorial.webp",
+      "publicPath": "/news-media/2026-12-04/uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04-editorial.webp",
+      "fileName": "uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04-editorial.webp",
+      "filename": "uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM",
+      "docxRelationId": "rId9",
+      "docxMediaEntry": "word/media/image3.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 65312,
+      "byteSize": 65312,
+      "sha256": "814c4b9d7f0191b4a6fdf722451ba3e5bd842abe60722333cdc2c95b555db4dd",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国青年创业者生活津贴及金融技能扶持与东盟跨国劳工公平透明招聘准则主题，并非创业孵化器或劳工招聘现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国青年创业者生活津贴及金融技能扶持与东盟跨国劳工公平透明招聘准则主题，并非创业孵化器或劳工招聘现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國青年創業者生活津貼及金融技能扶持與東協跨國勞工公平透明招聘準則主題，並非創業孵化器或勞工招聘現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK £35 million youth entrepreneurship funding and skills partnership alongside the ASEAN Declaration on fair and ethical migrant worker recruitment; not an incubator or workplace photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британской государственной программы финансирования и обучения молодых предпринимателей, а также Декларации АСЕАН о справедливом найме трудящихся-мигрантов, не является фотографией бизнес-инкубатора.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le programme britannique de financement et de formation des jeunes entrepreneurs ainsi que la Déclaration de l'ASEAN sur le recrutement équitable des travailleurs migrants, et non une photographie d'incubateur."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国青年创业者生活津贴及金融技能扶持与东盟跨国劳工公平透明招聘准则主题，并非创业孵化器或劳工招聘现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國青年創業者生活津貼及金融技能扶持與東協跨國勞工公平透明招聘準則主題，並非創業孵化器或勞工招聘現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK £35 million youth entrepreneurship funding and skills partnership alongside the ASEAN Declaration on fair and ethical migrant worker recruitment; not an incubator or workplace photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британской государственной программы финансирования и обучения молодых предпринимателей, а также Декларации АСЕАН о справедливом найме трудящихся-мигрантов, не является фотографией бизнес-инкубатора.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le programme britannique de financement et de formation des jeunes entrepreneurs ainsi que la Déclaration de l'ASEAN sur le recrutement équitable des travailleurs migrants, et non une photographie d'incubateur."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on young entrepreneur living-cost allowances and fair ethical cross-border worker recruitment standards. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in warm ivory, sage green, muted slate blue, and warm stone with a subtle muted amber accent: a small sculpted warm-ivory and terracotta matte-clay startup studio storefront model with a warm wood door, a miniature matte slate-blue travel briefcase beside two closed blank cream-and-kraft recruitment folders tied with plain linen cord, and a matte bronze key with a plain amber tag on a single low flat pale stone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-04 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-03",
+          "title": "Industry leaders join £35m Government drive to back the next generation of young entrepreneurs",
+          "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+          "publisher": "英国商业、创新、科学与贸易部（BIST）"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "ILO welcomes ASEAN Declaration on fair, ethical and sustainable recruitment of migrant workers",
+          "url": "https://www.ilo.org/resource/news/ilo-welcomes-asean-declaration-fair-ethical-and-sustainable-recruitment",
+          "publisher": "国际劳工组织（International Labour Organization, ILO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04",
+      "article": "uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-04/uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04-editorial.webp",
+      "publicPath": "/news-media/2026-12-04/uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04-editorial.webp",
+      "fileName": "uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04-editorial.webp",
+      "filename": "uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM",
+      "docxRelationId": "rId10",
+      "docxMediaEntry": "word/media/image1.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 76134,
+      "byteSize": 76134,
+      "sha256": "e0478fae896d574c81cef272278a700ba8a9faa21cb6921c66261eac1ecdff8b",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国2026至2029年经济犯罪与跨境资产追回计划以及英国与印太地区贸易和人工智能治理合作主题，并非会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国2026至2029年经济犯罪与跨境资产追回计划以及英国与印太地区贸易和人工智能治理合作主题，并非会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國2026至2029年經濟犯罪與跨境資產追回計畫以及英國與印太地區貿易和人工智慧治理合作主題，並非會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK 2026–2029 Economic Crime Plan and cross-border asset recovery alongside UK–Indo-Pacific trade and AI governance cooperation; not a conference photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британского Плана борьбы с экономической преступностью на 2026–2029 годы и трансграничного возврата активов, а также экономического и ИИ-сотрудничества со странами Индо-Тихоокеанского региона, не является фотографией с конференции.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le Plan britannique 2026-2029 de lutte contre la criminalité économique et le recouvrement international d'actifs ainsi que la coopération commerciale et sur la gouvernance de l'IA avec l'Indo-Pacifique, et non une photographie de conférence."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国2026至2029年经济犯罪与跨境资产追回计划以及英国与印太地区贸易和人工智能治理合作主题，并非会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國2026至2029年經濟犯罪與跨境資產追回計畫以及英國與印太地區貿易和人工智慧治理合作主題，並非會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK 2026–2029 Economic Crime Plan and cross-border asset recovery alongside UK–Indo-Pacific trade and AI governance cooperation; not a conference photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британского Плана борьбы с экономической преступностью на 2026–2029 годы и трансграничного возврата активов, а также экономического и ИИ-сотрудничества со странами Индо-Тихоокеанского региона, не является фотографией с конференции.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le Plan britannique 2026-2029 de lutte contre la criminalité économique et le recouvrement international d'actifs ainsi que la coopération commerciale et sur la gouvernance de l'IA avec l'Indo-Pacifique, et non une photographie de conférence."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on national anti-money-laundering economic crime enforcement plans and Indo-Pacific digital trade cooperation. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy blue, muted grey-blue, warm stone, and warm ivory with a subtle muted burgundy accent: a smooth warm olivewood gavel resting on a flat wooden block, a closed blank kraft-paper compliance dossier with a wooden-handled magnifying glass, and a miniature ribbed matte slate-blue maritime cargo container beside a square graphite microchip tile on a single low flat pale limestone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-04 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-03",
+          "title": "Economic Crime Plan launched",
+          "url": "https://www.gov.uk/government/speeches/economic-crime-plan-launched",
+          "publisher": "英国内政部（UK Home Office）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+          "url": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+          "publisher": "英国外交、联邦和发展事务部（FCDO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04",
+      "article": "uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-04/uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04-editorial.webp",
+      "publicPath": "/news-media/2026-12-04/uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04-editorial.webp",
+      "fileName": "uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04-editorial.webp",
+      "filename": "uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1B7AU4_yXYWrtbSoVFOHBA4zk8pj-u64-2haHzblP7TM",
+      "docxRelationId": "rId11",
+      "docxMediaEntry": "word/media/image5.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 53572,
+      "byteSize": 53572,
+      "sha256": "9759267fe71469e4648a7623f5a59e3992bcdb6a5628da13771141c04ce2ad09",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国哈特尔普尔第四代先进模块化核反应堆工程与欧盟电解水制氢装机及管网监测主题，并非核电站或制氢工厂现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国哈特尔普尔第四代先进模块化核反应堆工程与欧盟电解水制氢装机及管网监测主题，并非核电站或制氢工厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國哈特爾普爾第四代先進模組化核反應爐工程與歐盟電解水製氫裝機及管網監測主題，並非核電站或製氫工廠現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK Hartlepool 12-unit advanced modular nuclear reactor endorsement alongside ACER's European hydrogen electrolyser and pipeline monitoring report; not a nuclear plant or industrial site photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британского проекта 12 передовых модульных ядерных реакторов в Хартлпуле и мониторинга европейского рынка электролизного водорода агентством ACER, не является фотографией АЭС или водородного завода.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la validation du projet britannique de 12 réacteurs nucléaires modulaires avancés à Hartlepool et le rapport 2026 de l'ACER sur l'hydrogène électrolytique en Europe, et non une photographie de centrale nucléaire ou de site industriel."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国哈特尔普尔第四代先进模块化核反应堆工程与欧盟电解水制氢装机及管网监测主题，并非核电站或制氢工厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國哈特爾普爾第四代先進模組化核反應爐工程與歐盟電解水製氫裝機及管網監測主題，並非核電站或製氫工廠現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK Hartlepool 12-unit advanced modular nuclear reactor endorsement alongside ACER's European hydrogen electrolyser and pipeline monitoring report; not a nuclear plant or industrial site photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британского проекта 12 передовых модульных ядерных реакторов в Хартлпуле и мониторинга европейского рынка электролизного водорода агентством ACER, не является фотографией АЭС или водородного завода.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la validation du projet britannique de 12 réacteurs nucléaires modulaires avancés à Hartlepool et le rapport 2026 de l'ACER sur l'hydrogène électrolytique en Europe, et non une photographie de centrale nucléaire ou de site industriel."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on advanced modular nuclear reactor deployment and European renewable hydrogen electrolyser grid integration. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, deep slate blue, warm ivory, and warm stone with a subtle muted copper-amber accent: a compact frosted-and-clear glass cylindrical containment dome housing a clean matte graphite-and-brass modular reactor core miniature, two smooth matte sage-teal cylindrical hydrogen storage vessels linked by a copper manifold with a tiny plain valve wheel, and a finned electrical grid transformer miniature with grey ceramic bushings on a single low flat pale stone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-04 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-03",
+          "title": "Next generation nuclear project endorsed",
+          "url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
+          "publisher": "英国能源安全与净零部（Department for Energy Security and Net Zero, DESNZ）"
+        },
+        {
+          "date": "2026-11-13",
+          "title": "Hydrogen from electricity is growing in the EU, but not fast enough",
+          "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
+          "publisher": "欧盟能源监管机构合作署（ACER）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

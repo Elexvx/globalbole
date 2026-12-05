@@ -1,0 +1,348 @@
+{
+  "issue": "2026-12-03",
+  "generatedAt": "2026-12-05T15:10:00Z",
+  "sourceDocument": {
+    "title": "Globalbole_2026_12_03_Standard_Illustrations_v2",
+    "documentId": "1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw",
+    "url": "https://docs.google.com/document/d/1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw/edit"
+  },
+  "assets": [
+    {
+      "slug": "uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03",
+      "article": "uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-03/uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03-editorial.webp",
+      "publicPath": "/news-media/2026-12-03/uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03-editorial.webp",
+      "fileName": "uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03-editorial.webp",
+      "filename": "uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw",
+      "docxRelationId": "rId6",
+      "docxMediaEntry": "word/media/image3.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 56752,
+      "byteSize": 56752,
+      "sha256": "cae718edb4c2f19d0cf1cc7d2c617afb66c882b89e2b7132ab4abcbaaf0d4a01",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国国家政务云基础设施集约采购与全英千兆宽带网络覆盖主题，并非数据中心或通信机房现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国国家政务云基础设施集约采购与全英千兆宽带网络覆盖主题，并非数据中心或通信机房现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國國家政務雲端基礎設施集約採購與全英千兆寬頻網路覆蓋主題，並非資料中心或通信機房現場照片。",
+        "en": "AI-generated conceptual illustration depicting unified UK public-sector cloud infrastructure procurement and nationwide gigabit broadband fiber connectivity; not a data center photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему централизованных государственных закупок облачной инфраструктуры в Великобритании и национального развертывания гигабитных оптоволоконных сетей, не является фотографией дата-центра.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la mutualisation des achats publics d'infrastructure cloud au Royaume-Uni et la couverture nationale en fibre optique gigabit, et non une photographie de centre de données."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国国家政务云基础设施集约采购与全英千兆宽带网络覆盖主题，并非数据中心或通信机房现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國國家政務雲端基礎設施集約採購與全英千兆寬頻網路覆蓋主題，並非資料中心或通信機房現場照片。",
+        "en": "AI-generated conceptual illustration depicting unified UK public-sector cloud infrastructure procurement and nationwide gigabit broadband fiber connectivity; not a data center photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему централизованных государственных закупок облачной инфраструктуры в Великобритании и национального развертывания гигабитных оптоволоконных сетей, не является фотографией дата-центра.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la mutualisation des achats publics d'infrastructure cloud au Royaume-Uni et la couverture nationale en fibre optique gigabit, et non une photographie de centre de données."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on national public-cloud procurement infrastructure and nationwide gigabit fiber broadband rollout. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy blue, muted grey-blue, sage green, and warm ivory with a tiny muted amber accent: two compact matte slate-blue modular cloud server blocks enclosed inside a clear frosted-edge glass cube, a neat coil of translucent frosted fiber-optic broadband cable with clean matte-silver connectors, and a closed blank kraft-paper procurement folder on a single low flat pale stone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-03 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "Launch of new National Cloud Infrastructure Programme",
+          "url": "https://www.gov.uk/government/news/launch-of-new-national-cloud-infrastructure-programme",
+          "publisher": "英国数字、文化、媒体和体育部与政府商务署（DCMS & Government Commercial Agency）"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "9 in 10 homes can now get gigabit broadband, as government rollout gathers pace",
+          "url": "https://www.gov.uk/government/news/9-in-10-homes-can-now-get-gigabit-broadband-as-government-rollout-gathers-pace",
+          "publisher": "英国数字、文化、媒体和体育部与英国数字建设署（DCMS & Building Digital UK）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03",
+      "article": "uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-03/uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03-editorial.webp",
+      "publicPath": "/news-media/2026-12-03/uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03-editorial.webp",
+      "fileName": "uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03-editorial.webp",
+      "filename": "uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw",
+      "docxRelationId": "rId7",
+      "docxMediaEntry": "word/media/image2.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 49836,
+      "byteSize": 49836,
+      "sha256": "d10139c4f7effdeee347e1b469e7b503849fa421d3a00bebcaa87de42d74d017",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国医疗器械供应链短缺强制预警制度与大英铁路新一代本土制造通勤列车工程主题，并非医院或制造工厂现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国医疗器械供应链短缺强制预警制度与大英铁路新一代本土制造通勤列车工程主题，并非医院或制造工厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國醫療器械供應鏈短缺強制預警制度與大英鐵路新一代本土製造通勤列車工程主題，並非醫院或製造工廠現場照片。",
+        "en": "AI-generated conceptual illustration depicting mandatory early-warning supply reporting for medical devices alongside next-generation British-built commuter rail engineering; not a hospital or factory photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему системы обязательного раннего предупреждения о дефиците медицинских изделий и производства нового поколения британских пригородных поездов, не является фотографией больницы или завода.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le mécanisme britannique d'alerte précoce sur les pénuries de dispositifs médicaux et l'ingénierie ferroviaire des nouveaux trains produits à Derby, et non une photographie d'hôpital ou d'usine."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国医疗器械供应链短缺强制预警制度与大英铁路新一代本土制造通勤列车工程主题，并非医院或制造工厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國醫療器械供應鏈短缺強制預警制度與大英鐵路新一代本土製造通勤列車工程主題，並非醫院或製造工廠現場照片。",
+        "en": "AI-generated conceptual illustration depicting mandatory early-warning supply reporting for medical devices alongside next-generation British-built commuter rail engineering; not a hospital or factory photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему системы обязательного раннего предупреждения о дефиците медицинских изделий и производства нового поколения британских пригородных поездов, не является фотографией больницы или завода.",
+        "fr": "Illustration conceptuelle générée par IA : illustre le mécanisme britannique d'alerte précoce sur les pénuries de dispositifs médicaux et l'ingénierie ferroviaire des nouveaux trains produits à Derby, et non une photographie d'hôpital ou d'usine."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on medical device shortage early-warning rules and domestic commuter rail manufacturing. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, muted slate blue, warm stone, and warm ivory with a subtle muted burgundy accent: a matte dark-teal medical cross supply case beside a coiled matte black-metal stethoscope, and a finely crafted matte slate-blue and warm-ivory commuter train car miniature resting on a short clean wooden sleeper track segment beside a blank kraft-paper folder on a single low flat pale sandstone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-03 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "New rules to tackle medical device shortages",
+          "url": "https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages",
+          "publisher": "英国卫生与社会保障部（UK Department of Health and Social Care, DHSC）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Biggest ever order of new Great British Railways trains for better journeys on country's busiest commuter lines",
+          "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+          "publisher": "英国交通部与首相府（UK Department for Transport & Prime Minister's Office）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03",
+      "article": "uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03",
+      "category": "business",
+      "localPath": "/news-media/2026-12-03/uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03-editorial.webp",
+      "publicPath": "/news-media/2026-12-03/uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03-editorial.webp",
+      "fileName": "uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03-editorial.webp",
+      "filename": "uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw",
+      "docxRelationId": "rId8",
+      "docxMediaEntry": "word/media/image6.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 66052,
+      "byteSize": 66052,
+      "sha256": "fc2febf217a582032931a1524adf1f013e2f1744630199b92c75d39d3e619a4a",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国法支撑全球金融贸易与数字资产合约战略以及国际货币基金组织西巴尔干国家第四条宏观磋商主题，并非峰会或央行现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国法支撑全球金融贸易与数字资产合约战略以及国际货币基金组织西巴尔干国家第四条宏观磋商主题，并非峰会或央行现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國法支撐全球金融貿易與數位資產合約戰略以及國際貨幣基金組織西巴爾幹國家第四條宏觀磋商主題，並非峰會或央行現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK global commercial strategy for English law in digital assets and finance alongside IMF macroeconomic consultations for Montenegro and Albania; not a summit photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британской глобальной стратегии продвижения английского права в сфере цифровых активов и макроэкономических консультаций МВФ для Черногории и Албании, не является фотографией с саммита.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la stratégie commerciale britannique de promotion du droit anglais pour la finance et les actifs numériques ainsi que les consultations macroéconomiques du FMI pour le Monténégro et l'Albanie, et non une photographie de sommet."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国法支撑全球金融贸易与数字资产合约战略以及国际货币基金组织西巴尔干国家第四条宏观磋商主题，并非峰会或央行现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國法支撐全球金融貿易與數位資產合約戰略以及國際貨幣基金組織西巴爾幹國家第四條宏觀磋商主題，並非峰會或央行現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK global commercial strategy for English law in digital assets and finance alongside IMF macroeconomic consultations for Montenegro and Albania; not a summit photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему британской глобальной стратегии продвижения английского права в сфере цифровых активов и макроэкономических консультаций МВФ для Черногории и Албании, не является фотографией с саммита.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la stratégie commerciale britannique de promotion du droit anglais pour la finance et les actifs numériques ainsi que les consultations macroéconomiques du FMI pour le Monténégro et l'Albanie, et non une photographie de sommet."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on commercial contract law growth strategy and sovereign macroeconomic reform consultations. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep slate blue, pale sage green, warm ivory, and warm stone with a subtle muted amber accent: two bound blank cream-linen and deep-navy hardcover commercial law volumes tied with plain cord, a smooth warm olivewood gavel resting on a flat wooden block, and two smooth unmarked cylindrical matte-brass reserve weights on a single low flat pale honed limestone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-03 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-01",
+          "title": "English law plan to power growth and investment across Britain",
+          "url": "https://www.gov.uk/government/news/english-law-plan-to-power-growth-and-investment-across-britain",
+          "publisher": "英国司法部（UK Ministry of Justice, MOJ）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Montenegro: Staff Concluding Statement of the 2026 Article IV Mission",
+          "url": "https://www.imf.org/en/news/articles/2026/11/24/cs-112326-montenegro-staff-concluding-statement-of-2026-aiv-mission",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Albania: Staff Concluding Statement of the 2026 Article IV Mission",
+          "url": "https://www.imf.org/en/news/articles/2026/11/20/mcs112026-albania-staff-concluding-statement-of-the-2026-article-iv-mission",
+          "publisher": "国际货币基金组织（IMF）"
+        }
+      ]
+    },
+    {
+      "slug": "ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03",
+      "article": "ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-03/ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03-editorial.webp",
+      "publicPath": "/news-media/2026-12-03/ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03-editorial.webp",
+      "fileName": "ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03-editorial.webp",
+      "filename": "ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw",
+      "docxRelationId": "rId9",
+      "docxMediaEntry": "word/media/image4.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 76178,
+      "byteSize": 76178,
+      "sha256": "8faa65ea07ce7d4988dd7ef5cb8df13f9ed18b4ca7399444721bbb822519a4ff",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际劳工组织亚洲供应链贸易协定劳工合规能力建设与英国地方公共服务AI协同试点主题，并非培训会场或政务大厅现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际劳工组织亚洲供应链贸易协定劳工合规能力建设与英国地方公共服务AI协同试点主题，并非培训会场或政务大厅现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際勞工組織亞洲供應鏈貿易協定勞工合規能力建設與英國地方公共服務AI協同試點主題，並非培訓會場或政務大廳現場照片。",
+        "en": "AI-generated conceptual illustration depicting ILO trade-agreement labor compliance training across Asian manufacturing sectors alongside UK local AI-coordinated public services; not a workshop photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему региональной программы МОТ по соблюдению трудовых стандартов в азиатских цепочках поставок и британского проекта ИИ-координации муниципальных служб Total Place 2.0, не является фотографией с семинара.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la formation de l'OIT sur les clauses sociales des accords commerciaux dans les chaînes d'approvisionnement asiatiques et la coordination locale des services publics par l'IA au Royaume-Uni, et non une photographie d'atelier."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明国际劳工组织亚洲供应链贸易协定劳工合规能力建设与英国地方公共服务AI协同试点主题，并非培训会场或政务大厅现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際勞工組織亞洲供應鏈貿易協定勞工合規能力建設與英國地方公共服務AI協同試點主題，並非培訓會場或政務大廳現場照片。",
+        "en": "AI-generated conceptual illustration depicting ILO trade-agreement labor compliance training across Asian manufacturing sectors alongside UK local AI-coordinated public services; not a workshop photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему региональной программы МОТ по соблюдению трудовых стандартов в азиатских цепочках поставок и британского проекта ИИ-координации муниципальных служб Total Place 2.0, не является фотографией с семинара.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la formation de l'OIT sur les clauses sociales des accords commerciaux dans les chaînes d'approvisionnement asiatiques et la coordination locale des services publics par l'IA au Royaume-Uni, et non une photographie d'atelier."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on supply-chain trade agreement labour standards and AI-coordinated local public services. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in warm ivory, sage green, muted grey-blue, and warm stone with a subtle muted amber accent: a miniature ribbed matte slate-blue export cargo container block, a sculpted warm-ivory and terracotta matte-clay local community center house model, and a closed blank kraft-paper compliance folder with a wooden-handled magnifying glass on a single low flat pale stone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-03 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "Employers across Asia strengthen capacity to respond to trade-related labour requirements",
+          "url": "https://www.ilo.org/resource/news/employers-across-asia-strengthen-capacity-respond-trade-related-labour",
+          "publisher": "国际劳工组织（International Labour Organization, ILO）"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "One size fits none: Local leaders given flexibility to tailor public services",
+          "url": "https://www.gov.uk/government/news/one-size-fits-none-local-leaders-given-flexibility-to-tailor-public-services",
+          "publisher": "英国内阁办公厅与首席国务大臣（UK Cabinet Office & First Secretary of State）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03",
+      "article": "uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-03/uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03-editorial.webp",
+      "publicPath": "/news-media/2026-12-03/uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03-editorial.webp",
+      "fileName": "uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03-editorial.webp",
+      "filename": "uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw",
+      "docxRelationId": "rId10",
+      "docxMediaEntry": "word/media/image5.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 82496,
+      "byteSize": 82496,
+      "sha256": "8b99a266986a22e0c71c58819d46e7bc5ae6e410e3b7cf8014869c0f08950efc",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明外层空间通信网络制裁与联合国安理会也门人道主义救援准入机制主题，并非外交会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明外层空间通信网络制裁与联合国安理会也门人道主义救援准入机制主题，并非外交会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明外層空間通信網路制裁與聯合國安理會葉門人道主義救援准入機制主題，並非外交會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting sanctions against military space satellite networks and United Nations Security Council humanitarian relief protection in Yemen; not a diplomatic meeting photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему санкционного регулирования космических коммуникационных систем и заявления в Совете Безопасности ООН по гуманитарному доступу в Йемене, не является фотографией дипломатического заседания.",
+        "fr": "Illustration conceptuelle générée par IA : illustre les sanctions contre la militarisation des réseaux satellitaires spatiaux et la protection de l'accès humanitaire au Yémen devant le Conseil de sécurité de l'ONU, et non une photographie de réunion diplomatique."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明外层空间通信网络制裁与联合国安理会也门人道主义救援准入机制主题，并非外交会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明外層空間通信網路制裁與聯合國安理會葉門人道主義救援准入機制主題，並非外交會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting sanctions against military space satellite networks and United Nations Security Council humanitarian relief protection in Yemen; not a diplomatic meeting photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему санкционного регулирования космических коммуникационных систем и заявления в Совете Безопасности ООН по гуманитарному доступу в Йемене, не является фотографией дипломатического заседания.",
+        "fr": "Illustration conceptuelle générée par IA : illustre les sanctions contre la militarisation des réseaux satellitaires spatiaux et la protection de l'accès humanitaire au Yémen devant le Conseil de sécurité de l'ONU, et non une photographie de réunion diplomatique."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on outer-space security sanctions and multilateral humanitarian protection diplomacy. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy blue, muted grey-blue, warm stone, and warm ivory with a subtle muted burgundy accent: a miniature matte-graphite and brass orbital satellite model enclosed inside a clear frosted-edge glass containment cube, a small plain burlap humanitarian aid parcel tied with linen cord, and a sculpted matte sage-green clay olive sprig beside a blank kraft-paper diplomatic dossier on a single low flat pale limestone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-03 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "UK targets Kremlin's attempts to weaponise space with new round of sanctions",
+          "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+          "publisher": "英国外交、联邦和发展事务部（FCDO）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
+          "url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council",
+          "publisher": "英国常驻联合国代表团与英国外交部（UK Mission to the UN & FCDO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03",
+      "article": "uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-03/uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03-editorial.webp",
+      "publicPath": "/news-media/2026-12-03/uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03-editorial.webp",
+      "fileName": "uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03-editorial.webp",
+      "filename": "uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "sourceDocId": "1upmTUFxZ82i49e7iV8TVbEQQxakx7Oj2EacOyoRAlZw",
+      "docxRelationId": "rId11",
+      "docxMediaEntry": "word/media/image1.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 58922,
+      "byteSize": 58922,
+      "sha256": "d76b9c47d576e958029dcbb31c5d136c2b53a1c459e66e38de4669a14f1d9ecf",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国《能源独立法案》家庭账单改革、可再生能源社区分红与英格兰浴场水质分类监测主题，并非议会或海滩现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国《能源独立法案》家庭账单改革、可再生能源社区分红与英格兰浴场水质分类监测主题，并非议会或海滩现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國《能源獨立法案》家庭帳單改革、再生能源社區分紅與英格蘭浴場水質分類監測主題，並非議會或海灘現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK Energy Independence Bill household bill and community renewable dividend reforms alongside England's bathing water quality classifications; not a Parliament or coastal site photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему реформы тарифов и обязательных выплат местным общинам по Закону об энергетической независимости Великобритании, а также классификации качества воды для купания в Англии, не является фотографией парламента или побережья.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la réforme britannique des factures d'énergie et des retombées locales des énergies renouvelables ainsi que le classement 2026 de la qualité des eaux de baignade en Angleterre, et non une photographie du Parlement ou d'un littoral."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国《能源独立法案》家庭账单改革、可再生能源社区分红与英格兰浴场水质分类监测主题，并非议会或海滩现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國《能源獨立法案》家庭帳單改革、再生能源社區分紅與英格蘭浴場水質分類監測主題，並非議會或海灘現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK Energy Independence Bill household bill and community renewable dividend reforms alongside England's bathing water quality classifications; not a Parliament or coastal site photograph.",
+        "ru": "Концептуальная иллюстрация ИИ: иллюстрирует тему реформы тарифов и обязательных выплат местным общинам по Закону об энергетической независимости Великобритании, а также классификации качества воды для купания в Англии, не является фотографией парламента или побережья.",
+        "fr": "Illustration conceptuelle générée par IA : illustre la réforme britannique des factures d'énergie et des retombées locales des énergies renouvelables ainsi que le classement 2026 de la qualité des eaux de baignade en Angleterre, et non une photographie du Parlement ou d'un littoral."
+      },
+      "prompt": "Use case: stylized-concept. Asset type: landscape editorial news illustration (16:9) for an international news magazine report on community clean energy legislation, warm home retrofits, and coastal bathing-water quality monitoring. Create a refined, clearly non-photographic, tactile paper-craft, matte clay, natural stone, frosted glass, warm wood, and matte metal still life arranged on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, muted slate blue, warm ivory, and warm stone with a subtle muted amber accent: a compact matte warm-ivory three-blade wind turbine miniature, a sculpted warm-terracotta matte-clay residential cottage with a small unmarked dark-blue solar roof tile, and a smooth frosted pale-aqua glass coastal wave block beside a clear ungraduated glass water sample vial on a single low flat pale stone slab in the central 55% of the frame.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-03 issue following the canonical docs/daily-news-publishing.md standard prompt template; zero third-party logos, trademarks, or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "Energy Secretary to protect Britain from “broken” energy system",
+          "url": "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
+          "publisher": "英国能源安全与净零部（Department for Energy Security and Net Zero, DESNZ）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "89% of England's bathing waters rated 'Excellent' or 'Good'",
+          "url": "https://www.gov.uk/government/news/89-of-englands-bathing-waters-rated-excellent-or-good",
+          "publisher": "英国环境署与英国环境、食品和农村事务部（Environment Agency & Defra）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

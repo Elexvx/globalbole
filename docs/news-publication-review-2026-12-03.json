@@ -1,0 +1,31 @@
+{
+  "issue": "2026-12-03",
+  "reviewedAt": "2026-12-05T15:10:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03",
+    "uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03",
+    "uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03",
+    "ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03",
+    "uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03",
+    "uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03"
+  ],
+  "deferredCandidates": [
+    {
+      "date": "2026-12-02",
+      "category": "current-affairs",
+      "title": "Appointment of Dean of Carlisle: 2 December 2026",
+      "url": "https://www.gov.uk/government/news/appointment-of-dean-of-carlisle-2-december-2026",
+      "publisher": "英国首相府（Prime Minister's Office, 10 Downing Street）",
+      "reason": "该公告系英国国王批准任命迈克尔·约翰·埃弗里特（The Venerable Michael John Everitt）接替辞职的乔纳森·布鲁斯特出任卡莱尔大教堂（Carlisle Cathedral）教长的宗教教务人事任命，国际政策与经济外溢增量有限，故暂缓成稿并优先采用英国在北约外长会的太空制裁及联合国安理会也门局势声明。"
+    },
+    {
+      "date": "2026-11-06",
+      "category": "work-life",
+      "title": "Parole Board Open Management Committee meeting on 3 December 2026",
+      "url": "https://www.gov.uk/government/news/parole-board-open-management-committee-meeting-on-3-december-2026",
+      "publisher": "英国假释委员会（Parole Board）",
+      "reason": "该公告系定于2026年12月3日10时30分至12时举行的英国假释委员会年度公开管理委员会会议旁听通知与例行议程预告，尚无实质性政策决议或统计报告产出，故列为暂缓备选议题。"
+    }
+  ]
+}

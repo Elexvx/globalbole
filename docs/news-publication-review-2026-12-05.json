@@ -1,0 +1,31 @@
+{
+  "issue": "2026-12-05",
+  "reviewedAt": "2026-12-05T14:50:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05",
+    "uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05",
+    "imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05",
+    "ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05",
+    "e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05",
+    "uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05"
+  ],
+  "deferredCandidates": [
+    {
+      "date": "2026-12-04",
+      "category": "current-affairs",
+      "title": "Look out for each other this winter: security are here to help",
+      "url": "https://www.gov.uk/government/news/look-out-for-each-other-this-winter-security-are-here-to-help",
+      "publisher": "英国安保行业管理局（Security Industry Authority, SIA）",
+      "reason": "该公告系英国安保行业管理局（SIA）启动的“Safe Season Together”冬季节庆公共场所安全宣传提示活动，属例行季节性公共安全宣导，无新增立法、资金或统计增量，故暂缓成稿。"
+    },
+    {
+      "date": "2026-12-04",
+      "category": "innovation",
+      "title": "MHRA investigation helps bring former councillor to justice over fraudulent Covid-19 testing lab",
+      "url": "https://www.gov.uk/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
+      "publisher": "英国药品和保健品管理局（MHRA）",
+      "reason": "该公告系布拉德福德刑事法院对2021年疫情期间RT Diagnostics虚假核酸检测实验室案作出的个案刑事宣判结案通报，属历史个案司法追责而非新制度或产业创新政策，故列为暂缓候补议题。"
+    }
+  ]
+}

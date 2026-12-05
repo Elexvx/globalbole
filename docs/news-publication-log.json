@@ -9150,6 +9150,712 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-02",
+      "publishedAt": "2026-12-02",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-02.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-02/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-pm-manchester-compact-ai-guardrails-cyber-bill-sme-95-percent-ai-discounts-2026-12-02",
+          "translationKey": "uk-pm-manchester-compact-ai-guardrails-cyber-bill-sme-95-percent-ai-discounts-2026-12-02",
+          "category": "technology",
+          "title": "英国首相倡议G20“曼彻斯特契约”严守AI人类控制红线，联合17家巨头推中小企业最高95%数字化折扣",
+          "cover": "/news-media/2026-12-02/uk-pm-manchester-compact-ai-guardrails-cyber-bill-sme-95-percent-ai-discounts-2026-12-02-editorial.webp",
+          "coverSha256": "7e2235f5e9eee123fc3efae56e9b2b190e0c4b2643c1bd7557343cc9aa2757a8",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+            "https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-30",
+              "title": "Prime Minister Andy Burnham: We need to draw a line in the sand - humans must remain in control of AI",
+              "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+              "publisher": "英国首相府（Prime Minister's Office, 10 Downing Street）"
+            },
+            {
+              "date": "2026-12-01",
+              "title": "Up to 95% discounts offered through partnership to help small businesses save time and money by adopting AI",
+              "url": "https://www.gov.uk/government/news/up-to-95-discounts-offered-through-partnership-to-help-small-businesses-save-time-and-money-by-adopting-ai",
+              "publisher": "英国商业、创新、科学与贸易部（BIST）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-vmd-2026-2031-veterinary-vaccine-action-plan-aedr-digital-pharmacovigilance-2026-12-02",
+          "translationKey": "uk-vmd-2026-2031-veterinary-vaccine-action-plan-aedr-digital-pharmacovigilance-2026-12-02",
+          "category": "innovation",
+          "title": "英国兽药管理局发布2026至2031年兽用疫苗供应五年行动计划，同步上线数字不良事件报告系统",
+          "cover": "/news-media/2026-12-02/uk-vmd-2026-2031-veterinary-vaccine-action-plan-aedr-digital-pharmacovigilance-2026-12-02-editorial.webp",
+          "coverSha256": "53222de511c642d430f29a8fc6a8e7c1cc5c682c80d7bfcbd572bb24c63c1fe9",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/high-level-action-plan-published-to-improve-uk-veterinary-vaccine-availability",
+            "https://www.gov.uk/government/news/new-service-improves-digital-adverse-event-reporting-for-the-animal-medicines-industry"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-30",
+              "title": "High-level action plan published to improve UK veterinary vaccine availability",
+              "url": "https://www.gov.uk/government/news/high-level-action-plan-published-to-improve-uk-veterinary-vaccine-availability",
+              "publisher": "英国兽药管理局（Veterinary Medicines Directorate, VMD）"
+            },
+            {
+              "date": "2026-12-01",
+              "title": "New service improves digital adverse event reporting for the animal medicines industry",
+              "url": "https://www.gov.uk/government/news/new-service-improves-digital-adverse-event-reporting-for-the-animal-medicines-industry",
+              "publisher": "英国兽药管理局（Veterinary Medicines Directorate, VMD）"
+            }
+          ]
+        },
+        {
+          "slug": "imf-south-africa-2026-article-iv-mission-san-marino-eu-association-article-iv-2026-12-02",
+          "translationKey": "imf-south-africa-2026-article-iv-mission-san-marino-eu-association-article-iv-2026-12-02",
+          "category": "business",
+          "title": "国际货币基金组织发布南非与圣马力诺2026年第四条磋商结论：聚焦债务锚定、货运铁路私营准入与欧盟联系国协议",
+          "cover": "/news-media/2026-12-02/imf-south-africa-2026-article-iv-mission-san-marino-eu-association-article-iv-2026-12-02-editorial.webp",
+          "coverSha256": "62c6c5ddf8d35a7a38bb23b9bc4125c544ecd2f09bd02665ce65d64b7e507f0d",
+          "sourceUrls": [
+            "https://www.imf.org/en/news/articles/2026/11/24/mcs112426-south-africa-staff-concluding-statement-of-the-2026-article-iv-mission",
+            "https://www.imf.org/en/news/articles/2026/11/05/cs-11052026-san-marino-staff-concluding-statement-2026-aiv-mission"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "title": "South Africa: Staff Concluding Statement of the 2026 Article IV Mission",
+              "url": "https://www.imf.org/en/news/articles/2026/11/24/mcs112426-south-africa-staff-concluding-statement-of-the-2026-article-iv-mission",
+              "publisher": "国际货币基金组织（IMF）"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "San Marino: Staff Concluding Statement of the 2026 Article IV Mission",
+              "url": "https://www.imf.org/en/news/articles/2026/11/05/cs-11052026-san-marino-staff-concluding-statement-2026-aiv-mission",
+              "publisher": "国际货币基金组织（IMF）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-dwp-sme-occupational-health-training-workwell-mod-cadet-cyber-drone-plan-2026-12-02",
+          "translationKey": "uk-dwp-sme-occupational-health-training-workwell-mod-cadet-cyber-drone-plan-2026-12-02",
+          "category": "work-life",
+          "title": "英国政府向中小企业经理开放免费职业健康认证培训，国防部启动青年学员无人机与网络安全技能扩招计划",
+          "cover": "/news-media/2026-12-02/uk-dwp-sme-occupational-health-training-workwell-mod-cadet-cyber-drone-plan-2026-12-02-editorial.webp",
+          "coverSha256": "99cc03a37035a03ad1313a1775ff2f5d0022da0ea552a25001d112088620713e",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness",
+            "https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "title": "Free training to help small businesses support employee health and tackle workplace sickness",
+              "url": "https://www.gov.uk/government/news/free-training-to-help-small-businesses-support-employee-health-and-tackle-workplace-sickness",
+              "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+            },
+            {
+              "date": "2026-11-30",
+              "title": "Ambitious Cadet Action Plan will grow Cadet Forces and expand opportunities for young people",
+              "url": "https://www.gov.uk/government/news/ambitious-cadet-action-plan-will-grow-cadet-forces-and-expand-opportunities-for-young-people",
+              "publisher": "英国国防部（UK Ministry of Defence, MOD）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-pm-kyiv-embassy-residence-statement-defra-10m-surplus-food-redistribution-2026-12-02",
+          "translationKey": "uk-pm-kyiv-embassy-residence-statement-defra-10m-surplus-food-redistribution-2026-12-02",
+          "category": "current-affairs",
+          "title": "英国首相就基辅英国大使官邸遭弹片波及发表声明，环境部联合国家彩票基金注资1000万英镑调配余量食品",
+          "cover": "/news-media/2026-12-02/uk-pm-kyiv-embassy-residence-statement-defra-10m-surplus-food-redistribution-2026-12-02-editorial.webp",
+          "coverSha256": "e5cbfdf01ed6a3b86b785b82110ad9dc1c549d8b1cf63faf7db23f68bc506740",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026",
+            "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "title": "PM statement on attack on Kyiv: 1 December 2026",
+              "url": "https://www.gov.uk/government/news/pm-statement-on-attack-on-kyiv-1-december-2026",
+              "publisher": "英国首相府（Prime Minister's Office, 10 Downing Street）"
+            },
+            {
+              "date": "2026-11-30",
+              "title": "£10 million to turn thousands of tonnes of surplus food into extra family meals",
+              "url": "https://www.gov.uk/government/news/10-million-to-turn-thousands-of-tonnes-of-surplus-food-into-extra-family-meals",
+              "publisher": "英国环境、食品和农村事务部（Defra）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-bics-manufacturing-electricity-discount-extension-ea-chief-regulator-report-2026-12-02",
+          "translationKey": "uk-bics-manufacturing-electricity-discount-extension-ea-chief-regulator-report-2026-12-02",
+          "category": "energy",
+          "title": "英国制造业最高25%电费减免申请延期至12月14日，环境署年报披露严重废弃物污染下降47%并强化水务问责",
+          "cover": "/news-media/2026-12-02/uk-bics-manufacturing-electricity-discount-extension-ea-chief-regulator-report-2026-12-02-editorial.webp",
+          "coverSha256": "c79c52b646be29e4fe0efd34b4d183fb3eef36cd9b01db75678e7187428592b4",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/thousands-of-manufacturers-given-more-time-to-apply-for-energy-cost-support",
+            "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-30",
+              "title": "Thousands of manufacturers given more time to apply for energy cost support",
+              "url": "https://www.gov.uk/government/news/thousands-of-manufacturers-given-more-time-to-apply-for-energy-cost-support",
+              "publisher": "英国商业、创新、科学与贸易部（BIST）"
+            },
+            {
+              "date": "2026-12-01",
+              "title": "Serious pollution incidents reduce – but more to be done, says Environment Agency Chief Regulator",
+              "url": "https://www.gov.uk/government/news/serious-pollution-incidents-reduce-but-more-to-be-done-says-environment-agency-chief-regulator",
+              "publisher": "英国环境署（Environment Agency, EA）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-03",
+      "publishedAt": "2026-12-03",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-03.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-03/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03",
+          "translationKey": "uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03",
+          "category": "technology",
+          "title": "英国启动国家云基础设施计划统筹每年10亿英镑政务算力采购，全英千兆宽带家庭覆盖率突破90%里程碑",
+          "cover": "/news-media/2026-12-03/uk-ncip-1-billion-public-cloud-programme-ofcom-90-percent-gigabit-broadband-2026-12-03-editorial.webp",
+          "coverSha256": "cae718edb4c2f19d0cf1cc7d2c617afb66c882b89e2b7132ab4abcbaaf0d4a01",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/launch-of-new-national-cloud-infrastructure-programme",
+            "https://www.gov.uk/government/news/9-in-10-homes-can-now-get-gigabit-broadband-as-government-rollout-gathers-pace"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "Launch of new National Cloud Infrastructure Programme",
+              "url": "https://www.gov.uk/government/news/launch-of-new-national-cloud-infrastructure-programme",
+              "publisher": "英国数字、文化、媒体和体育部与政府商务署（DCMS & Government Commercial Agency）"
+            },
+            {
+              "date": "2026-12-01",
+              "title": "9 in 10 homes can now get gigabit broadband, as government rollout gathers pace",
+              "url": "https://www.gov.uk/government/news/9-in-10-homes-can-now-get-gigabit-broadband-as-government-rollout-gathers-pace",
+              "publisher": "英国数字、文化、媒体和体育部与英国数字建设署（DCMS & Building Digital UK）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03",
+          "translationKey": "uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03",
+          "category": "innovation",
+          "title": "英国拟立法强制300万种医疗器械提前预警供应短缺，大英铁路斥资17亿英镑向德比基地订购149列新一代城际列车",
+          "cover": "/news-media/2026-12-03/uk-dhsc-medical-device-shortage-early-warning-gbr-1-7-billion-alstom-derby-trains-2026-12-03-editorial.webp",
+          "coverSha256": "d10139c4f7effdeee347e1b469e7b503849fa421d3a00bebcaa87de42d74d017",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages",
+            "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "New rules to tackle medical device shortages",
+              "url": "https://www.gov.uk/government/news/new-rules-to-tackle-medical-device-shortages",
+              "publisher": "英国卫生与社会保障部（UK Department of Health and Social Care, DHSC）"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "Biggest ever order of new Great British Railways trains for better journeys on country's busiest commuter lines",
+              "url": "https://www.gov.uk/government/news/biggest-ever-order-of-new-great-british-railways-trains-for-better-journeys-on-countrys-busiest-commuter-lines",
+              "publisher": "英国交通部与首相府（UK Department for Transport & Prime Minister's Office）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03",
+          "translationKey": "uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03",
+          "category": "business",
+          "title": "英国发布首个“英国法”五年全球商业战略护航250万亿英镑国际合约，IMF完成黑山与阿尔巴尼亚入盟宏观评估",
+          "cover": "/news-media/2026-12-03/uk-moj-english-law-250-trillion-growth-strategy-imf-montenegro-albania-article-iv-2026-12-03-editorial.webp",
+          "coverSha256": "fc2febf217a582032931a1524adf1f013e2f1744630199b92c75d39d3e619a4a",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/english-law-plan-to-power-growth-and-investment-across-britain",
+            "https://www.imf.org/en/news/articles/2026/11/24/cs-112326-montenegro-staff-concluding-statement-of-2026-aiv-mission",
+            "https://www.imf.org/en/news/articles/2026/11/20/mcs112026-albania-staff-concluding-statement-of-the-2026-article-iv-mission"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "title": "English law plan to power growth and investment across Britain",
+              "url": "https://www.gov.uk/government/news/english-law-plan-to-power-growth-and-investment-across-britain",
+              "publisher": "英国司法部（UK Ministry of Justice, MOJ）"
+            },
+            {
+              "date": "2026-11-24",
+              "title": "Montenegro: Staff Concluding Statement of the 2026 Article IV Mission",
+              "url": "https://www.imf.org/en/news/articles/2026/11/24/cs-112326-montenegro-staff-concluding-statement-of-2026-aiv-mission",
+              "publisher": "国际货币基金组织（IMF）"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "Albania: Staff Concluding Statement of the 2026 Article IV Mission",
+              "url": "https://www.imf.org/en/news/articles/2026/11/20/mcs112026-albania-staff-concluding-statement-of-the-2026-article-iv-mission",
+              "publisher": "国际货币基金组织（IMF）"
+            }
+          ]
+        },
+        {
+          "slug": "ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03",
+          "translationKey": "ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03",
+          "category": "work-life",
+          "title": "国际劳工组织协助亚洲电子与电池等行业雇主应对贸易协定劳工条款，英国启动“全面地方2.0”以AI整合基层就业与公共服务",
+          "cover": "/news-media/2026-12-03/ilo-asia-trade-agreement-labour-clauses-uk-total-place-ai-public-services-2026-12-03-editorial.webp",
+          "coverSha256": "8faa65ea07ce7d4988dd7ef5cb8df13f9ed18b4ca7399444721bbb822519a4ff",
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/employers-across-asia-strengthen-capacity-respond-trade-related-labour",
+            "https://www.gov.uk/government/news/one-size-fits-none-local-leaders-given-flexibility-to-tailor-public-services"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "Employers across Asia strengthen capacity to respond to trade-related labour requirements",
+              "url": "https://www.ilo.org/resource/news/employers-across-asia-strengthen-capacity-respond-trade-related-labour",
+              "publisher": "国际劳工组织（International Labour Organization, ILO）"
+            },
+            {
+              "date": "2026-12-01",
+              "title": "One size fits none: Local leaders given flexibility to tailor public services",
+              "url": "https://www.gov.uk/government/news/one-size-fits-none-local-leaders-given-flexibility-to-tailor-public-services",
+              "publisher": "英国内阁办公厅与首席国务大臣（UK Cabinet Office & First Secretary of State）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03",
+          "translationKey": "uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03",
+          "category": "current-affairs",
+          "title": "英国率先制裁俄罗斯“黎明”低轨卫星研发网络并组建太空效应中队，在联合国安理会联合38国呼吁解除也门塔伊兹封锁",
+          "cover": "/news-media/2026-12-03/uk-fcdo-rassvet-space-sanctions-nato-unsc-yemen-taiz-humanitarian-statement-2026-12-03-editorial.webp",
+          "coverSha256": "8b99a266986a22e0c71c58819d46e7bc5ae6e410e3b7cf8014869c0f08950efc",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+            "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "UK targets Kremlin's attempts to weaponise space with new round of sanctions",
+              "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+              "publisher": "英国外交、联邦和发展事务部（FCDO）"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
+              "url": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council",
+              "publisher": "英国常驻联合国代表团与英国外交部（UK Mission to the UN & FCDO）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03",
+          "translationKey": "uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03",
+          "category": "energy",
+          "title": "英国《能源独立法案》开启二读立法免除燃气固定费并强制新能源社区分红，英格兰89%浴场水质获评优良",
+          "cover": "/news-media/2026-12-03/uk-energy-independence-bill-second-reading-warm-homes-england-bathing-water-ratings-2026-12-03-editorial.webp",
+          "coverSha256": "d76b9c47d576e958029dcbb31c5d136c2b53a1c459e66e38de4669a14f1d9ecf",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
+            "https://www.gov.uk/government/news/89-of-englands-bathing-waters-rated-excellent-or-good"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "Energy Secretary to protect Britain from “broken” energy system",
+              "url": "https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system",
+              "publisher": "英国能源安全与净零部（Department for Energy Security and Net Zero, DESNZ）"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "89% of England's bathing waters rated 'Excellent' or 'Good'",
+              "url": "https://www.gov.uk/government/news/89-of-englands-bathing-waters-rated-excellent-or-good",
+              "publisher": "英国环境署与英国环境、食品和农村事务部（Environment Agency & Defra）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-04",
+      "publishedAt": "2026-12-04",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-04.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-04/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04",
+          "translationKey": "uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04",
+          "category": "technology",
+          "title": "英国首创公共部门与关键基础设施勒索软件赎金禁令并投6000万英镑建AI网络盾牌，英印揭晓四项企业级AI加速器试点",
+          "cover": "/news-media/2026-12-04/uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04-editorial.webp",
+          "coverSha256": "760cc522f17cc5b91bc5ab306e612d0bdcb57db6e77980194df4d992dd00c4c8",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+            "https://www.gov.uk/government/news/british-ai-innovators-team-up-with-leading-indian-tech-firms-to-put-ai-to-work"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-03",
+              "title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+              "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+              "publisher": "英国内阁办公厅（UK Cabinet Office）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "British AI innovators team up with leading Indian tech firms to put AI to work",
+              "url": "https://www.gov.uk/government/news/british-ai-innovators-team-up-with-leading-indian-tech-firms-to-put-ai-to-work",
+              "publisher": "英国内阁办公厅（UK Cabinet Office）"
+            }
+          ]
+        },
+        {
+          "slug": "who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04",
+          "translationKey": "who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04",
+          "category": "innovation",
+          "title": "世卫组织、产权组织与世贸组织联合探索AI赋能区域医疗技术制造，世卫发布覆盖60国10万条记录的传统医学循证综述",
+          "cover": "/news-media/2026-12-04/who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04-editorial.webp",
+          "coverSha256": "1b9585b07012674d385965e3e6334121a3d70c1c0a94435c46fd4c184a765e9d",
+          "sourceUrls": [
+            "https://www.who.int/news/item/03-12-2026-who-wipo-wto-symposium-explores-enabling-ecosystems-for-local-and-regional-manufacturing-of-health-technologies",
+            "https://www.who.int/news/item/02-12-2026-global-review-identifies-what-is-needed-to-strengthen-traditional-medicine-research"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-03",
+              "title": "WHO, WIPO, WTO Symposium explores enabling ecosystems for local and regional manufacturing of health technologies",
+              "url": "https://www.who.int/news/item/03-12-2026-who-wipo-wto-symposium-explores-enabling-ecosystems-for-local-and-regional-manufacturing-of-health-technologies",
+              "publisher": "世界卫生组织（World Health Organization, WHO）"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "Global review identifies what is needed to strengthen traditional medicine research",
+              "url": "https://www.who.int/news/item/02-12-2026-global-review-identifies-what-is-needed-to-strengthen-traditional-medicine-research",
+              "publisher": "世界卫生组织（World Health Organization, WHO）"
+            }
+          ]
+        },
+        {
+          "slug": "imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04",
+          "translationKey": "imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04",
+          "category": "business",
+          "title": "国际货币基金组织完成挪威2026年第四条与金融稳定评估，英国贸易救济署对进口镀层钢材启动反倾销调查",
+          "cover": "/news-media/2026-12-04/imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04-editorial.webp",
+          "coverSha256": "9c563fd81604fed09fe871a3b453f0e8e40d1518d28a3fcfc5d42489b78d5103",
+          "sourceUrls": [
+            "https://www.imf.org/en/news/articles/2026/12/02/pr385-imf-executive-board-concludes-2026-article-iv-consultation-with-norway",
+            "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "IMF Executive Board Concludes 2026 Article IV Consultation with Norway",
+              "url": "https://www.imf.org/en/news/articles/2026/12/02/pr385-imf-executive-board-concludes-2026-article-iv-consultation-with-norway",
+              "publisher": "国际货币基金组织（International Monetary Fund, IMF）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "TRA to investigate imported coated steel products",
+              "url": "https://www.gov.uk/government/news/tra-to-investigate-imported-coated-steel-products",
+              "publisher": "英国贸易救济署（UK Trade Remedies Authority, TRA）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04",
+          "translationKey": "uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04",
+          "category": "work-life",
+          "title": "英国启动3500万英镑青年创业津贴与企业技能伙伴计划，国际劳工组织支持东盟移民劳工公平招聘宣言落地",
+          "cover": "/news-media/2026-12-04/uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04-editorial.webp",
+          "coverSha256": "814c4b9d7f0191b4a6fdf722451ba3e5bd842abe60722333cdc2c95b555db4dd",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+            "https://www.ilo.org/resource/news/ilo-welcomes-asean-declaration-fair-ethical-and-sustainable-recruitment"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-03",
+              "title": "Industry leaders join £35m Government drive to back the next generation of young entrepreneurs",
+              "url": "https://www.gov.uk/government/news/industry-leaders-join-35m-government-drive-to-back-the-next-generation-of-young-entrepreneurs",
+              "publisher": "英国商业、创新、科学与贸易部（BIST）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "ILO welcomes ASEAN Declaration on fair, ethical and sustainable recruitment of migrant workers",
+              "url": "https://www.ilo.org/resource/news/ilo-welcomes-asean-declaration-fair-ethical-and-sustainable-recruitment",
+              "publisher": "国际劳工组织（International Labour Organization, ILO）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04",
+          "translationKey": "uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04",
+          "category": "current-affairs",
+          "title": "英国内政部启动8亿英镑三年期经济犯罪防治计划锁定百亿级跨境洗钱，外交部阐述620亿英镑英—东盟贸易与AI治理合作",
+          "cover": "/news-media/2026-12-04/uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04-editorial.webp",
+          "coverSha256": "e0478fae896d574c81cef272278a700ba8a9faa21cb6921c66261eac1ecdff8b",
+          "sourceUrls": [
+            "https://www.gov.uk/government/speeches/economic-crime-plan-launched",
+            "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-03",
+              "title": "Economic Crime Plan launched",
+              "url": "https://www.gov.uk/government/speeches/economic-crime-plan-launched",
+              "publisher": "英国内政部（UK Home Office）"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+              "url": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+              "publisher": "英国外交、联邦和发展事务部（FCDO）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04",
+          "translationKey": "uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04",
+          "category": "energy",
+          "title": "英国正式背书哈特尔普尔12座先进模块化核反应堆项目入库，欧盟ACER报告显示欧洲电解槽装机增至490兆瓦但仍待提速",
+          "cover": "/news-media/2026-12-04/uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04-editorial.webp",
+          "coverSha256": "9759267fe71469e4648a7623f5a59e3992bcdb6a5628da13771141c04ce2ad09",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
+            "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-03",
+              "title": "Next generation nuclear project endorsed",
+              "url": "https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed",
+              "publisher": "英国能源安全与净零部（Department for Energy Security and Net Zero, DESNZ）"
+            },
+            {
+              "date": "2026-11-13",
+              "title": "Hydrogen from electricity is growing in the EU, but not fast enough",
+              "url": "https://www.acer.europa.eu/news/hydrogen-electricity-growing-eu-not-fast-enough",
+              "publisher": "欧盟能源监管机构合作署（ACER）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-05",
+      "publishedAt": "2026-12-05",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-05.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-05/provenance.json",
+      "articles": [
+        {
+          "slug": "eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05",
+          "translationKey": "eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05",
+          "category": "technology",
+          "title": "欧盟启动《数字服务法案》实施近三年全面评估，修订《数字欧洲计划》力推全开源主权AI软件栈与《芯片法案2.0》",
+          "cover": "/news-media/2026-12-05/eu-dsa-three-year-evaluation-digital-europe-2025-2027-open-source-ai-chips-act-2-2026-12-05-editorial.webp",
+          "coverSha256": "3cb482541102363ec436ded029f354b7914d17167eb80e1ef5a3a81e330a6d52",
+          "sourceUrls": [
+            "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+            "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+            "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "title": "Commission seeks feedback on Digital Services Act",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-digital-services-act",
+              "publisher": "欧盟委员会（European Commission）"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Digital Europe Programme amended to support the deployment of innovative digital capacities across the EU",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/digital-europe-programme-amended-support-deployment-innovative-digital-capacities-across-eu",
+              "publisher": "欧盟委员会（European Commission）"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Executive Vice-President Virkkunen presents Chips Act 2.0 at high-level roundtable on semiconductors",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-presents-chips-act-20-high-level-roundtable-semiconductors",
+              "publisher": "欧盟委员会（European Commission）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05",
+          "translationKey": "uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05",
+          "category": "innovation",
+          "title": "英国与新西兰达成在轨服务及主动太空碎片清除分阶段责任框架，英国MHRA任命医疗数据专家出任首席战略官推进2030战略",
+          "cover": "/news-media/2026-12-05/uk-new-zealand-in-orbit-servicing-active-debris-removal-arrangement-mhra-2030-strategy-2026-12-05-editorial.webp",
+          "coverSha256": "949a11e35963c9a36a32cdfbf3dfb9ad7d5c229de7b5d0ee020bb06826dfc7a1",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/high-level-summary-of-the-arrangement-between-new-zealand-and-the-united-kingdom-to-enable-in-orbit-servicing-and-active-debris-removal-operations",
+            "https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "title": "High-level summary of the Arrangement between New Zealand and the United Kingdom to enable in-orbit servicing and active debris removal operations",
+              "url": "https://www.gov.uk/government/news/high-level-summary-of-the-arrangement-between-new-zealand-and-the-united-kingdom-to-enable-in-orbit-servicing-and-active-debris-removal-operations",
+              "publisher": "英国太空署（UK Space Agency）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
+              "url": "https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
+              "publisher": "英国药品和保健品管理局（MHRA）"
+            }
+          ]
+        },
+        {
+          "slug": "imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05",
+          "translationKey": "imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05",
+          "category": "business",
+          "title": "IMF批准向斯里兰卡拨付3.4亿美元并结束2026年第四条磋商，联合国三机构联手启动“超越GDP”政策指标落地倡议",
+          "cover": "/news-media/2026-12-05/imf-sri-lanka-2026-article-iv-eff-seventh-review-unctad-beyond-gdp-metrics-2026-12-05-editorial.webp",
+          "coverSha256": "20fea5a265c82c2ccc584239a6a977be142a3c9652c73d4282dbc346b17bac2d",
+          "sourceUrls": [
+            "https://www.imf.org/en/news/articles/2026/12/02/pr26389-sri-lanka-imf-exec-board-concludes-2026-aiv-consult-completes-seventh-rev-eff",
+            "https://unctad.org/news/new-initiative-advance-beyond-gdp-metrics-policymaking"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "IMF Executive Board Concludes the 2026 Article IV Consultation with Sri Lanka and Completes the Seventh Review Under the Extended Fund Facility",
+              "url": "https://www.imf.org/en/news/articles/2026/12/02/pr26389-sri-lanka-imf-exec-board-concludes-2026-aiv-consult-completes-seventh-rev-eff",
+              "publisher": "国际货币基金组织（International Monetary Fund, IMF）"
+            },
+            {
+              "date": "2026-11-30",
+              "title": "New initiative to advance Beyond GDP metrics for policymaking",
+              "url": "https://unctad.org/news/new-initiative-advance-beyond-gdp-metrics-policymaking",
+              "publisher": "联合国贸易和发展会议（UNCTAD）"
+            }
+          ]
+        },
+        {
+          "slug": "ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05",
+          "translationKey": "ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05",
+          "category": "work-life",
+          "title": "国际劳工组织助力越南依托联合国全球加速器构建老龄化长期照护体系，联手欧盟推动土耳其劳动监察数字化与算法用工合规",
+          "cover": "/news-media/2026-12-05/ilo-viet-nam-long-term-care-un-global-accelerator-turkiye-digital-labour-inspection-2026-12-05-editorial.webp",
+          "coverSha256": "9ac3ce314cdce302d0406be52313550014c9d1a8f9f2c3e34c660d0eaa0b3269",
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/viet-nam-advances-dialogue-building-comprehensive-and-sustainable-long-term",
+            "https://www.ilo.org/resource/news/ilo-eu-project-strengthens-labour-inspection-guidance-and-social-dialogue"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "title": "Viet Nam advances dialogue on building a comprehensive and sustainable long-term care system under the UN Global Accelerator",
+              "url": "https://www.ilo.org/resource/news/viet-nam-advances-dialogue-building-comprehensive-and-sustainable-long-term",
+              "publisher": "国际劳工组织（International Labour Organization, ILO）"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "ILO-EU project strengthens labour inspection, guidance and social dialogue to advance decent work in Türkiye",
+              "url": "https://www.ilo.org/resource/news/ilo-eu-project-strengthens-labour-inspection-guidance-and-social-dialogue",
+              "publisher": "国际劳工组织（International Labour Organization, ILO）"
+            }
+          ]
+        },
+        {
+          "slug": "e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05",
+          "translationKey": "e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05",
+          "category": "current-affairs",
+          "title": "欧五国与美乌欧盟北约磋商战后安全保障并呼吁尽快启动特使级和谈，瑞英挪在欧安组织推动军事与混合风险管控",
+          "cover": "/news-media/2026-12-05/e5-nato-eu-ukraine-peace-security-consultation-osce-switzerland-uk-norway-risk-reduction-2026-12-05-editorial.webp",
+          "coverSha256": "40d9ad097cc4083dc6f81499e5998b3900e7c30d46d0c0217cc6afbb52a151ac",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation",
+            "https://www.gov.uk/government/speeches/reducing-military-risks-through-the-osce-joint-statement-by-switzerland-the-uk-and-norway"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "title": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
+              "url": "https://www.gov.uk/government/news/e5natoeuukraine-statement-on-todays-ukraine-peace-and-security-consultation",
+              "publisher": "英国首相府（Prime Minister's Office, 10 Downing Street）"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Reducing military risks through the OSCE: joint statement by Switzerland, the UK and Norway",
+              "url": "https://www.gov.uk/government/speeches/reducing-military-risks-through-the-osce-joint-statement-by-switzerland-the-uk-and-norway",
+              "publisher": "英国外交、联邦和发展事务部（FCDO）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05",
+          "translationKey": "uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05",
+          "category": "energy",
+          "title": "英国政府与Ofgem正式批准首批16个总计7.65吉瓦长时储能项目，落地1984年来首批抽水蓄能与多路线超级电池",
+          "cover": "/news-media/2026-12-05/uk-desnz-ofgem-16-ldes-7-65gw-super-batteries-pumped-hydro-cap-and-floor-2026-12-05-editorial.webp",
+          "coverSha256": "7700794e255cbced1f52a4788a9d9ec145768683ab6cb1664506e9254fc9bb3a",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
+            "https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "title": "Britain backs super batteries and first pumped hydro in 40 years",
+              "url": "https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years",
+              "publisher": "英国能源安全与净零部（Department for Energy Security and Net Zero, DESNZ）"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Ofgem gives green light to first wave of long duration electricity storage projects",
+              "url": "https://www.ofgem.gov.uk/press-release/ofgem-gives-green-light-first-wave-long-duration-electricity-storage-projects",
+              "publisher": "英国天然气和电力市场办公室（Ofgem）"
+            }
+          ]
+        }
+      ]
     }
   ],
   "revisions": [

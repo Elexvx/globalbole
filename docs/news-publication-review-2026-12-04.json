@@ -1,0 +1,31 @@
+{
+  "issue": "2026-12-04",
+  "reviewedAt": "2026-12-05T15:10:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-public-sector-ransomware-payment-ban-cyber-shield-uk-india-ai-adoption-accelerator-2026-12-04",
+    "who-wipo-wto-13th-trilateral-health-manufacturing-symposium-who-tcim-global-review-2026-12-04",
+    "imf-norway-2026-article-iv-fsap-consultation-uk-tra-coated-steel-antidumping-2026-12-04",
+    "uk-35m-young-entrepreneurs-allowance-ilo-asean-fair-migrant-recruitment-declaration-2026-12-04",
+    "uk-home-office-800m-economic-crime-plan-2026-2029-fcdo-indo-pacific-ai-trade-speech-2026-12-04",
+    "uk-hartlepool-12-amr-advanced-nuclear-pipeline-acer-eu-hydrogen-monitoring-report-2026-12-04"
+  ],
+  "deferredCandidates": [
+    {
+      "date": "2026-12-03",
+      "category": "current-affairs",
+      "title": "Appointment of Suffragan Bishop of Dunwich: Thursday 3 December 2026",
+      "url": "https://www.gov.uk/government/news/appointment-of-suffragan-bishop-of-dunwich-thursday-3-december-2026",
+      "publisher": "英国首相府（Prime Minister's Office, 10 Downing Street）",
+      "reason": "该公告系英国国王批准任命埃克塞特会吏长安德鲁·马克·比恩（The Venerable Andrew Mark Beane）接替迈克尔·哈里森出任圣埃德蒙兹伯里和伊普斯威奇教区邓威奇辅理主教的宗教教务任命，国际政策与宏观经济影响有限，故暂缓成稿。"
+    },
+    {
+      "date": "2026-12-03",
+      "category": "energy",
+      "title": "Lifeline for native crayfish as facility helps expand populations",
+      "url": "https://www.gov.uk/government/news/lifeline-for-native-crayfish-as-facility-helps-expand-populations",
+      "publisher": "英国环境署与自然英格兰（Environment Agency & Natural England）",
+      "reason": "该公告系约克郡螯虾论坛依托利兹市政厅热带世界检疫设施向约克郡水务水库放流17只濒危本土白爪溪螯虾的地方物种保护动态（隶属三年220万英镑拯救英国螯虾项目），相较于同日英国能源安全与净零部正式批准哈特尔普尔12座第四代先进模块化核反应堆项目入库而言宏观产业权重较小，故列为暂缓备选议题。"
+    }
+  ]
+}
