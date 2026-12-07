@@ -9856,6 +9856,387 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-06",
+      "publishedAt": "2026-12-06",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-06.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-06/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-sovereign-ai-arondite-doubleword-eu-digital-finance-summit-2026-12-06",
+          "translationKey": "uk-sovereign-ai-arondite-doubleword-eu-digital-finance-summit-2026-12-06",
+          "category": "technology",
+          "title": "英国启动1.8亿英镑主权AI研发采购首批签约，欧盟2026数字金融峰会聚焦AI、代币化与一万家金融科技企业生态",
+          "cover": "/news-media/2026-12-06/uk-sovereign-ai-arondite-doubleword-eu-digital-finance-summit-2026-12-06.jpg",
+          "coverSha256": "0861ce29ea8fe2559a1ae893b374641e83de632870adfb48778e23a8de60f890",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+            "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "British AI to strengthen defence and cut government costs",
+              "url": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+              "publisher": "英国政府内阁办公厅、财政部与国防部（GOV.UK）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "Digital Finance Summit 2026",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2682",
+              "publisher": "欧盟委员会新闻发布角（European Commission Press corner）"
+            }
+          ]
+        },
+        {
+          "slug": "esa-jaxa-space-strategy-fund-cbpf-nasa-europa-clipper-earth-flyby-2026-12-06",
+          "translationKey": "esa-jaxa-space-strategy-fund-cbpf-nasa-europa-clipper-earth-flyby-2026-12-06",
+          "category": "innovation",
+          "title": "欧空局与日本JAXA在东京签署1万亿日元航天战略基金合作机制，NASA“欧罗巴快帆”成功完成地球引力助推飞掠",
+          "cover": "/news-media/2026-12-06/esa-jaxa-space-strategy-fund-cbpf-nasa-europa-clipper-earth-flyby-2026-12-06.jpg",
+          "coverSha256": "4a91fbe1fc884c4954be3098fa25410a3122d2a88b84f4c8d9dac8865345ff9f",
+          "sourceUrls": [
+            "https://commercialisation.esa.int/esa-and-jaxa-agreed-to-work-together-under-the-space-strategy-fund-programme-to-support-european-japanese-space-ecosystem/",
+            "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "ESA and JAXA agreed to work together under the Space Strategy Fund programme to support European-Japanese space ecosystem",
+              "url": "https://commercialisation.esa.int/esa-and-jaxa-agreed-to-work-together-under-the-space-strategy-fund-programme-to-support-european-japanese-space-ecosystem/",
+              "publisher": "欧洲航天局商业化门户（ESA Commercialisation Gateway）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "NASA's Europa Clipper Successfully Completes Earth Gravity Assist",
+              "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+              "publisher": "美国国家航空航天局科学任务部（NASA Science）"
+            }
+          ]
+        },
+        {
+          "slug": "oecd-economic-outlook-2026-issue-2-imf-niger-ecf-tenth-review-article-iv-2026-12-06",
+          "translationKey": "oecd-economic-outlook-2026-issue-2-imf-niger-ecf-tenth-review-article-iv-2026-12-06",
+          "category": "business",
+          "title": "OECD发布《2026年第2期经济展望》上调全球增速至3.2%并警示AI发债与财政缓冲变薄，IMF完成尼日尔ECF末期审查",
+          "cover": "/news-media/2026-12-06/oecd-economic-outlook-2026-issue-2-imf-niger-ecf-tenth-review-article-iv-2026-12-06-editorial.webp",
+          "coverSha256": "9e01fd6427573cffbfe490f675b052b26b8926497b9910762cedb32399bee8d6",
+          "sourceUrls": [
+            "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/general-assessment-of-the-macroeconomic-situation_295642a8.html",
+            "https://www.imf.org/en/news/articles/2026/12/03/pr26391-niger-imf-completes-10th-rev-under-ecf-arrangement-and-concludes-2026-aiv-consultation"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "title": "OECD Economic Outlook, Volume 2026 Issue 2: General assessment of the macroeconomic situation",
+              "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/general-assessment-of-the-macroeconomic-situation_295642a8.html",
+              "publisher": "经济合作与发展组织（OECD）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "IMF Executive Board Completes the Tenth Review under the Extended Credit Facility Arrangement, and Concludes the 2026 Article IV Consultation with Niger",
+              "url": "https://www.imf.org/en/news/articles/2026/12/03/pr26391-niger-imf-completes-10th-rev-under-ecf-arrangement-and-concludes-2026-aiv-consultation",
+              "publisher": "国际货币基金组织（IMF）"
+            }
+          ]
+        },
+        {
+          "slug": "ilo-eu-union-of-skills-ai-readiness-un-desa-crpd-20th-anniversary-2026-12-06",
+          "translationKey": "ilo-eu-union-of-skills-ai-readiness-un-desa-crpd-20th-anniversary-2026-12-06",
+          "category": "work-life",
+          "title": "国际劳工组织呼吁以欧盟“技能联盟”与三方社会对话共享AI红利，联合国纪念《残疾人权利公约》二十周年聚焦无障碍数字就业",
+          "cover": "/news-media/2026-12-06/ilo-eu-union-of-skills-ai-readiness-un-desa-crpd-20th-anniversary-2026-12-06.jpg",
+          "coverSha256": "eca24c1105b2d7717195f16a8383549ede67057593da5990c5c6916b16fb72e1",
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/sharing-benefits-ai-requires-integrated-skills-policies-and-social-dialogue",
+            "https://www.un.org/en/desa/celebrating-20-years-of-the-convention-on-the-rights-of-persons-with-disabilities"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "title": "Sharing benefits of AI requires integrated skills policies and social dialogue",
+              "url": "https://www.ilo.org/resource/news/sharing-benefits-ai-requires-integrated-skills-policies-and-social-dialogue",
+              "publisher": "国际劳工组织（ILO）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "Celebrating 20 years of the Convention on the Rights of Persons with Disabilities",
+              "url": "https://www.un.org/en/desa/celebrating-20-years-of-the-convention-on-the-rights-of-persons-with-disabilities",
+              "publisher": "联合国经济和社会事务部（UN DESA）"
+            }
+          ]
+        },
+        {
+          "slug": "first-mercosur-eu-trade-council-montevideo-business-forum-2026-12-06",
+          "translationKey": "first-mercosur-eu-trade-council-montevideo-business-forum-2026-12-06",
+          "category": "current-affairs",
+          "title": "首届南方共同市场—欧盟贸易理事会在蒙得维的亚举行，临时贸易协定生效首五月双边贸易额增长18%",
+          "cover": "/news-media/2026-12-06/first-mercosur-eu-trade-council-montevideo-business-forum-2026-12-06-editorial.webp",
+          "coverSha256": "a50e653e34400d8e04835f600b34f576bdad20e4880f7953a3b1d10b53db65a9",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693",
+            "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2694/SPEECH_26_2694_EN.pdf"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-03",
+              "title": "Joint statement following the first MERCOSUR-European Union Trade Council",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2693",
+              "publisher": "欧盟委员会新闻发布角（European Commission Press corner）"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "Remarks by Commissioner Šefčovič at the press conference following the first MERCOSUR-European Union Trade Council",
+              "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2694/SPEECH_26_2694_EN.pdf",
+              "publisher": "欧盟委员会贸易与经济安全委员办公室（European Commission）"
+            }
+          ]
+        },
+        {
+          "slug": "eu-energy-security-supply-revision-fusion-strategy-eib-suedlink-2026-12-06",
+          "translationKey": "eu-energy-security-supply-revision-fusion-strategy-eib-suedlink-2026-12-06",
+          "category": "energy",
+          "title": "欧盟全面修订电、气与液体燃料能源安全法规并发布首份核聚变商业化战略，欧洲投资银行提供10亿欧元支持德国SuedLink输电干线",
+          "cover": "/news-media/2026-12-06/eu-energy-security-supply-revision-fusion-strategy-eib-suedlink-2026-12-06-editorial.webp",
+          "coverSha256": "75f4ee4a54d6418abe0f5225804adae3f49c9f91efa04ffcd3b84dd086c0d61b",
+          "sourceUrls": [
+            "https://energy.ec.europa.eu/topics/energy-security/energy-security-supply_en",
+            "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-eu-fusion-strategy-seeks-deliver-moonshot-ambition-europe-be-first-commercialise-fusion-energy-2026-12-02_en",
+            "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "Energy security of supply",
+              "url": "https://energy.ec.europa.eu/topics/energy-security/energy-security-supply_en",
+              "publisher": "欧盟委员会能源总司（DG ENER）"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "First EU Fusion Strategy seeks to deliver a Moonshot ambition: Europe to be the first to commercialise fusion energy",
+              "url": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/first-eu-fusion-strategy-seeks-deliver-moonshot-ambition-europe-be-first-commercialise-fusion-energy-2026-12-02_en",
+              "publisher": "欧盟委员会研究与创新总司（DG RTD）"
+            },
+            {
+              "date": "2026-11-30",
+              "title": "EIB provides EnBW with up to €1 billion in financing for SuedLink power line section",
+              "url": "https://www.eib.org/en/press/all/2026-447-eib-provides-enbw-with-up-to-eur1-billion-in-financing-for-suedlink-power-line-section",
+              "publisher": "欧洲投资银行（EIB）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-07.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-07/provenance.json",
+      "articles": [
+        {
+          "slug": "eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07",
+          "translationKey": "eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07",
+          "category": "technology",
+          "title": "欧盟\"选择欧洲投身科研\"资金扩增至18.5亿欧元并推行《欧洲研究区法案》",
+          "cover": "/news-media/2026-12-07/eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07-editorial.webp",
+          "coverSha256": "2943d95a183142becdd4b7456bfe9448c978b9ef49ecae876b408c6e58a13ada",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/el/ip_26_2675",
+            "https://euraxess.ec.europa.eu/worldwide/india/news/choose-europe-science-funding-rises-eu185-billion-global-demand-europe-grows",
+            "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-research-area_en"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-03",
+              "title": "Choose Europe for Science funding rises to €1.85 billion as global demand for Europe grows",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/el/ip_26_2675",
+              "publisher": "欧盟委员会新闻公报"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Choose Europe for Science funding rises to €1.85 billion as global demand for Europe grows (EURAXESS)",
+              "url": "https://euraxess.ec.europa.eu/worldwide/india/news/choose-europe-science-funding-rises-eu185-billion-global-demand-europe-grows",
+              "publisher": "欧盟EURAXESS科研人才门户"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "European Research Area (ERA) Act",
+              "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-research-area_en",
+              "publisher": "欧盟委员会研究与创新总司"
+            }
+          ]
+        },
+        {
+          "slug": "who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07",
+          "translationKey": "who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07",
+          "category": "innovation",
+          "title": "联合国机构在里昂共建卫生产品市场韧性与国际原子能机构\"希望之光\"推进癌症诊疗",
+          "cover": "/news-media/2026-12-07/who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07-editorial.webp",
+          "coverSha256": "d774f16219bb89c696596e8f0d27639b6342c10e92e9f330fbb1db8fae883cbc",
+          "sourceUrls": [
+            "https://www.who.int/news/item/04-12-2026-partners-strengthen-collaboration-for-more-resilient-health-product-markets",
+            "https://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care-0"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-04",
+              "title": "Partners strengthen collaboration for more resilient health product markets",
+              "url": "https://www.who.int/news/item/04-12-2026-partners-strengthen-collaboration-for-more-resilient-health-product-markets",
+              "publisher": "世界卫生组织"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "IAEA Course Advances Lung and Prostate Cancer Care",
+              "url": "https://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care-0",
+              "publisher": "国际原子能机构"
+            }
+          ]
+        },
+        {
+          "slug": "eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07",
+          "translationKey": "eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07",
+          "category": "business",
+          "title": "欧盟\"全球门户\"入选37项早期投资机制方案与经合组织10月通胀反弹",
+          "cover": "/news-media/2026-12-07/eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07-editorial.webp",
+          "coverSha256": "82234c13c4d0a0ed2856228d7450e2bcfdc29a0b8b3c97b6faf0060a6d38443b",
+          "sourceUrls": [
+            "https://ec.europa.eu/commission/presscorner/detail/es/ip_26_2660",
+            "https://ec.europa.eu/commission/presscorner/detail/el/mex_26_2662",
+            "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/consumer-prices-oecd-updated-3-december-2026.html",
+            "https://www.oecd.org/en/topics/inflation-and-cost-of-living.html"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "Commission mobilises European private sector expertise for future Global Gateway investments",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/es/ip_26_2660",
+              "publisher": "欧盟委员会新闻公报"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "European Commission Daily News 02/12/2026",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/el/mex_26_2662",
+              "publisher": "欧盟委员会每日新闻公报"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "Consumer Prices, OECD - Updated: 3 December 2026",
+              "url": "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/consumer-prices-oecd-updated-3-december-2026.html",
+              "publisher": "经济合作与发展组织"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "OECD Inflation and cost of living",
+              "url": "https://www.oecd.org/en/topics/inflation-and-cost-of-living.html",
+              "publisher": "经济合作与发展组织统计门户"
+            }
+          ]
+        },
+        {
+          "slug": "eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07",
+          "translationKey": "eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07",
+          "category": "work-life",
+          "title": "欧盟发布女性科研创业行动计划与泛欧可负担住房平台",
+          "cover": "/news-media/2026-12-07/eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07.jpg",
+          "coverSha256": "10c6ce95066602e1296fef4ce648015df8cc69978d01a3711bf5fc80cccc32c1",
+          "sourceUrls": [
+            "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/democracy-and-rights/gender-equality-research-and-innovation/eu-action-plan-women-research-innovation-and-startups_en",
+            "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "EU Action Plan for women in research, innovation and startups",
+              "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/democracy-and-rights/gender-equality-research-and-innovation/eu-action-plan-women-research-innovation-and-startups_en",
+              "publisher": "欧盟委员会研究与创新总司"
+            },
+            {
+              "date": "2026-12-01",
+              "title": "Commission launches Pan-European Investment Platform for Affordable and Sustainable Housing",
+              "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en",
+              "publisher": "欧盟委员会驻卢森堡代表处"
+            }
+          ]
+        },
+        {
+          "slug": "uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07",
+          "translationKey": "uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07",
+          "category": "current-affairs",
+          "title": "英皇家空军布莱兹诺顿基地培训乌飞行教官，欧盟向也门紧急拨付9300万欧元援助",
+          "cover": "/news-media/2026-12-07/uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07.jpg",
+          "coverSha256": "75f8b68b42820fd895c49a23c76bf4c678935cde1073a8449e36942aefcb4c06",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+            "https://ec.europa.eu/commission/presscorner/detail/el/mex_26_2662"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-06",
+              "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
+              "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+              "publisher": "英国国防部（GOV.UK）"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "European Commission Daily News 02/12/2026 — EU allocates €93 million in humanitarian aid for Yemen in 2027",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/el/mex_26_2662",
+              "publisher": "欧盟委员会每日新闻公报"
+            }
+          ]
+        },
+        {
+          "slug": "eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07",
+          "translationKey": "eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07",
+          "category": "energy",
+          "title": "欧盟CRCF买方俱乐部撬动1.2亿碳移除投资，创新基金签约5.43亿供热氢能与TEN-E电网新规达成",
+          "cover": "/news-media/2026-12-07/eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07-editorial.webp",
+          "coverSha256": "14b7dd8c30646084e20520233271de84109f5eb578e77a65383fde3e333522e8",
+          "sourceUrls": [
+            "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+            "https://climate.ec.europa.eu/index_en",
+            "https://energy.ec.europa.eu/news_en"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-02",
+              "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+              "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+              "publisher": "欧盟委员会气候行动总司"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "DG Climate Action Innovation Fund €543M Heat and Hydrogen Auctions",
+              "url": "https://climate.ec.europa.eu/index_en",
+              "publisher": "欧盟委员会气候行动总司创新基金"
+            },
+            {
+              "date": "2026-12-02",
+              "title": "DG Energy news — Provisional political agreement on revised TEN-E Regulation",
+              "url": "https://energy.ec.europa.eu/news_en",
+              "publisher": "欧盟委员会能源总司"
+            }
+          ]
+        }
+      ]
     }
   ],
   "revisions": [

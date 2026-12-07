@@ -1,0 +1,353 @@
+{
+  "issue": "2026-12-07",
+  "generatedAt": "2026-12-07T04:20:00Z",
+  "assets": [
+    {
+      "slug": "eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07",
+      "article": "eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-07/eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07-editorial.webp",
+      "publicPath": "/news-media/2026-12-07/eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07-editorial.webp",
+      "fileName": "eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07-editorial.webp",
+      "filename": "eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId6",
+      "docxMediaEntry": "word/media/image1.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 67894,
+      "byteSize": 67894,
+      "sha256": "2943d95a183142becdd4b7456bfe9448c978b9ef49ecae876b408c6e58a13ada",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟“选择欧洲投身科研”18.5亿欧元资助扩容与《欧洲研究区法案》科研人才流动制度改革主题，并非慕尼黑会议或实验室现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟“选择欧洲投身科研”18.5亿欧元资助扩容与《欧洲研究区法案》科研人才流动制度改革主题，并非慕尼黑会议或实验室现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟「選擇歐洲投身科研」18.5億歐元資助擴容與《歐洲研究區法案》科研人才流動制度改革主題，並非慕尼黑會議或實驗室現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the European Union's €1.85 billion Choose Europe for Science expansion and the proposed European Research Area Act on researcher mobility; not a photograph of the Munich conference.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует расширение европейской программы «Выбирайте науку в Европе» до 1,85 млрд евро и реформу мобильности ученых в рамках ERA Act; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente l’expansion à 1,85 milliard d’euros de l’initiative « Choisir l’Europe pour la science » et la loi sur l’Espace européen de la recherche ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征国际学术人才流动与前沿实验室技术研究的现代欧洲科学创新概念视觉",
+        "zh-TW": "象徵國際學術人才流動與前沿實驗室技術研究的現代歐洲科學創新概念視覺",
+        "en": "Conceptual representation of modern European scientific collaboration, laboratory technology, and cross-border research excellence",
+        "ru": "Концептуальное визуальное представление международных научных исследований, лабораторных разработок и европейского академического сотрудничества",
+        "fr": "Représentation conceptuelle de la recherche scientifique européenne moderne, des technologies de laboratoire et de l'innovation internationale"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, warm ivory, and warm stone, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting neatly on the stone slab are three concrete miniature architectural and laboratory props representing European research investment and academic mobility: a clean brushed-metal modular research building pavilion, an optical glass lens mount without markings, and an open unlabelled ivory research folio with clean blank pages. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ruler ticks, zero logos, zero flags, zero maps, zero globes, zero faces, zero charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-07 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-03",
+          "title": "Choose Europe for Science funding rises to €1.85 billion as global demand for Europe grows",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/el/ip_26_2675",
+          "publisher": "欧盟委员会新闻公报"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Choose Europe for Science funding rises to €1.85 billion as global demand for Europe grows (EURAXESS)",
+          "url": "https://euraxess.ec.europa.eu/worldwide/india/news/choose-europe-science-funding-rises-eu185-billion-global-demand-europe-grows",
+          "publisher": "欧盟EURAXESS科研人才门户"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "European Research Area (ERA) Act",
+          "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/our-digital-future/european-research-area_en",
+          "publisher": "欧盟委员会研究与创新总司"
+        }
+      ]
+    },
+    {
+      "slug": "who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07",
+      "article": "who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-07/who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07-editorial.webp",
+      "publicPath": "/news-media/2026-12-07/who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07-editorial.webp",
+      "fileName": "who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07-editorial.webp",
+      "filename": "who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId7",
+      "docxMediaEntry": "word/media/image4.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 55324,
+      "byteSize": 55324,
+      "sha256": "d774f16219bb89c696596e8f0d27639b6342c10e92e9f330fbb1db8fae883cbc",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明世卫组织、儿基会与联合国人口基金里昂卫生产品市场韧性协作及国际原子能机构“希望之光”肿瘤放射治疗培训主题，并非临床或会场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明世卫组织、儿基会与联合国人口基金里昂卫生产品市场韧性协作及国际原子能机构“希望之光”肿瘤放射治疗培训主题，并非临床或会场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明世衛組織、兒基會與聯合國人口基金里昂衛生產品市場韌性協作及國際原子能機構「希望之光」腫瘤放射治療培訓主題，並非臨床或會場照片。",
+        "en": "AI-generated conceptual illustration: depicts multilateral health product market resilience collaboration in Lyon by WHO, UNICEF, and UNFPA alongside IAEA Rays of Hope radiotherapy training; not a clinical photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает сотрудничество ВОЗ, ЮНИСЕФ и ЮНФПА в Лионе по устойчивости рынков медикаментов и программу радиотерапии МАГАТЭ «Лучи надежды»; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre la coopération de l’OMS, de l’UNICEF et de l’UNFPA à Lyon sur les marchés de produits de santé ainsi que la formation en radiothérapie de l’AIEA ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "展现全球医疗产品监管协同、尖端放射肿瘤治疗与国际健康创新的现代医疗场景",
+        "zh-TW": "展現全球醫療產品監管協同、尖端放射腫瘤治療與國際健康創新的現代醫療場景",
+        "en": "Modern depiction of global health regulatory harmonization, advanced clinical radiotherapy, and innovative medical supply equity",
+        "ru": "Концептуальное изображение международной стандартизации медицинских препаратов, лучевой терапии и глобального здравоохранения",
+        "fr": "Représentation visuelle moderne de la réglementation des produits médicaux, de la radiothérapie oncologique et de la santé publique mondiale"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, muted grey-blue, warm ivory, and soft stone, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Arranged cleanly on the stone slab are three concrete miniature medical and clinical props representing resilient health product supply chains and precision radiotherapy training: two sealed clear glass pharmaceutical vials without labels, a clean matte-white miniature medical transport case, and a smooth machined aluminum cylindrical collimator ring without markings. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero gauges, zero logos, zero flags, zero maps, zero faces, zero charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-07 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-04",
+          "title": "Partners strengthen collaboration for more resilient health product markets",
+          "url": "https://www.who.int/news/item/04-12-2026-partners-strengthen-collaboration-for-more-resilient-health-product-markets",
+          "publisher": "世界卫生组织"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "IAEA Course Advances Lung and Prostate Cancer Care",
+          "url": "https://www.iaea.org/newscenter/news/iaea-course-advances-lung-and-prostate-cancer-care-0",
+          "publisher": "国际原子能机构"
+        }
+      ]
+    },
+    {
+      "slug": "eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07",
+      "article": "eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07",
+      "category": "business",
+      "localPath": "/news-media/2026-12-07/eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07-editorial.webp",
+      "publicPath": "/news-media/2026-12-07/eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07-editorial.webp",
+      "fileName": "eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07-editorial.webp",
+      "filename": "eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId8",
+      "docxMediaEntry": "word/media/image2.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 79000,
+      "byteSize": 79000,
+      "sha256": "82234c13c4d0a0ed2856228d7450e2bcfdc29a0b8b3c97b6faf0060a6d38443b",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟“全球门户”早期投资机制37项入选提案及经合组织10月消费者物价通胀分化态势，并非基建工地或金融机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟“全球门户”早期投资机制37项入选提案及经合组织10月消费者物价通胀分化态势，并非基建工地或金融机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟「全球門戶」早期投資機制37項入選提案及經合組織10月消費者物價通膨分化態勢，並非基建工地或金融機構現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the European Union's 37 selected Global Gateway Early-Stage Investment Mechanism proposals and OECD October consumer price inflation trends; not a site photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует отбор 37 инфраструктурных проектов ЕС Global Gateway ESIM и октябрьскую динамику инфляции в странах ОЭСР; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la sélection de 37 projets d’infrastructure Global Gateway ESIM de l’UE et l’évolution de l’inflation d’octobre dans la zone OCDE ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征国际绿色与数字基础设施投资、全球资本流动以及宏观经济通胀波动的现代商务金融场景",
+        "zh-TW": "象徵國際綠色與數位基礎設施投資、全球資本流動以及宏觀經濟通膨波動的現代商務金融場景",
+        "en": "Modern depiction of global green and digital infrastructure investments, corporate finance, and macroeconomic inflation dynamics",
+        "ru": "Концептуальное изображение инвестиций в зеленую и цифровую инфраструктуру, международных рынков капитала и макроэкономической инфляции",
+        "fr": "Représentation visuelle moderne des investissements dans les infrastructures vertes et numériques, des marchés de capitaux et de l'inflation macroéconomique"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, warm stone, muted amber accent, and warm ivory, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Placed neatly on the stone slab are three concrete miniature infrastructure and macroeconomic props representing cross-border infrastructure investment pipelines and consumer price dynamics: a clean matte-ceramic bridge arch span model, a neat stack of unlabelled metallic currency discs without numerals or emblems, and a minimalist household shopping basket miniature in brushed steel. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ticks, zero logos, zero flags, zero maps, zero globes, zero charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-07 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "Commission mobilises European private sector expertise for future Global Gateway investments",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/es/ip_26_2660",
+          "publisher": "欧盟委员会新闻公报"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "European Commission Daily News 02/12/2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/el/mex_26_2662",
+          "publisher": "欧盟委员会每日新闻公报"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Consumer Prices, OECD - Updated: 3 December 2026",
+          "url": "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/consumer-prices-oecd-updated-3-december-2026.html",
+          "publisher": "经济合作与发展组织"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "OECD Inflation and cost of living",
+          "url": "https://www.oecd.org/en/topics/inflation-and-cost-of-living.html",
+          "publisher": "经济合作与发展组织统计门户"
+        }
+      ]
+    },
+    {
+      "slug": "eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07",
+      "article": "eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-07/eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07.jpg",
+      "publicPath": "/news-media/2026-12-07/eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07.jpg",
+      "fileName": "eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07.jpg",
+      "filename": "eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "sourceURL": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en",
+      "rightsEvidenceURL": "https://commission.europa.eu/legal-notice_en",
+      "license": "European Union CC BY 4.0 / Commission Reuse Notice",
+      "licenseURL": "https://commission.europa.eu/legal-notice_en",
+      "width": 991,
+      "height": 625,
+      "format": "jpeg",
+      "bytes": 156715,
+      "byteSize": 156715,
+      "sha256": "10c6ce95066602e1296fef4ce648015df8cc69978d01a3711bf5fc80cccc32c1",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "布鲁塞尔欧盟委员会贝莱蒙总部大楼外景官方照片，遵循 [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en) 许可协议，图像源自 [European Commission Audiovisual Service](https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en)。",
+      "captions": {
+        "zh-CN": "布鲁塞尔欧盟委员会贝莱蒙总部大楼外景官方照片，遵循 [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en) 许可协议，图像源自 [European Commission Audiovisual Service](https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en)。",
+        "zh-TW": "布魯塞爾歐盟委員會貝萊蒙總部大樓外景官方照片，遵循 [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en) 授權條款，圖像源自 [European Commission Audiovisual Service](https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en)。",
+        "en": "Official European Commission photograph showing the Berlaymont headquarters exterior in Brussels, licensed under [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en), sourced from the [European Commission Audiovisual Service](https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en).",
+        "ru": "Официальная фотография штаб-квартиры Европейской комиссии Берлемон в Брюсселе, распространяемая на условиях [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en), источник: [European Commission Audiovisual Service](https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en).",
+        "fr": "Photographie officielle du siège Berlaymont de la Commission européenne à Bruxelles, réutilisable sous licence [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en), issue du [European Commission Audiovisual Service](https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en)."
+      },
+      "coverAlt": {
+        "zh-CN": "布鲁塞尔欧盟委员会贝莱蒙总部大楼外景与欧盟旗帜",
+        "zh-TW": "布魯塞爾歐盟委員會貝萊蒙總部大樓外景與歐盟旗幟",
+        "en": "Exterior of the European Commission Berlaymont headquarters building in Brussels with EU flags",
+        "ru": "Здание штаб-квартиры Европейской комиссии Берлемон в Брюсселе с флагами ЕС",
+        "fr": "Façade extérieure du bâtiment Berlaymont de la Commission européenne à Bruxelles avec les drapeaux de l’UE"
+      },
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "EU Action Plan for women in research, innovation and startups",
+          "url": "https://research-and-innovation.ec.europa.eu/strategy/strategy-research-and-innovation/democracy-and-rights/gender-equality-research-and-innovation/eu-action-plan-women-research-innovation-and-startups_en",
+          "publisher": "欧盟委员会研究与创新总司"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "Commission launches Pan-European Investment Platform for Affordable and Sustainable Housing",
+          "url": "https://luxembourg.representation.ec.europa.eu/actualites-et-evenements/actualites/commission-launches-pan-european-investment-platform-affordable-and-sustainable-housing-2026-12-01_en",
+          "publisher": "欧盟委员会驻卢森堡代表处"
+        }
+      ]
+    },
+    {
+      "slug": "uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07",
+      "article": "uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-07/uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07.jpg",
+      "publicPath": "/news-media/2026-12-07/uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07.jpg",
+      "fileName": "uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07.jpg",
+      "filename": "uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "sourceURL": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+      "rightsEvidenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "Open Government Licence v3.0 (Crown copyright, https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)",
+      "licenseURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "width": 960,
+      "height": 640,
+      "format": "jpeg",
+      "bytes": 84897,
+      "byteSize": 84897,
+      "sha256": "75f8b68b42820fd895c49a23c76bf4c678935cde1073a8449e36942aefcb4c06",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "英国国防部官方摄影，记录于布莱兹诺顿皇家空军基地外事会晤，依据 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 英国皇家版权协议发布，原件载于 [UK Ministry of Defence / GOV.UK](https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton)。",
+      "captions": {
+        "zh-CN": "英国国防部官方摄影，记录于布莱兹诺顿皇家空军基地外事会晤，依据 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 英国皇家版权协议发布，原件载于 [UK Ministry of Defence / GOV.UK](https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton)。",
+        "zh-TW": "英國國防部官方攝影，記錄於布萊茲諾頓皇家空軍基地外事會晤，依據 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 英國皇家版權協議發布，原件載於 [UK Ministry of Defence / GOV.UK](https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton)。",
+        "en": "Official UK Ministry of Defence photograph captured at RAF Brize Norton, published under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) (Crown copyright), sourced via [UK Ministry of Defence / GOV.UK](https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton).",
+        "ru": "Официальная фотография Министерства обороны Великобритании, сделанная на авиабазе Брайз-Нортон, распространяется на условиях [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) (Crown copyright), источник: [UK Ministry of Defence / GOV.UK](https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton).",
+        "fr": "Photographie officielle du ministère britannique de la Défense prise sur la base de RAF Brize Norton, sous licence [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) (Crown copyright), issue de [UK Ministry of Defence / GOV.UK](https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton)."
+      },
+      "coverAlt": {
+        "zh-CN": "英国国防大臣在布莱兹诺顿皇家空军基地正式接待乌克兰总统泽连斯基",
+        "zh-TW": "英國國防大臣在布萊茲諾頓皇家空軍基地正式接待烏克蘭總統澤倫斯基",
+        "en": "Official UK Ministry of Defence photograph capturing the Defence Secretary meeting Ukrainian President Zelenskyy at RAF Brize Norton.",
+        "ru": "Официальная встреча министра обороны Великобритании и президента Украины на базе Королевских ВВС Брайз-Нортон",
+        "fr": "Accueil officiel du président ukrainien Volodymyr Zelensky par le secrétaire d'État britannique à la Défense sur la base de RAF Brize Norton."
+      },
+      "primarySources": [
+        {
+          "date": "2026-12-06",
+          "title": "Ukraine's air force gets stronger with specialist UK training as Defence Secretary welcomes President Zelenskyy to RAF Brize Norton",
+          "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton",
+          "publisher": "英国国防部（GOV.UK）"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "European Commission Daily News 02/12/2026 — EU allocates €93 million in humanitarian aid for Yemen in 2027",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/el/mex_26_2662",
+          "publisher": "欧盟委员会每日新闻公报"
+        }
+      ]
+    },
+    {
+      "slug": "eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07",
+      "article": "eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-07/eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07-editorial.webp",
+      "publicPath": "/news-media/2026-12-07/eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07-editorial.webp",
+      "fileName": "eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07-editorial.webp",
+      "filename": "eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId9",
+      "docxMediaEntry": "word/media/image3.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 60138,
+      "byteSize": 60138,
+      "sha256": "14b7dd8c30646084e20520233271de84109f5eb578e77a65383fde3e333522e8",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟碳移除认证框架买方俱乐部1.2亿欧元采购承诺、创新基金5.43亿欧元供热与氢能资助及跨欧能源网络新规主题，并非工业现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟碳移除认证框架买方俱乐部1.2亿欧元采购承诺、创新基金5.43亿欧元供热与氢能资助及跨欧能源网络新规主题，并非工业现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟碳移除認證框架買方俱樂部1.2億歐元採購承諾、創新基金5.43億歐元供熱與氫能資助及跨歐能源網絡新規主題，並非工業現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the EU CRCF Buyers' Club €120 million carbon removal commitment, €543 million Innovation Fund clean heat and hydrogen grants, and revised TEN-E grid rules; not a facility photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает запуск европейского клуба покупателей удаления углерода на 120 млн евро, гранты Инновационного фонда на 543 млн евро и реформу энергосетей TEN-E; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre le club d’acheteurs européen d’élimination du carbone de 120 M€, les subventions de 543 M€ du Fonds d’innovation et la réforme des réseaux TEN-E ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "工业直接空气碳捕集设施与可再生能源高压电网综合脱碳示意图",
+        "zh-TW": "工業直接空氣碳捕集設施與可再生能源高壓電網綜合脫碳示意圖",
+        "en": "Conceptual digital render of industrial direct air capture installations integrated alongside high-voltage electricity transmission grids.",
+        "ru": "Концептуальная визуализация промышленной установки прямого улавливания углерода и высоковольтной магистральной электросети",
+        "fr": "Visualisation conceptuelle d'installations industrielles de captage direct du carbone connectées au réseau électrique européen haute tension."
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, deep navy, warm stone, and warm ivory, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting cleanly on the stone slab are three concrete miniature decarbonization and grid infrastructure props representing industrial carbon removal, clean hydrogen/heat auctions, and cross-border transmission corridors: a miniature cylindrical air-filtration turbine module in matte white, a clean copper-and-ceramic high-voltage insulator assembly, and a dark porous mineral carbon core block without labels. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero gauges, zero logos, zero flags, zero maps, zero charts.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-07 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-02",
+          "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
+          "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
+          "publisher": "欧盟委员会气候行动总司"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "DG Climate Action Innovation Fund €543M Heat and Hydrogen Auctions",
+          "url": "https://climate.ec.europa.eu/index_en",
+          "publisher": "欧盟委员会气候行动总司创新基金"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "DG Energy news — Provisional political agreement on revised TEN-E Regulation",
+          "url": "https://energy.ec.europa.eu/news_en",
+          "publisher": "欧盟委员会能源总司"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

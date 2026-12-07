@@ -1,0 +1,29 @@
+{
+  "issue": "2026-12-07",
+  "reviewedAt": "2026-12-07T04:20:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "eu-choose-europe-for-science-1-85-billion-era-act-2026-12-07",
+    "who-unicef-unfpa-lyon-health-product-markets-iaea-rays-of-hope-cancer-care-2026-12-07",
+    "eu-global-gateway-37-esim-proposals-oecd-october-2026-cpi-inflation-2026-12-07",
+    "eu-action-plan-women-research-startups-pan-european-housing-platform-2026-12-07",
+    "uk-raf-brize-norton-ukraine-pilot-training-eu-93m-yemen-humanitarian-aid-2026-12-07",
+    "eu-crcf-buyers-club-120m-carbon-removal-innovation-fund-543m-ten-e-grid-2026-12-07"
+  ],
+  "deferredCandidates": [
+    {
+      "slug": "uk-france-downing-street-elysee-joint-statement-2026-12-04",
+      "category": "current-affairs",
+      "sourceUrl": "https://www.gov.uk/government/news/a-joint-statement-from-downing-street-and-the-elysee-palace-4-december-2026",
+      "publishedAt": "2026-12-04",
+      "reason": "Routine diplomatic rebuttal and bilateral communique confirming status quo security cooperation; lacks concrete legislative allocations, new treaty obligations, or binding operational timelines."
+    },
+    {
+      "slug": "eu-commissioner-jorgensen-belgium-country-visit-2026-12-02",
+      "category": "energy",
+      "sourceUrl": "https://energy.ec.europa.eu/news_en",
+      "publishedAt": "2026-12-02",
+      "reason": "Ceremonial country visit media advisory outlining site inspections in Belgium; contains no newly enacted legal mandates, finalized state-aid approvals, or financial disbursement milestones."
+    }
+  ]
+}

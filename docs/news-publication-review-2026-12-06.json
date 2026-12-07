@@ -1,0 +1,29 @@
+{
+  "issue": "2026-12-06",
+  "reviewedAt": "2026-12-06T04:20:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-sovereign-ai-arondite-doubleword-eu-digital-finance-summit-2026-12-06",
+    "esa-jaxa-space-strategy-fund-cbpf-nasa-europa-clipper-earth-flyby-2026-12-06",
+    "oecd-economic-outlook-2026-issue-2-imf-niger-ecf-tenth-review-article-iv-2026-12-06",
+    "ilo-eu-union-of-skills-ai-readiness-un-desa-crpd-20th-anniversary-2026-12-06",
+    "first-mercosur-eu-trade-council-montevideo-business-forum-2026-12-06",
+    "eu-energy-security-supply-revision-fusion-strategy-eib-suedlink-2026-12-06"
+  ],
+  "deferredCandidates": [
+    {
+      "slug": "uk-sia-safe-season-together-winter-campaign-2026-12-04",
+      "category": "current-affairs",
+      "sourceUrl": "https://www.gov.uk/government/news/look-out-for-each-other-this-winter-security-are-here-to-help",
+      "publishedAt": "2026-12-04",
+      "reason": "Routine seasonal winter public-safety awareness campaign by the UK Security Industry Authority without new statutory, regulatory, or macroeconomic policy increments."
+    },
+    {
+      "slug": "iea-everything-energy-podcast-electricity-grids-2026-12-03",
+      "category": "energy",
+      "sourceUrl": "https://www.iea.org/news/new-podcast-episode-examines-the-challenges-facing-the-worlds-electricity-grids",
+      "publishedAt": "2026-12-03",
+      "reason": "Routine podcast episode release recapping existing electricity grid commentary rather than a new quantitative dataset, legislative proposal, or capital commitment."
+    }
+  ]
+}
