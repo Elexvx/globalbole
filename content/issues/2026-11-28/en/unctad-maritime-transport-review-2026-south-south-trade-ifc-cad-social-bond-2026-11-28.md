@@ -1,0 +1,42 @@
+---
+title: "UNCTAD Review of Maritime Transport 2026 Projects Stalled Seaborne Volumes Amid Hormuz Disruptions and 12.1% South–South Container Surge as IFC Settles CAD 750 Million Social Bond"
+slug: "unctad-maritime-transport-review-2026-south-south-trade-ifc-cad-social-bond-2026-11-28"
+translationKey: "unctad-maritime-transport-review-2026-south-south-trade-ifc-cad-social-bond-2026-11-28"
+issue: "2026-11-28"
+lang: "en"
+category: "business"
+author: "全球伯乐 News"
+authorRole: "Source compilation"
+date: "2026-11-28"
+description: "UNCTAD's Review of Maritime Transport 2026 projects global seaborne trade volume growth to stall at 0% in 2026 after reaching 12.3 billion tons in 2025 as Strait of Hormuz traffic plunged 95%, even as South–South container trade expanded 12.1% to drive nearly one-third of global growth, while the International Finance Corporation settled its largest-ever CAD 750 million social bond for emerging-market private-sector financing."
+cover: "/news-media/2026-11-28/unctad-maritime-transport-review-2026-south-south-trade-ifc-cad-social-bond-2026-11-28-editorial.webp"
+coverAlt: "Conceptual illustration of the UNCTAD Review of Maritime Transport 2026 South-South shipping reconfiguration and the IFC CAD 750 million social bond issuance"
+tags:
+  - "Fiscal policy"
+  - "European Union"
+  - "Banking"
+readTime: 5
+draft: false
+---
+
+On November 26, 2026, UN Trade and Development (UNCTAD) released its flagship *Review of Maritime Transport 2026*, projecting that global seaborne trade volumes will stall at zero growth in 2026 after expanding 1.9 percent to 12.3 billion tons in 2025 amid a 95 percent collapse in Strait of Hormuz gross-tonnage traffic, even as South–South containerized trade surged 12.1 percent to drive nearly one-third of global container growth; concurrently, the International Finance Corporation (IFC) completed settlement on November 25, 2026 of its largest-ever Canadian-dollar social bond—a CAD 750 million issue maturing in January 2030—to finance emerging-market essential infrastructure, food security, and small businesses[^1][^2][^3].
+
+![Conceptual illustration of the UNCTAD Review of Maritime Transport 2026 South-South shipping reconfiguration and the IFC CAD 750 million social bond issuance](/news-media/2026-11-28/unctad-maritime-transport-review-2026-south-south-trade-ifc-cad-social-bond-2026-11-28-editorial.webp)
+
+*AI-generated conceptual illustration depicting global maritime trade route reconfiguration, South–South container shipping expansion, and multilateral development social bond issuance, not a photograph from a seaport or stock exchange.*
+
+## Strait of Hormuz Traffic Plunges 95 Percent: UNCTAD Projects Zero 2026 Seaborne Volume Growth and Double Inflation Hit to Vulnerable Economies
+
+According to the [UNCTAD release announcing that global maritime trade is set to stall in 2026 amid shipping disruptions and trade uncertainty](https://unctad.org/news/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty)[^1], global seaborne trade volumes reached 12.3 billion tons in 2025 (up 1.9 percent year on year, slowing from 3.9 percent in 2024) and are projected to record zero volume growth in 2026 before recovering by 3.2 percent in 2027. While containerized trade is forecast to grow 3.3 percent in 2026 and maritime transport demand measured in ton-miles will rise 1.5 percent due to longer rerouted voyages, major maritime chokepoints face acute strain: conflict in the Middle East since late February 2026 cut traffic through the Strait of Hormuz—a vital artery for roughly one-fifth of global oil supplies and strategic fertilizer shipments—from around 120 vessels per day before the crisis to a roughly 95 percent collapse in gross tonnage by early March, stranding more than 20,000 seafarers in the Persian Gulf. Combined with ongoing Red Sea rerouting around the Cape of Good Hope, Black Sea grain risks, and Panama Canal restrictions, container spot rates more than doubled between January and August 2026 while crude tanker rates hit record highs[^1].
+
+UNCTAD Acting Secretary-General Pedro Manuel Moreno urged policymakers and port authorities to transition from reactive crisis management to 'resilience by design and sustainability by default,' noting that although global fleet carrying capacity expanded 3.5 percent in 2025, 42 percent of vessels are now over 20 years old. Simulating the macroeconomic fallout of bunker fuel spikes, the report estimates that a sustained 70 to 80 percent increase in maritime fuel costs relative to pre-disruption January–February 2026 levels would lift global consumer prices by 0.19 percent (reducing real income by 0.20 percent), while hitting structurally vulnerable economies almost twice as hard—raising consumer prices by 0.27 percent in Small Island Developing States (real income -0.33 percent) and 0.35 percent in Least Developed Countries (real income -0.30 percent)[^1].
+
+## South–South Container Trade Jumps 12.1 Percent Reshaping Supply Chains as IFC Settles Record CAD 750 Million Social Bond
+
+Examining the structural geography of trade, the [UNCTAD report on South–South container trade expanding 12.1 percent to drive nearly a third of global growth](https://unctad.org/news/south-south-container-trade-121-driving-nearly-third-global-growth-2025)[^2] revealed that containerized trade on South–South corridors surged 12.1 percent in 2025—far outpacing non-mainlane East–West routes (7.3 percent), North–South routes (6.7 percent), overall global container growth (5.3 percent), and mainlane East–West corridors (0.9 percent)—to account for 14.2 percent of global containerized volumes. In 2025, Asian container shipments rose 27 percent to sub-Saharan Africa, 15 percent to Latin America, and 14 percent to the Middle East and Indian subcontinent. Over the 2015–2025 decade, while the China–United States route remained the world's largest bilateral container corridor despite a 21 percent drop (-2,220 thousand loaded TEUs), China's container exports of intermediate inputs and machinery expanded 204 percent to Viet Nam (+1,104 thousand TEUs), 185 percent to Indonesia (+1,566 thousand TEUs), and 177 percent to Mexico (+1,308 thousand TEUs), while Viet Nam's exports to the United States climbed by 2,605 thousand TEUs (raising its global share from 0.5 to 1.8 percent), demonstrating a supply-chain reconfiguration around connector economies rather than a simple relocation from China[^2].
+
+To bolster private-sector resilience across developing markets, the [International Finance Corporation press release on its CAD 750 million social bond issuance](https://www.worldbank.org/en/news/press-release/2026/11/17/ifc-returns-to-the-canadian-dollar-market-with-a-cad-750-million-social-bond)[^3] confirmed that Aaa/AAA-rated IFC settled its largest-ever Canadian-dollar social bond on November 25, 2026 (priced November 17, maturing January 22, 2030) with a 3.45 percent semi-annual coupon, 99.867 percent issue price, and a 9.8-basis-point spread over the Canada 3.5 percent September 2029 benchmark. Led by BMO Capital Markets, CIBC World Markets, and TD Securities and listed on the Luxembourg Stock Exchange, the transaction attracted an order book exceeding CAD 1.4 billion—with 45 percent allocated to bank treasuries, 39 percent to central banks and official institutions, and 16 percent to asset managers and pension funds across Europe/Middle East/Africa (49 percent), the Americas (40 percent), and Asia (11 percent)—earmarking proceeds for emerging-market basic infrastructure, food security, women-owned enterprises, and SME job creation[^3].
+
+[^1]: 2026-11-26 · [Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty](https://unctad.org/news/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty) · UN Trade and Development (UNCTAD).
+[^2]: 2026-11-26 · [South–South container trade up 12.1%, driving nearly a third of global growth in 2025](https://unctad.org/news/south-south-container-trade-121-driving-nearly-third-global-growth-2025) · UN Trade and Development (UNCTAD).
+[^3]: 2026-11-17 · [IFC Returns to the Canadian Dollar Market with a CAD 750 Million Social Bond](https://www.worldbank.org/en/news/press-release/2026/11/17/ifc-returns-to-the-canadian-dollar-market-with-a-cad-750-million-social-bond) · International Finance Corporation (IFC / World Bank Group).

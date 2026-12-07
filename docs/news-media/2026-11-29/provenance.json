@@ -1,0 +1,335 @@
+{
+  "issue": "2026-11-29",
+  "generatedAt": "2026-11-29T04:31:00Z",
+  "assets": [
+    {
+      "slug": "uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29",
+      "article": "uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29",
+      "category": "technology",
+      "localPath": "/news-media/2026-11-29/uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29-editorial.webp",
+      "publicPath": "/news-media/2026-11-29/uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29-editorial.webp",
+      "fileName": "uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29-editorial.webp",
+      "filename": "uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId10",
+      "docxMediaEntry": "word/media/image3.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 78528,
+      "byteSize": 78528,
+      "sha256": "e8049fbb659bba5ff55b516aa2f022414693b7a88ae98a58deee1d85b5354f0d",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国DWP网络事件应急响应与Java4Shell底层运行时安全加固主题，并非政务机构或安全中心现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国DWP网络事件应急响应与Java4Shell底层运行时安全加固主题，并非政务机构或安全中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國DWP網路事件應急響應與Java4Shell底層運行時安全加固主題，並非政務機構或安全中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK DWP cyber incident response and Java4Shell runtime security hardening topic, not a photograph of a government office or security operations center.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему реагирования DWP Великобритании на киберинцидент и защиты среды выполнения Java4Shell, не являющаяся фотографией государственного ведомства.",
+        "fr": "Illustration conceptuelle générée par IA illustrant la réponse aux incidents cyber du DWP britannique et le durcissement de sécurité lié à la vulnérabilité Java4Shell, et non une photographie d'un ministère ou d'un centre de sécurité."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国DWP网络事件应急响应与Java4Shell底层运行时安全加固主题，并非政务机构或安全中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國DWP網路事件應急響應與Java4Shell底層運行時安全加固主題，並非政務機構或安全中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK DWP cyber incident response and Java4Shell runtime security hardening topic, not a photograph of a government office or security operations center.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему реагирования DWP Великобритании на киберинцидент и защиты среды выполнения Java4Shell, не являющаяся фотографией государственного ведомства.",
+        "fr": "Illustration conceptuelle générée par IA illustrant la réponse aux incidents cyber du DWP britannique et le durcissement de sécurité lié à la vulnérabilité Java4Shell, et non une photographie d'un ministère ou d'un centre de sécurité."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing public-sector cyber incident response and critical JVM runtime patching: a matte deep-blue miniature server rack cabinet inside a frosted-glass protective sleeve, a coiled woven grey cable, and a kraft response folder. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-29 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-28",
+          "title": "Temporary disruption to some DWP online services",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+          "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+        },
+        {
+          "date": "2026-11-17",
+          "title": "Critical Java Vulnerability Requires Immediate Patching",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+          "publisher": "美国网络安全和基础设施安全局与加拿大网络安全中心（U.S. CISA & Canadian Centre for Cyber Security）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29",
+      "article": "uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29",
+      "category": "innovation",
+      "localPath": "/news-media/2026-11-29/uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29-editorial.webp",
+      "publicPath": "/news-media/2026-11-29/uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29-editorial.webp",
+      "fileName": "uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29-editorial.webp",
+      "filename": "uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId11",
+      "docxMediaEntry": "word/media/image10.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 107206,
+      "byteSize": 107206,
+      "sha256": "e48c277cadafe25e2b20e7d959922a846f0ce57a0b2fafcc96595e64e245ea91",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国MHRA双特异性抗体新药获批与WIPO国际专利检索体系升级主题，并非实验室或会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国MHRA双特异性抗体新药获批与WIPO国际专利检索体系升级主题，并非实验室或会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國MHRA雙特異性抗體新藥獲批與WIPO國際專利檢索體系升級主題，並非實驗室或會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK MHRA approval of bispecific antibody linvoseltamab and WIPO's PCT international patent search reforms, not a photograph of a laboratory or conference hall.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему одобрения биспецифического антитела MHRA Великобритании и модернизации международного патентного поиска ВОИС, не являющаяся фотографией лаборатории.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'autorisation de l'anticorps bispécifique linvoseltamab par la MHRA britannique et la modernisation de la recherche internationale de brevets PCT de l'OMPI, et non une photographie de laboratoire."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国MHRA双特异性抗体新药获批与WIPO国际专利检索体系升级主题，并非实验室或会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國MHRA雙特異性抗體新藥獲批與WIPO國際專利檢索體系升級主題，並非實驗室或會議現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK MHRA approval of bispecific antibody linvoseltamab and WIPO's PCT international patent search reforms, not a photograph of a laboratory or conference hall.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему одобрения биспецифического антитела MHRA Великобритании и модернизации международного патентного поиска ВОИС, не являющаяся фотографией лаборатории.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'autorisation de l'anticorps bispécifique linvoseltamab par la MHRA britannique et la modernisation de la recherche internationale de brevets PCT de l'OMPI, et non une photographie de laboratoire."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing bispecific antibody myeloma authorization and international patent examination governance: a sealed clear glass clinical vial without labels, a smooth matte-metal interlocking molecular ring model, and a navy patent dossier. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-29 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-27",
+          "title": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
+          "url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
+          "publisher": "英国药品和保健品管理局（MHRA）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "PCT Newsletter No. 11/2026 (November 2026)",
+          "url": "https://www.wipo.int/en/web/pct-system/w/pct-newsletter-11/2026-november-2026-",
+          "publisher": "世界知识产权组织（WIPO）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29",
+      "article": "imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29",
+      "category": "business",
+      "localPath": "/news-media/2026-11-29/imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29-editorial.webp",
+      "publicPath": "/news-media/2026-11-29/imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29-editorial.webp",
+      "fileName": "imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29-editorial.webp",
+      "filename": "imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId12",
+      "docxMediaEntry": "word/media/image4.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 113776,
+      "byteSize": 113776,
+      "sha256": "45b252740184c70626b65788c01cb72840eb6b9e033a0324e1d139c54f2822f3",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际货币基金组织土耳其第四条款宏观审慎磋商与世贸组织多边贸易能力信托基金主题，并非央行或日内瓦签约现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织土耳其第四条款宏观审慎磋商与世贸组织多边贸易能力信托基金主题，并非央行或日内瓦签约现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織土耳其第四條款宏觀審慎磋商與世貿組織多邊貿易能力信託基金主題，並非央行或日內瓦簽約現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the IMF 2026 Article IV macroeconomic consultation for Türkiye and WTO Global Trust Fund multilateral trade capacity financing; not a summit photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует макроэкономические консультации МВФ с Турцией по Статье IV и финансирование Глобального целевого фонда ВТО; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la consultation macroéconomique du FMI avec la Türkiye et le financement du Fonds global d’affectation spéciale de l’OMC ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织土耳其第四条款宏观审慎磋商与世贸组织多边贸易能力信托基金主题，并非央行或日内瓦签约现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織土耳其第四條款宏觀審慎磋商與世貿組織多邊貿易能力信託基金主題，並非央行或日內瓦簽約現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the IMF 2026 Article IV macroeconomic consultation for Türkiye and WTO Global Trust Fund multilateral trade capacity financing; not a summit photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует макроэкономические консультации МВФ с Турцией по Статье IV и финансирование Глобального целевого фонда ВТО; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la consultation macroéconomique du FMI avec la Türkiye et le financement du Fonds global d’affectation spéciale de l’OMC ; il ne s’agit pas d’une photographie."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing monetary disinflation discipline, fiscal consolidation, and multilateral trade capacity aid: two smooth unlabelled matte-metal cylindrical weights, a matte-ceramic classical column capital miniature, and a kraft consultation folder. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-29 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-27",
+          "title": "Republic of Türkiye: Staff Concluding Statement of the 2026 Article IV Mission",
+          "url": "https://www.imf.org/en/news/articles/2026/11/27/cs-2026-11-27-republic-turkiye-staff-concluding-statement-2026-article-iv-mission",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-11-09",
+          "title": "Germany contributes EUR 500,000 to strengthen developing economies' trade capacity",
+          "url": "https://www.wto.org/english/news_e/news26_e/tech_09nov26_543_e.htm",
+          "publisher": "世界贸易组织（WTO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29",
+      "article": "uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29",
+      "category": "work-life",
+      "localPath": "/news-media/2026-11-29/uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29-editorial.webp",
+      "publicPath": "/news-media/2026-11-29/uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29-editorial.webp",
+      "fileName": "uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29-editorial.webp",
+      "filename": "uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId13",
+      "docxMediaEntry": "word/media/image6.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 94302,
+      "byteSize": 94302,
+      "sha256": "c3d06d448bc3a32ecd27b0bfcafae383b464e92e5d9d3959709065bd3b984175",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国1600亿英镑确定给付型养老金盈余改革与残障自信雇主认证升级主题，并非养老金机构或职场现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国1600亿英镑确定给付型养老金盈余改革与残障自信雇主认证升级主题，并非养老金机构或职场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國1600億英鎊確定給付型退休金盈餘改革與殘障自信雇主認證升級主題，並非退休金機構或職場現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK £160 billion defined benefit pension surplus reform and the Disability Confident workplace accreditation overhaul, not a photograph of a pension office or workplace.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему британской реформы профицита пенсионных фондов DB в объеме 160 млрд фунтов и обновления сертификации работодателей Disability Confident, не являющаяся фотографией офиса.",
+        "fr": "Illustration conceptuelle générée par IA illustrant la réforme britannique des excédents de retraite à prestations définies de 160 milliards de livres et la refonte du label Disability Confident, et non une photographie d'entreprise."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国1600亿英镑确定给付型养老金盈余改革与残障自信雇主认证升级主题，并非养老金机构或职场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國1600億英鎊確定給付型退休金盈餘改革與殘障自信雇主認證升級主題，並非退休金機構或職場現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK £160 billion defined benefit pension surplus reform and the Disability Confident workplace accreditation overhaul, not a photograph of a pension office or workplace.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему британской реформы профицита пенсионных фондов DB в объеме 160 млрд фунтов и обновления сертификации работодателей Disability Confident, не являющаяся фотографией офиса.",
+        "fr": "Illustration conceptuelle générée par IA illustrant la réforme britannique des excédents de retraite à prestations définies de 160 milliards de livres et la refonte du label Disability Confident, et non une photographie d'entreprise."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing defined-benefit pension surplus flexibility and disability-inclusive workplace standards: two neat stacks of smooth unlabelled warm-wood discs, a matte grey-blue ergonomic office chair miniature, and an ivory cloth-bound ledger. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-29 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-24",
+          "title": "UK economy and savers to benefit from new flexibilities over £160 billion pension surpluses",
+          "url": "https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses",
+          "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "Disability Confident shake-up gives disabled people a greater say",
+          "url": "https://www.gov.uk/government/news/disability-confident-shake-up-gives-disabled-people-a-greater-say",
+          "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29",
+      "article": "uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-11-29/uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29.jpg",
+      "publicPath": "/news-media/2026-11-29/uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29.jpg",
+      "fileName": "uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29.jpg",
+      "filename": "uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "sourceURL": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
+      "rightsEvidenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "Open Government Licence v3.0 (Crown copyright)",
+      "licenseURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "width": 960,
+      "height": 640,
+      "format": "jpeg",
+      "bytes": 170603,
+      "byteSize": 170603,
+      "sha256": "03b0e9f9d74c9dd286fbd460a035654c551ff1b090ecd682a95d7de1d12de564",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "伦敦白厅查尔斯国王街英国外交、联邦和发展事务部主楼外景。图片来源：[英国外交、联邦和发展事务部官方公报（GOV.UK）](https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls)（© Crown copyright，依据 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授权使用）。",
+      "captions": {
+        "zh-CN": "伦敦白厅查尔斯国王街英国外交、联邦和发展事务部主楼外景。图片来源：[英国外交、联邦和发展事务部官方公报（GOV.UK）](https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls)（© Crown copyright，依据 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授权使用）。",
+        "zh-TW": "倫敦白廳查爾斯國王街英國外交、國協及發展事務部主樓外景。圖片來源：[英國外交、國協及發展事務部官方公報（GOV.UK）](https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls)（© Crown copyright，依據 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授權使用）。",
+        "en": "Exterior of the UK Foreign, Commonwealth & Development Office Main Building in Whitehall, London. Source: [FCDO / GOV.UK](https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls) (© Crown copyright, reused under [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)).",
+        "ru": "Главное здание Министерства иностранных дел и международного развития Великобритании (FCDO) в Лондоне. Источник: [FCDO / GOV.UK](https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls) (© Crown copyright, лицензия [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)).",
+        "fr": "Façade du siège du Foreign, Commonwealth & Development Office (FCDO) à Whitehall, Londres. Source : [FCDO / GOV.UK](https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls) (© Crown copyright, sous licence [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/))."
+      },
+      "coverAlt": {
+        "zh-CN": "伦敦白厅英国外交、联邦和发展事务部大楼外景",
+        "zh-TW": "倫敦白廳英國外交、國協及發展事務部大樓外景",
+        "en": "Exterior view of the UK Foreign, Commonwealth & Development Office building in Whitehall, London",
+        "ru": "Здание Министерства иностранных дел Великобритании (FCDO) в Уайтхолле, Лондон",
+        "fr": "Vue extérieure du bâtiment principal du FCDO britannique à Whitehall, Londres"
+      },
+      "primarySources": [
+        {
+          "date": "2026-11-27",
+          "title": "Thousands sleeping rough offered a route off the streets",
+          "url": "https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
+          "publisher": "英国住房、社区和地方政府部（Ministry of Housing, Communities and Local Government, MHCLG）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "UK cracks down on online abuse ahead of international summit seeking to end violence against women and girls",
+          "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
+          "publisher": "英国外交、联邦和发展事务部（FCDO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29",
+      "article": "uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29",
+      "category": "energy",
+      "localPath": "/news-media/2026-11-29/uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29.jpg",
+      "publicPath": "/news-media/2026-11-29/uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29.jpg",
+      "fileName": "uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29.jpg",
+      "filename": "uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "sourceURL": "https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities",
+      "rightsEvidenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "license": "Open Government Licence v3.0 (Crown copyright)",
+      "licenseURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "width": 960,
+      "height": 640,
+      "format": "jpeg",
+      "bytes": 91181,
+      "byteSize": 91181,
+      "sha256": "8d9ba528a38d5b56909065e279ea753e018f07dc33bb5c12cd327a07469c771b",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "伦敦白厅70号英国内阁办公厅总部标识。图片来源：[英国内阁办公厅官方公报（GOV.UK）](https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities)（© Crown copyright，依据 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授权使用）。",
+      "captions": {
+        "zh-CN": "伦敦白厅70号英国内阁办公厅总部标识。图片来源：[英国内阁办公厅官方公报（GOV.UK）](https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities)（© Crown copyright，依据 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授权使用）。",
+        "zh-TW": "倫敦白廳70號英國內閣辦公廳總部標識。圖片來源：[英國內閣辦公廳官方公報（GOV.UK）](https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities)（© Crown copyright，依據 [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) 授權使用）。",
+        "en": "Official signage at 70 Whitehall, headquarters of the UK Cabinet Office in London. Source: [UK Cabinet Office / GOV.UK](https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities) (© Crown copyright, reused under [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)).",
+        "ru": "Официальная табличка штаб-квартиры Секретариата кабинета министров Великобритании на Уайтхолл, 70 в Лондоне. Источник: [GOV.UK](https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities) (© Crown copyright, лицензия [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)).",
+        "fr": "Signalétique officielle du 70 Whitehall, siège du Cabinet Office britannique à Londres. Source : [Cabinet Office / GOV.UK](https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities) (© Crown copyright, sous licence [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/))."
+      },
+      "coverAlt": {
+        "zh-CN": "伦敦白厅70号英国内阁办公厅总部外墙标识",
+        "zh-TW": "倫敦白廳70號英國內閣辦公廳總部外牆標識",
+        "en": "70 Whitehall official headquarters signage of the UK Cabinet Office in London",
+        "ru": "Штаб-квартира Секретариата кабинета министров Великобритании на Уайтхолл, 70",
+        "fr": "Enseigne officielle du 70 Whitehall, siège du Cabinet Office à Londres"
+      },
+      "primarySources": [
+        {
+          "date": "2026-11-25",
+          "title": "Government unveils shift towards public control of vital utilities",
+          "url": "https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities",
+          "publisher": "英国内阁办公厅与首席国务大臣（UK Cabinet Office & First Secretary of State）"
+        },
+        {
+          "date": "2026-11-19",
+          "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
+          "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
+          "publisher": "欧盟能源监管机构合作署（ACER）"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
+          "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
+          "publisher": "欧盟能源监管机构合作署（ACER）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

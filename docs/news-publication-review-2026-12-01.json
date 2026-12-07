@@ -1,0 +1,29 @@
+{
+  "issue": "2026-12-01",
+  "reviewedAt": "2026-12-01T04:28:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01",
+    "australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01",
+    "imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01",
+    "uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01",
+    "uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01",
+    "uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01"
+  ],
+  "deferredCandidates": [
+    {
+      "slug": "uk-dbs-new-chairman-appointment-notice-2026-12-01",
+      "category": "work-life",
+      "sourceUrl": "https://www.gov.uk/government/news/new-chairman-appointed-to-the-disclosure-and-barring-service",
+      "publishedAt": "2026-12-01",
+      "reason": "Single executive governance appointment to the UK Disclosure and Barring Service without broader labour market statutory changes."
+    },
+    {
+      "slug": "us-federal-reserve-closed-board-meeting-notice-2026-11",
+      "category": "business",
+      "sourceUrl": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261119closed.htm",
+      "publishedAt": "2026-11-19",
+      "reason": "Procedural Sunshine Act closed board meeting notice without disclosed interest-rate decisions or regulatory rulemaking texts."
+    }
+  ]
+}

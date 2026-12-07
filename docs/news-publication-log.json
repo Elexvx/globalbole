@@ -9152,6 +9152,733 @@
       ]
     },
     {
+      "issue": "2026-11-28",
+      "publishedAt": "2026-11-28",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-11-28.json",
+      "mediaProvenanceFile": "docs/news-media/2026-11-28/provenance.json",
+      "articles": [
+        {
+          "slug": "eu-ai-office-gpai-embedded-evaluations-uk-mod-test-evaluation-marketplace-2026-11-28",
+          "translationKey": "eu-ai-office-gpai-embedded-evaluations-uk-mod-test-evaluation-marketplace-2026-11-28",
+          "category": "technology",
+          "title": "欧盟人工智能办公室启动通用大模型系统性风险“嵌入式评估”专家征集，英国国防部上线首套测试与评估集市赋能中小科创企业",
+          "cover": "/news-media/2026-11-28/eu-ai-office-gpai-embedded-evaluations-uk-mod-test-evaluation-marketplace-2026-11-28.jpg",
+          "coverSha256": "06f48280246640ee3da8fe6e3fa49c0b2b18ba17ceb342dcfa4dc60efcfc11ef",
+          "sourceUrls": [
+            "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
+            "https://www.gov.uk/government/news/mod-launches-new-website-to-help-small-businesses-access-defence-industry-testing-ranges-for-innovative-new-kit"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "title": "Call for participants: workshop on embedded evaluations of GPAI models with systemic risk",
+              "url": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
+              "publisher": "欧盟委员会人工智能办公室（European Commission AI Office）"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "MoD launches new website to help small businesses access Defence & industry testing ranges for innovative new kit",
+              "url": "https://www.gov.uk/government/news/mod-launches-new-website-to-help-small-businesses-access-defence-industry-testing-ranges-for-innovative-new-kit",
+              "publisher": "英国国防部（UK Ministry of Defence）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-mhra-zanidatamab-ziihera-approval-ema-prac-november-pharmacovigilance-2026-11-28",
+          "translationKey": "uk-mhra-zanidatamab-ziihera-approval-ema-prac-november-pharmacovigilance-2026-11-28",
+          "category": "innovation",
+          "title": "英国药监局批准Zanidatamab用于HER2阳性胃食管癌延长生存期约7个月，欧洲药管局PRAC完成71项定期安全报告审评",
+          "cover": "/news-media/2026-11-28/uk-mhra-zanidatamab-ziihera-approval-ema-prac-november-pharmacovigilance-2026-11-28-editorial.webp",
+          "coverSha256": "4b7d33a5d567448176f0848ccf16afa1ba1b5fc76fff631004e150d4ef6e405a",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
+            "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "title": "MHRA approves zanidatamab (Ziihera) for the treatment of gastroesophageal cancer",
+              "url": "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
+              "publisher": "英国药品和保健品管理局（MHRA）"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 23-26 November 2026",
+              "url": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-23-26-november-2026",
+              "publisher": "欧洲药品管理局（European Medicines Agency, EMA）"
+            }
+          ]
+        },
+        {
+          "slug": "unctad-maritime-transport-review-2026-south-south-trade-ifc-cad-social-bond-2026-11-28",
+          "translationKey": "unctad-maritime-transport-review-2026-south-south-trade-ifc-cad-social-bond-2026-11-28",
+          "category": "business",
+          "title": "联合国贸发会议《2026年海运述评》预警霍尔木兹受阻致海运量零增长而南南集装箱贸易激增12.1%，IFC完成7.5亿加元社会责任债交割",
+          "cover": "/news-media/2026-11-28/unctad-maritime-transport-review-2026-south-south-trade-ifc-cad-social-bond-2026-11-28-editorial.webp",
+          "coverSha256": "a3c4aa9863031f7d0ecdf74c043785b29ab852c45d0568c5517200850ebcd758",
+          "sourceUrls": [
+            "https://unctad.org/news/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty",
+            "https://unctad.org/news/south-south-container-trade-121-driving-nearly-third-global-growth-2025",
+            "https://www.worldbank.org/en/news/press-release/2026/11/17/ifc-returns-to-the-canadian-dollar-market-with-a-cad-750-million-social-bond"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-26",
+              "title": "Global maritime trade set to stall in 2026 amid shipping disruptions and trade uncertainty",
+              "url": "https://unctad.org/news/global-maritime-trade-set-stall-2026-amid-shipping-disruptions-and-trade-uncertainty",
+              "publisher": "联合国贸易和发展会议（UNCTAD）"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "South–South container trade up 12.1%, driving nearly a third of global growth in 2025",
+              "url": "https://unctad.org/news/south-south-container-trade-121-driving-nearly-third-global-growth-2025",
+              "publisher": "联合国贸易和发展会议（UNCTAD）"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "IFC Returns to the Canadian Dollar Market with a CAD 750 Million Social Bond",
+              "url": "https://www.worldbank.org/en/news/press-release/2026/11/17/ifc-returns-to-the-canadian-dollar-market-with-a-cad-750-million-social-bond",
+              "publisher": "国际金融公司（IFC / World Bank Group）"
+            }
+          ]
+        },
+        {
+          "slug": "ilo-actrav-ituc-universal-social-protection-2027-uk-submarine-gateway-workforce-2026-11-28",
+          "translationKey": "ilo-actrav-ituc-universal-social-protection-2027-uk-submarine-gateway-workforce-2026-11-28",
+          "category": "work-life",
+          "title": "国际劳工组织与国际工会联合会确立2027年全民社会保护优先议程，英国签署80亿英镑核潜艇维护协议新增5500个技能与学徒岗位",
+          "cover": "/news-media/2026-11-28/ilo-actrav-ituc-universal-social-protection-2027-uk-submarine-gateway-workforce-2026-11-28.jpg",
+          "coverSha256": "d6bbc8c64e4d45cac105be4d31490a9709fcb16b39e8679c729f821af63012fa",
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/trade-unions-set-priorities-universal-social-protection-ahead-2027",
+            "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
+            "https://www.gov.uk/government/news/scottish-secretary-welcomes-8-billion-submarine-investment"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "title": "Trade unions set priorities for universal social protection ahead of the 2027 International Labour Conference",
+              "url": "https://www.ilo.org/resource/news/trade-unions-set-priorities-universal-social-protection-ahead-2027",
+              "publisher": "国际劳工组织（ILO）"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "Major £8 billion investment to upgrade UK nuclear submarine availability and warfighting readiness",
+              "url": "https://www.gov.uk/government/news/major-8-billion-investment-to-upgrade-uk-nuclear-submarine-availability-and-warfighting-readiness",
+              "publisher": "英国国防部与国防核企业（UK Ministry of Defence & Defence Nuclear Enterprise）"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "Scottish Secretary welcomes £8 billion submarine investment",
+              "url": "https://www.gov.uk/government/news/scottish-secretary-welcomes-8-billion-submarine-investment",
+              "publisher": "英国苏格兰事务大臣办公室（Scotland Office）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-moj-anti-slapp-bill-second-reading-planning-inspectorate-section-62a-portal-2026-11-28",
+          "translationKey": "uk-moj-anti-slapp-bill-second-reading-planning-inspectorate-section-62a-portal-2026-11-28",
+          "category": "current-affairs",
+          "title": "英国下议院二读通过《反针对公众参与的战略性诉讼法案》全面遏制恶意封口诉讼，规划督察署同步上线第62A条规划申请公众评议平台",
+          "cover": "/news-media/2026-11-28/uk-moj-anti-slapp-bill-second-reading-planning-inspectorate-section-62a-portal-2026-11-28-editorial.webp",
+          "coverSha256": "54b29ac3e4134ab29b17fbebe602a607386e334d0c9c85cb7393abeb026f7a77",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/new-protections-will-stop-powerful-figures-silencing-scrutiny",
+            "https://www.gov.uk/government/news/new-online-service-launches-for-viewing-and-commenting-on-section-62a-planning-applications"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "title": "New protections will stop powerful figures silencing scrutiny",
+              "url": "https://www.gov.uk/government/news/new-protections-will-stop-powerful-figures-silencing-scrutiny",
+              "publisher": "英国司法部（UK Ministry of Justice）"
+            },
+            {
+              "date": "2026-11-27",
+              "title": "New online service launches for viewing and commenting on Section 62a planning applications",
+              "url": "https://www.gov.uk/government/news/new-online-service-launches-for-viewing-and-commenting-on-section-62a-planning-applications",
+              "publisher": "英国规划督察署（Planning Inspectorate）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-desnz-ar8-clean-power-auction-rooftop-solar-record-2026-11-28",
+          "translationKey": "uk-desnz-ar8-clean-power-auction-rooftop-solar-record-2026-11-28",
+          "category": "energy",
+          "title": "英国启动第八轮差价合约清洁电力拍卖，2026年全英认证屋顶光伏安装量突破27万套连破六年纪录",
+          "cover": "/news-media/2026-11-28/uk-desnz-ar8-clean-power-auction-rooftop-solar-record-2026-11-28-editorial.webp",
+          "coverSha256": "ebfe49b4643f93f673a30aaf741bd045f3424c4e47a2237ebace82bfc706bacc",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/new-clean-power-renewables-auction-launched-to-lower-bills",
+            "https://www.gov.uk/government/news/sports-stadiums-and-supermarkets-drive-2026-solar-revolution"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-19",
+              "title": "New clean power renewables auction launched to lower bills",
+              "url": "https://www.gov.uk/government/news/new-clean-power-renewables-auction-launched-to-lower-bills",
+              "publisher": "英国能源安全与净零部（DESNZ）"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "Sports stadiums and supermarkets drive 2026 solar revolution",
+              "url": "https://www.gov.uk/government/news/sports-stadiums-and-supermarkets-drive-2026-solar-revolution",
+              "publisher": "英国能源安全与净零部（DESNZ）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-11-29",
+      "publishedAt": "2026-11-29",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-11-29.json",
+      "mediaProvenanceFile": "docs/news-media/2026-11-29/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29",
+          "translationKey": "uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29",
+          "category": "technology",
+          "title": "英国DWP联合NCSC启动网络事件应急响应，美加安全机构紧急通报Java4Shell虚拟机高危漏洞",
+          "cover": "/news-media/2026-11-29/uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29-editorial.webp",
+          "coverSha256": "e8049fbb659bba5ff55b516aa2f022414693b7a88ae98a58deee1d85b5354f0d",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+            "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-28",
+              "title": "Temporary disruption to some DWP online services",
+              "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+              "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+            },
+            {
+              "date": "2026-11-17",
+              "title": "Critical Java Vulnerability Requires Immediate Patching",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+              "publisher": "美国网络安全和基础设施安全局与加拿大网络安全中心（U.S. CISA & Canadian Centre for Cyber Security）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29",
+          "translationKey": "uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29",
+          "category": "innovation",
+          "title": "英国MHRA批准双特异性抗体Linvoseltamab治疗多发性骨髓瘤，WIPO推进PCT国际检索体系升级",
+          "cover": "/news-media/2026-11-29/uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29-editorial.webp",
+          "coverSha256": "e48c277cadafe25e2b20e7d959922a846f0ce57a0b2fafcc96595e64e245ea91",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
+            "https://www.wipo.int/en/web/pct-system/w/pct-newsletter-11/2026-november-2026-"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "title": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
+              "url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
+              "publisher": "英国药品和保健品管理局（MHRA）"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "PCT Newsletter No. 11/2026 (November 2026)",
+              "url": "https://www.wipo.int/en/web/pct-system/w/pct-newsletter-11/2026-november-2026-",
+              "publisher": "世界知识产权组织（WIPO）"
+            }
+          ]
+        },
+        {
+          "slug": "imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29",
+          "translationKey": "imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29",
+          "category": "business",
+          "title": "IMF发布土耳其2026年第四条款磋商反通胀与2%财政整固建议，德国向世贸组织全球信托基金注资50万欧元",
+          "cover": "/news-media/2026-11-29/imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29-editorial.webp",
+          "coverSha256": "45b252740184c70626b65788c01cb72840eb6b9e033a0324e1d139c54f2822f3",
+          "sourceUrls": [
+            "https://www.imf.org/en/news/articles/2026/11/27/cs-2026-11-27-republic-turkiye-staff-concluding-statement-2026-article-iv-mission",
+            "https://www.wto.org/english/news_e/news26_e/tech_09nov26_543_e.htm"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "title": "Republic of Türkiye: Staff Concluding Statement of the 2026 Article IV Mission",
+              "url": "https://www.imf.org/en/news/articles/2026/11/27/cs-2026-11-27-republic-turkiye-staff-concluding-statement-2026-article-iv-mission",
+              "publisher": "国际货币基金组织（IMF）"
+            },
+            {
+              "date": "2026-11-09",
+              "title": "Germany contributes EUR 500,000 to strengthen developing economies' trade capacity",
+              "url": "https://www.wto.org/english/news_e/news26_e/tech_09nov26_543_e.htm",
+              "publisher": "世界贸易组织（WTO）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29",
+          "translationKey": "uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29",
+          "category": "work-life",
+          "title": "英国推出1600亿英镑DB养老金盈余释放新规，并全面升级“残障自信”雇主认证与第三方核查体系",
+          "cover": "/news-media/2026-11-29/uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29-editorial.webp",
+          "coverSha256": "c3d06d448bc3a32ecd27b0bfcafae383b464e92e5d9d3959709065bd3b984175",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses",
+            "https://www.gov.uk/government/news/disability-confident-shake-up-gives-disabled-people-a-greater-say"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-24",
+              "title": "UK economy and savers to benefit from new flexibilities over £160 billion pension surpluses",
+              "url": "https://www.gov.uk/government/news/uk-economy-and-savers-to-benefit-from-new-flexibilities-over-160-billion-pension-surpluses",
+              "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "Disability Confident shake-up gives disabled people a greater say",
+              "url": "https://www.gov.uk/government/news/disability-confident-shake-up-gives-disabled-people-a-greater-say",
+              "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29",
+          "translationKey": "uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29",
+          "category": "current-affairs",
+          "title": "英国8.74亿英镑露宿者安置计划首月帮助3276人脱离街头，并投入2700万英镑启动Thrive反网络暴力项目",
+          "cover": "/news-media/2026-11-29/uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29.jpg",
+          "coverSha256": "03b0e9f9d74c9dd286fbd460a035654c551ff1b090ecd682a95d7de1d12de564",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
+            "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-27",
+              "title": "Thousands sleeping rough offered a route off the streets",
+              "url": "https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
+              "publisher": "英国住房、社区和地方政府部（Ministry of Housing, Communities and Local Government, MHCLG）"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "UK cracks down on online abuse ahead of international summit seeking to end violence against women and girls",
+              "url": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
+              "publisher": "英国外交、联邦和发展事务部（FCDO）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29",
+          "translationKey": "uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29",
+          "category": "energy",
+          "title": "英国启动125吉瓦电网并网积压清理与公用事业强化监管，欧盟ACER披露120亿欧元电力支持支出并升级电网网络安全指标",
+          "cover": "/news-media/2026-11-29/uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29.jpg",
+          "coverSha256": "8d9ba528a38d5b56909065e279ea753e018f07dc33bb5c12cd327a07469c771b",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities",
+            "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
+            "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-25",
+              "title": "Government unveils shift towards public control of vital utilities",
+              "url": "https://www.gov.uk/government/news/government-unveils-shift-towards-public-control-of-vital-utilities",
+              "publisher": "英国内阁办公厅与首席国务大臣（UK Cabinet Office & First Secretary of State）"
+            },
+            {
+              "date": "2026-11-19",
+              "title": "EU spending on electricity support measures reaches €12 billion in 2025 as reliance grows",
+              "url": "https://www.acer.europa.eu/news/eu-spending-electricity-support-measures-reaches-eur12-billion-2025-reliance-grows",
+              "publisher": "欧盟能源监管机构合作署（ACER）"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "ACER updates guidance to track cybersecurity performance in EU electricity networks",
+              "url": "https://www.acer.europa.eu/news/acer-updates-guidance-track-cybersecurity-performance-eu-electricity-networks",
+              "publisher": "欧盟能源监管机构合作署（ACER）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-11-30",
+      "publishedAt": "2026-11-30",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-11-30.json",
+      "mediaProvenanceFile": "docs/news-media/2026-11-30/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30",
+          "translationKey": "uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30",
+          "category": "technology",
+          "title": "英国与挪威签署人工智能主权算力与防务评测联合意向声明，欧空局完成MAAP地球观测算法云平台双节点升级",
+          "cover": "/news-media/2026-11-30/uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30-editorial.webp",
+          "coverSha256": "8a34254b1e9a4e4bac7172ee9285458fd4747ef4d3d4c4d7a0b7766bf310a258",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/united-kingdom-norway-joint-statement-of-intent-on-artificial-intelligence",
+            "https://earth.esa.int/eogateway/news/maintenance-on-esa-maap-product-algorithm-laboratory-pal-on-23-november-2026",
+            "https://earth.esa.int/eogateway/news/maintenance-on-esa-maap-explorer-on-24-november-2026"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-12",
+              "title": "United Kingdom-Norway Joint Statement of intent on Artificial Intelligence",
+              "url": "https://www.gov.uk/government/news/united-kingdom-norway-joint-statement-of-intent-on-artificial-intelligence",
+              "publisher": "英国内阁办公厅与挪威数字化和公共治理部"
+            },
+            {
+              "date": "2026-11-20",
+              "title": "Maintenance on ESA MAAP Product Algorithm Laboratory (PAL) on 23 November 2026",
+              "url": "https://earth.esa.int/eogateway/news/maintenance-on-esa-maap-product-algorithm-laboratory-pal-on-23-november-2026",
+              "publisher": "欧洲航天局地球观测门户（ESA Earth Online）"
+            },
+            {
+              "date": "2026-11-21",
+              "title": "Maintenance on ESA MAAP Explorer on 24 November 2026",
+              "url": "https://earth.esa.int/eogateway/news/maintenance-on-esa-maap-explorer-on-24-november-2026",
+              "publisher": "欧洲航天局地球观测门户（ESA Earth Online）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30",
+          "translationKey": "uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30",
+          "category": "innovation",
+          "title": "英国动植物卫生局拓展四轨民营实验室抗微生物药物耐药性监测，产权组织发布硬科技初创专利报告并共建阿尔及利亚商企知识产权中心",
+          "cover": "/news-media/2026-11-30/uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30-editorial.webp",
+          "coverSha256": "b29dd798daa7a82fd2462073dd6ab2f34b489c74b79689093fcfb2cf1a614a48",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/apha-marks-world-amr-awareness-week-2026",
+            "https://www.wipo.int/en/web/patent-analytics/w/news/2026/launch-of-the-wipo-technology-spark-report-on-patenting-in-deep-science-startups-and-spinouts",
+            "https://www.wipo.int/en/web/business/w/news/2026/wipo-and-algeria-venture-join-forces-to-launch-a-joint-ip-for-business-center-for-algerian-startups-and-smes"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-19",
+              "title": "APHA marks World AMR Awareness Week 2026",
+              "url": "https://www.gov.uk/government/news/apha-marks-world-amr-awareness-week-2026",
+              "publisher": "英国动植物卫生局（APHA / GOV.UK）"
+            },
+            {
+              "date": "2026-11-24",
+              "title": "Join us on November 26, 2026, for the launch of the WIPO Technology SPARK report on Patenting in Deep Science Startups and Spinouts",
+              "url": "https://www.wipo.int/en/web/patent-analytics/w/news/2026/launch-of-the-wipo-technology-spark-report-on-patenting-in-deep-science-startups-and-spinouts",
+              "publisher": "世界知识产权组织（WIPO）"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "WIPO and Algeria Venture Join Forces to Launch a Joint IP for Business Center for Algerian Startups and SMEs",
+              "url": "https://www.wipo.int/en/web/business/w/news/2026/wipo-and-algeria-venture-join-forces-to-launch-a-joint-ip-for-business-center-for-algerian-startups-and-smes",
+              "publisher": "世界知识产权组织（WIPO）"
+            }
+          ]
+        },
+        {
+          "slug": "unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30",
+          "translationKey": "unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30",
+          "category": "business",
+          "title": "联合国贸发会议推出南南合作SDG统计核算体系课程，英国政府精算师部上线覆盖1500万成员的公共养老金估值中枢",
+          "cover": "/news-media/2026-11-30/unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30-editorial.webp",
+          "coverSha256": "43e4b5ec7c4055864449b8d883f9eb19025960fe8a9bdcdb26af093f8db29fca",
+          "sourceUrls": [
+            "https://unctad.org/news/new-unctad-course-helps-measure-south-south-cooperation",
+            "https://www.gov.uk/government/news/gad-publishes-pension-valuation-reports-on-new-online"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-17",
+              "title": "New UNCTAD course helps measure South-South cooperation",
+              "url": "https://unctad.org/news/new-unctad-course-helps-measure-south-south-cooperation",
+              "publisher": "联合国贸易和发展会议（UNCTAD）"
+            },
+            {
+              "date": "2026-11-26",
+              "title": "GAD publishes pension valuation reports on new online hub",
+              "url": "https://www.gov.uk/government/news/gad-publishes-pension-valuation-reports-on-new-online",
+              "publisher": "英国政府精算师部（GAD / GOV.UK）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30",
+          "translationKey": "uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30",
+          "category": "work-life",
+          "title": "英国响应米尔本审查启动青年就业新契约，向全英推广覆盖9万名青年的六个月全额带薪工作保障计划",
+          "cover": "/news-media/2026-11-30/uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30-editorial.webp",
+          "coverSha256": "c1f6b5c53dc30c2a5f777b1ff576671e4194625d256714d4519ccb56749a3048",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure",
+            "https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-17",
+              "title": "Government commits to new settlement for young people and to invest in success rather than pay for failure",
+              "url": "https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure",
+              "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+            },
+            {
+              "date": "2026-11-16",
+              "title": "90,000 young people furthest from work to be given guaranteed job, no matter where they live",
+              "url": "https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live",
+              "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30",
+          "translationKey": "uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30",
+          "category": "current-affairs",
+          "title": "英国《阿瓦布法》第二阶段今日正式生效覆盖400万社会住房租户，英国外交部启动325万英镑西巴尔干和平稳定基金招标",
+          "cover": "/news-media/2026-11-30/uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30-editorial.webp",
+          "coverSha256": "c8baea19beb38ee7132ea965098e6682841526a3aa9bcb09559724db2f2a3900",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/safer-homes-for-4m-tenants-with-quicker-action-on-dangerous-homes",
+            "https://www.gov.uk/government/news/foundations-for-stability-programme-call-for-proposals-kosovo"
+          ],
+          "sources": [
+            {
+              "date": "2026-07-13",
+              "title": "Safer homes for 4m tenants with quicker action on dangerous homes",
+              "url": "https://www.gov.uk/government/news/safer-homes-for-4m-tenants-with-quicker-action-on-dangerous-homes",
+              "publisher": "英国住房、社区和地方政府部（Ministry of Housing, Communities and Local Government, MHCLG）"
+            },
+            {
+              "date": "2026-11-18",
+              "title": "Foundations for Stability Programme: call for proposals Kosovo",
+              "url": "https://www.gov.uk/government/news/foundations-for-stability-programme-call-for-proposals-kosovo",
+              "publisher": "英国驻普里什蒂纳大使馆与英国外交部（British Embassy Pristina & FCDO）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30",
+          "translationKey": "uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30",
+          "category": "energy",
+          "title": "英国监管政策委员会发布《能源独立法案》最终影响评估独立审查意见，国际可再生能源署确立COP31终端电气化十年目标",
+          "cover": "/news-media/2026-11-30/uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30-editorial.webp",
+          "coverSha256": "47edb094356d60ef46dcfd8bf8fb5108acc07fefad9ca1d44ffd545839aacaf5",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/rpc-statement-impact-of-energy-independence-bill-from-desnz",
+            "https://www.irena.org/News/expertinsights/2026/Nov/IRENA-Director-General-COP31-will-be-remembered-for-opening-the-decade-of-electrification"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-26",
+              "title": "RPC statement: impact of Energy Independence Bill from DESNZ",
+              "url": "https://www.gov.uk/government/news/rpc-statement-impact-of-energy-independence-bill-from-desnz",
+              "publisher": "英国监管政策委员会（RPC / GOV.UK）"
+            },
+            {
+              "date": "2026-11-23",
+              "title": "IRENA Director-General: “COP31 will be remembered for opening the decade of electrification”",
+              "url": "https://www.irena.org/News/expertinsights/2026/Nov/IRENA-Director-General-COP31-will-be-remembered-for-opening-the-decade-of-electrification",
+              "publisher": "国际可再生能源署（IRENA）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-01",
+      "publishedAt": "2026-12-01",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-01.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-01/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01",
+          "translationKey": "uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01",
+          "category": "technology",
+          "title": "英国启动英马半导体产业链精准配对研究招标，内政部联合电信运营商依托AI反诈宪章年拦截逾10亿次诈骗通信",
+          "cover": "/news-media/2026-12-01/uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01-editorial.webp",
+          "coverSha256": "5517874ebefa14a213c0375e14aae752ec89f8168d4649726c95b7ecd12e6d45",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/invitation-to-tender-uk-malaysia-semiconductor-collaboration-and-company-matching-study",
+            "https://www.gov.uk/government/news/home-office-and-mobile-networks-dial-up-the-fight-against-fraud"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-18",
+              "title": "Invitation to tender: UK–Malaysia semiconductor collaboration and company matching study",
+              "url": "https://www.gov.uk/government/news/invitation-to-tender-uk-malaysia-semiconductor-collaboration-and-company-matching-study",
+              "publisher": "英国驻吉隆坡高级专员公署与英国外交部（British High Commission Kuala Lumpur & FCDO）"
+            },
+            {
+              "date": "2026-11-25",
+              "title": "Home Office and mobile networks dial up the fight against fraud",
+              "url": "https://www.gov.uk/government/news/home-office-and-mobile-networks-dial-up-the-fight-against-fraud",
+              "publisher": "英国内政部（UK Home Office）"
+            }
+          ]
+        },
+        {
+          "slug": "australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01",
+          "translationKey": "australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01",
+          "category": "innovation",
+          "title": "澳英发布第二届战略创新对话联合公报深化量子与基因组学协同，英国MHRA批准PD-1抑制剂Retifanlimab治疗晚期肛管癌",
+          "cover": "/news-media/2026-12-01/australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01-editorial.webp",
+          "coverSha256": "07e0208554ea4ff568c3276a31b7d7805ccf4d56b785a8544f113b82f98f4767",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/australia-united-kingdom-joint-communique-on-the-2nd-strategic-innovation-dialogue",
+            "https://www.gov.uk/government/news/mhra-approves-retifanlimab-zynyz-for-the-treatment-of-advanced-anal-cancer"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-18",
+              "title": "Australia-United Kingdom Joint Communiqué on the 2nd Strategic Innovation Dialogue",
+              "url": "https://www.gov.uk/government/news/australia-united-kingdom-joint-communique-on-the-2nd-strategic-innovation-dialogue",
+              "publisher": "英国商业、创新、科学与贸易部及澳大利亚工业、科学与资源部（UK Department for Business, Innovation, Science and Trade & Australian DISR）"
+            },
+            {
+              "date": "2026-11-11",
+              "title": "MHRA approves Retifanlimab (ZYNYZ) for the treatment of advanced anal cancer",
+              "url": "https://www.gov.uk/government/news/mhra-approves-retifanlimab-zynyz-for-the-treatment-of-advanced-anal-cancer",
+              "publisher": "英国药品和保健品管理局（MHRA）"
+            }
+          ]
+        },
+        {
+          "slug": "imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01",
+          "translationKey": "imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01",
+          "category": "business",
+          "title": "IMF执董会完成安哥拉2026年融资后评估警示顺周期赤字，英国公司注册处自12月1日起全面实行企业注销异议纯线上办理",
+          "cover": "/news-media/2026-12-01/imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01-editorial.webp",
+          "coverSha256": "9a5a22d8aead4dcdb3c3827e97ef9c5c9630475f06ebbae785aae1f69fa35c91",
+          "sourceUrls": [
+            "https://www.imf.org/en/news/articles/2026/11/30/pr26383-angola-imf-executive-board-concludes-2026-post-financing-assessment",
+            "https://www.gov.uk/government/news/objections-to-company-strike-off-to-be-submitted-online-only-from-1-december-2026"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-30",
+              "title": "IMF Executive Board Concludes 2026 Post-Financing Assessment with Angola",
+              "url": "https://www.imf.org/en/news/articles/2026/11/30/pr26383-angola-imf-executive-board-concludes-2026-post-financing-assessment",
+              "publisher": "国际货币基金组织（IMF）"
+            },
+            {
+              "date": "2026-09-01",
+              "title": "Objections to company strike off to be submitted online only from 1 December 2026",
+              "url": "https://www.gov.uk/government/news/objections-to-company-strike-off-to-be-submitted-online-only-from-1-december-2026",
+              "publisher": "英国公司注册处（Companies House / GOV.UK）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01",
+          "translationKey": "uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01",
+          "category": "work-life",
+          "title": "英国为18至24岁离院照护青年开通通用信贷首日工作保障绿色通道，教育部确认2027至2028学年助学贷款还款起征点",
+          "cover": "/news-media/2026-12-01/uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01-editorial.webp",
+          "coverSha256": "b5287d7cd17323fda15c0b665a4ee7d45750a099280bbac67a01ed335786ec24",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme",
+            "https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-30",
+              "title": "Care leavers to be fast-tracked into work through guaranteed jobs scheme",
+              "url": "https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme",
+              "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+            },
+            {
+              "date": "2026-11-12",
+              "title": "Student Loans Repayment Threshold Announcement",
+              "url": "https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement",
+              "publisher": "英国学生贷款公司与英国教育部及威尔士政府（Student Loans Company, Department for Education & Welsh Government）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01",
+          "translationKey": "uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01",
+          "category": "current-affairs",
+          "title": "英国内政部公布9558万英镑反针对妇女和女童暴力专项资金分配明细，Ofcom新规强制网络平台部署哈希匹配技术拦截违法内容",
+          "cover": "/news-media/2026-12-01/uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01-editorial.webp",
+          "coverSha256": "f9b57a1daf5e1752481508d3d2439f5b9e51acfd38d927765cb49390c112b841",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/nearly-100-million-boost-to-tackle-violence-against-women-and-girls",
+            "https://www.gov.uk/government/news/crackdown-on-child-sexual-abuse-material-as-new-laws-force-porn-sites-to-use-tech-to-clean-up-their-sites"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-30",
+              "title": "Nearly £100 million boost to tackle violence against women and girls",
+              "url": "https://www.gov.uk/government/news/nearly-100-million-boost-to-tackle-violence-against-women-and-girls",
+              "publisher": "英国内政部（UK Home Office & Minister Satvir Kaur MP）"
+            },
+            {
+              "date": "2026-11-16",
+              "title": "Crackdown on child sexual abuse material as new laws force porn sites to use tech to clean up their sites",
+              "url": "https://www.gov.uk/government/news/crackdown-on-child-sexual-abuse-material-as-new-laws-force-porn-sites-to-use-tech-to-clean-up-their-sites",
+              "publisher": "英国数字、文化、媒体和体育部与英国通信管理局（DCMS, Ofcom & Online Safety Minister Ian Murray MP）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01",
+          "translationKey": "uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01",
+          "category": "energy",
+          "title": "英国联合清洁能源巨头为NEET青年提供数万高薪培训岗位，欧盟ACER发布EU-Flex开源电力市场模型评估电网灵活性需求",
+          "cover": "/news-media/2026-12-01/uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01-editorial.webp",
+          "coverSha256": "d00318a21d19429a730a847bdaef2c6ae39d8e478f5ca0b0545621fa4ee54e15",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
+            "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model"
+          ],
+          "sources": [
+            {
+              "date": "2026-11-30",
+              "title": "Tens of thousands of clean energy roles for British NEETs",
+              "url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
+              "publisher": "英国能源安全与净零部及英国工作与养老金部（DESNZ & DWP）"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "Assessing EU electricity flexibility needs: a first look at ACER's open-source model",
+              "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
+              "publisher": "欧盟能源监管机构合作署（ACER）"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "issue": "2026-12-02",
       "publishedAt": "2026-12-02",
       "locales": [

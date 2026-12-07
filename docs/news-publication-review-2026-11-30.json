@@ -1,0 +1,29 @@
+{
+  "issue": "2026-11-30",
+  "reviewedAt": "2026-11-30T04:34:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30",
+    "uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30",
+    "unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30",
+    "uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30",
+    "uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30",
+    "uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30"
+  ],
+  "deferredCandidates": [
+    {
+      "slug": "uk-fsa-december-2026-board-meeting-papers-notice",
+      "category": "current-affairs",
+      "sourceUrl": "https://www.gov.uk/government/news/food-standards-agency-board-meeting-papers-published-for-december-2026",
+      "publishedAt": "2026-11-30",
+      "reason": "Routine publication of advance board agenda papers by the UK Food Standards Agency without newly enacted food-safety regulations."
+    },
+    {
+      "slug": "us-fcc-universal-licensing-system-scheduled-maintenance-2026-11",
+      "category": "technology",
+      "sourceUrl": "https://www.fcc.gov/licensing-databases/system-notifications",
+      "publishedAt": "2026-11-21",
+      "reason": "Routine administrative database maintenance window notice on the FCC Universal Licensing System without new spectrum policy rules."
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "issue": "2026-12-01",
+  "generatedAt": "2026-12-01T04:28:00Z",
+  "assets": [
+    {
+      "slug": "uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01",
+      "article": "uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-01/uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01-editorial.webp",
+      "publicPath": "/news-media/2026-12-01/uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01-editorial.webp",
+      "fileName": "uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01-editorial.webp",
+      "filename": "uk-malaysia-semiconductor-matching-home-office-telecoms-ai-fraud-charter-2026-12-01-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId10",
+      "docxMediaEntry": "word/media/image2.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 96896,
+      "byteSize": 96896,
+      "sha256": "5517874ebefa14a213c0375e14aae752ec89f8168d4649726c95b7ecd12e6d45",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国与马来西亚半导体供应链配对研究及英国电信行业AI反诈宪章治理主题，并非芯片工厂或通信监控中心现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国与马来西亚半导体供应链配对研究及英国电信行业AI反诈宪章治理主题，并非芯片工厂或通信监控中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國與馬來西亞半導體供應鏈配對研究及英國電信行業AI反詐憲章治理主題，並非晶片工廠或通信監控中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK-Malaysia semiconductor supply-chain matching study and UK telecommunications AI fraud charter enforcement, not a photograph of a semiconductor foundry or telecom operations center.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему британско-малайзийского исследования полупроводниковых цепочек поставок и применения ИИ для защиты британских телекоммуникационных сетей от мошенничества, не являющаяся фотографией фабрики.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'étude d'appariement de la chaîne d'approvisionnement en semi-conducteurs Royaume-Uni–Malaisie et la lutte anti-fraude par IA des opérateurs télécoms britanniques, et non une photographie d'usine."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国与马来西亚半导体供应链配对研究及英国电信行业AI反诈宪章治理主题，并非芯片工厂或通信监控中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國與馬來西亞半導體供應鏈配對研究及英國電信行業AI反詐憲章治理主題，並非晶片工廠或通信監控中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK-Malaysia semiconductor supply-chain matching study and UK telecommunications AI fraud charter enforcement, not a photograph of a semiconductor foundry or telecom operations center.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему британско-малайзийского исследования полупроводниковых цепочек поставок и применения ИИ для защиты британских телекоммуникационных сетей от мошенничества, не являющаяся фотографией фабрики.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'étude d'appariement de la chaîne d'approvisionnement en semi-conducteurs Royaume-Uni–Malaisie et la lutte anti-fraude par IA des opérateurs télécoms britanniques, et non une photographie d'usine."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing bilateral semiconductor supply-chain matching and telecom network anti-fraud charters: an unlabelled iridescent silicon wafer disc on a ceramic tray, a brushed-aluminum relay mast miniature, and a navy charter booklet. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-01 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-18",
+          "title": "Invitation to tender: UK–Malaysia semiconductor collaboration and company matching study",
+          "url": "https://www.gov.uk/government/news/invitation-to-tender-uk-malaysia-semiconductor-collaboration-and-company-matching-study",
+          "publisher": "英国驻吉隆坡高级专员公署与英国外交部（British High Commission Kuala Lumpur & FCDO）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "Home Office and mobile networks dial up the fight against fraud",
+          "url": "https://www.gov.uk/government/news/home-office-and-mobile-networks-dial-up-the-fight-against-fraud",
+          "publisher": "英国内政部（UK Home Office）"
+        }
+      ]
+    },
+    {
+      "slug": "australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01",
+      "article": "australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-01/australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01-editorial.webp",
+      "publicPath": "/news-media/2026-12-01/australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01-editorial.webp",
+      "fileName": "australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01-editorial.webp",
+      "filename": "australia-uk-2nd-strategic-innovation-dialogue-mhra-retifanlimab-zynyz-2026-12-01-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId11",
+      "docxMediaEntry": "word/media/image7.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 100484,
+      "byteSize": 100484,
+      "sha256": "07e0208554ea4ff568c3276a31b7d7805ccf4d56b785a8544f113b82f98f4767",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明澳英第二届战略创新对话科研合作与英国MHRA批准肿瘤免疫新药Retifanlimab主题，并非科研机构或临床医院现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明澳英第二届战略创新对话科研合作与英国MHRA批准肿瘤免疫新药Retifanlimab主题，并非科研机构或临床医院现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明澳英第二屆戰略創新對話科研合作與英國MHRA批准腫瘤免疫新藥Retifanlimab主題，並非科研機構或臨床醫院現場照片。",
+        "en": "AI-generated conceptual illustration depicting the Australia-UK 2nd Strategic Innovation Dialogue on genomics and quantum research alongside the UK MHRA approval of oncology immunotherapy retifanlimab, not a photograph of a laboratory or hospital.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему Стратегического инновационного диалога Австралии и Великобритании в области геномики и квантовых исследований, а также одобрения MHRA онкоиммунного препарата ретифанлимаб, не являющаяся фотографией клиники.",
+        "fr": "Illustration conceptuelle générée par IA illustrant le 2e Dialogue sur l'innovation stratégique Australie–Royaume-Uni en génomique et technologies quantiques ainsi que l'homologation du rétifanlimab par la MHRA, et non une photographie de laboratoire."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明澳英第二届战略创新对话科研合作与英国MHRA批准肿瘤免疫新药Retifanlimab主题，并非科研机构或临床医院现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明澳英第二屆戰略創新對話科研合作與英國MHRA批准腫瘤免疫新藥Retifanlimab主題，並非科研機構或臨床醫院現場照片。",
+        "en": "AI-generated conceptual illustration depicting the Australia-UK 2nd Strategic Innovation Dialogue on genomics and quantum research alongside the UK MHRA approval of oncology immunotherapy retifanlimab, not a photograph of a laboratory or hospital.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему Стратегического инновационного диалога Австралии и Великобритании в области геномики и квантовых исследований, а также одобрения MHRA онкоиммунного препарата ретифанлимаб, не являющаяся фотографией клиники.",
+        "fr": "Illustration conceptuelle générée par IA illustrant le 2e Dialogue sur l'innovation stratégique Australie–Royaume-Uni en génomique et technologies quantiques ainsi que l'homologation du rétifanlimab par la MHRA, et non une photographie de laboratoire."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing bilateral strategic innovation dialogue and targeted oncology immunotherapy approval: two sealed clear glass clinical vials without labels, a walnut-handle optical magnifying glass, and an ivory communiqué folder. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-01 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-18",
+          "title": "Australia-United Kingdom Joint Communiqué on the 2nd Strategic Innovation Dialogue",
+          "url": "https://www.gov.uk/government/news/australia-united-kingdom-joint-communique-on-the-2nd-strategic-innovation-dialogue",
+          "publisher": "英国商业、创新、科学与贸易部及澳大利亚工业、科学与资源部（UK Department for Business, Innovation, Science and Trade & Australian DISR）"
+        },
+        {
+          "date": "2026-11-11",
+          "title": "MHRA approves Retifanlimab (ZYNYZ) for the treatment of advanced anal cancer",
+          "url": "https://www.gov.uk/government/news/mhra-approves-retifanlimab-zynyz-for-the-treatment-of-advanced-anal-cancer",
+          "publisher": "英国药品和保健品管理局（MHRA）"
+        }
+      ]
+    },
+    {
+      "slug": "imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01",
+      "article": "imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01",
+      "category": "business",
+      "localPath": "/news-media/2026-12-01/imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01-editorial.webp",
+      "publicPath": "/news-media/2026-12-01/imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01-editorial.webp",
+      "fileName": "imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01-editorial.webp",
+      "filename": "imf-angola-2026-post-financing-assessment-uk-companies-house-digital-strike-off-2026-12-01-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId12",
+      "docxMediaEntry": "word/media/image1.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 59026,
+      "byteSize": 59026,
+      "sha256": "9a5a22d8aead4dcdb3c3827e97ef9c5c9630475f06ebbae785aae1f69fa35c91",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际货币基金组织安哥拉2026年融资后评估与英国商事登记注销异议全面数字化治理主题，并非金融机构或政务大厅现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织安哥拉2026年融资后评估与英国商事登记注销异议全面数字化治理主题，并非金融机构或政务大厅现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織安哥拉2026年融資後評估與英國商事登記註銷異議全面數位化治理主題，並非金融機構或政務大廳現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the IMF 2026 Post-Financing Assessment for Angola and UK Companies House digital corporate registry compliance; not an office photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует постпрограммную макроэкономическую оценку Анголы МВФ и цифровизацию корпоративного реестра Companies House; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente l’évaluation post-financement du FMI pour l’Angola et la dématérialisation intégrale des oppositions au registre britannique Companies House ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明国际货币基金组织安哥拉2026年融资后评估与英国商事登记注销异议全面数字化治理主题，并非金融机构或政务大厅现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際貨幣基金組織安哥拉2026年融資後評估與英國商事登記註銷異議全面數位化治理主題，並非金融機構或政務大廳現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the IMF 2026 Post-Financing Assessment for Angola and UK Companies House digital corporate registry compliance; not an office photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует постпрограммную макроэкономическую оценку Анголы МВФ и цифровизацию корпоративного реестра Companies House; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente l’évaluation post-financement du FMI pour l’Angola et la dématérialisation intégrale des oppositions au registre britannique Companies House ; il ne s’agit pas d’une photographie."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing sovereign post-financing macroeconomic surveillance and mandatory digital corporate registry compliance: a matte slate-blue cylindrical drum miniature without labels, two smooth brushed-metal reserve cylinders, and an ivory corporate ledger. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-01 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-30",
+          "title": "IMF Executive Board Concludes 2026 Post-Financing Assessment with Angola",
+          "url": "https://www.imf.org/en/news/articles/2026/11/30/pr26383-angola-imf-executive-board-concludes-2026-post-financing-assessment",
+          "publisher": "国际货币基金组织（IMF）"
+        },
+        {
+          "date": "2026-09-01",
+          "title": "Objections to company strike off to be submitted online only from 1 December 2026",
+          "url": "https://www.gov.uk/government/news/objections-to-company-strike-off-to-be-submitted-online-only-from-1-december-2026",
+          "publisher": "英国公司注册处（Companies House / GOV.UK）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01",
+      "article": "uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-01/uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01-editorial.webp",
+      "publicPath": "/news-media/2026-12-01/uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01-editorial.webp",
+      "fileName": "uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01-editorial.webp",
+      "filename": "uk-dwp-care-leavers-day-one-jobs-guarantee-dfe-student-loan-thresholds-2026-12-01-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId13",
+      "docxMediaEntry": "word/media/image9.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 76472,
+      "byteSize": 76472,
+      "sha256": "b5287d7cd17323fda15c0b665a4ee7d45750a099280bbac67a01ed335786ec24",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国离院照护青年首日工作保障计划直通机制与2027至2028财年助学贷款还款门槛调整主题，并非就业服务机构或高校现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国离院照护青年首日工作保障计划直通机制与2027至2028财年助学贷款还款门槛调整主题，并非就业服务机构或高校现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國離院照護青年首日工作保障計畫直通機制與2027至2028財年助學貸款還款門檻調整主題，並非就業服務機構或高校現場照片。",
+        "en": "AI-generated conceptual illustration depicting UK Day-One Jobs Guarantee access for young care leavers and the 2027-28 student loan repayment threshold adjustments, not a photograph of an employment office or university.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему ускоренного доступа выпускников социальных учреждений Великобритании к программе гарантированной работы и параметров погашения студенческих кредитов на 2027–2028 годы, не являющаяся фотографией вуза.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'accès accéléré dès le premier jour à la garantie d'emploi britannique pour les jeunes sortant de l'aide sociale et la révision des seuils de remboursement des prêts étudiants 2027-2028, et non une photographie d'université."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国离院照护青年首日工作保障计划直通机制与2027至2028财年助学贷款还款门槛调整主题，并非就业服务机构或高校现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國離院照護青年首日工作保障計畫直通機制與2027至2028財年助學貸款還款門檻調整主題，並非就業服務機構或高校現場照片。",
+        "en": "AI-generated conceptual illustration depicting UK Day-One Jobs Guarantee access for young care leavers and the 2027-28 student loan repayment threshold adjustments, not a photograph of an employment office or university.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему ускоренного доступа выпускников социальных учреждений Великобритании к программе гарантированной работы и параметров погашения студенческих кредитов на 2027–2028 годы, не являющаяся фотографией вуза.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'accès accéléré dès le premier jour à la garantie d'emploi britannique pour les jeunes sortant de l'aide sociale et la révision des seuils de remboursement des prêts étudiants 2027-2028, et non une photographie d'université."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing day-one guaranteed jobs for care leavers and higher-education student loan repayment thresholds: a matte deep-navy academic mortarboard cap miniature without emblems, a warm-wood desk tray block, and a kraft career folder. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-01 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-30",
+          "title": "Care leavers to be fast-tracked into work through guaranteed jobs scheme",
+          "url": "https://www.gov.uk/government/news/care-leavers-to-be-fast-tracked-into-work-through-guaranteed-jobs-scheme",
+          "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+        },
+        {
+          "date": "2026-11-12",
+          "title": "Student Loans Repayment Threshold Announcement",
+          "url": "https://www.gov.uk/government/news/student-loans-repayment-threshold-announcement",
+          "publisher": "英国学生贷款公司与英国教育部及威尔士政府（Student Loans Company, Department for Education & Welsh Government）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01",
+      "article": "uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-01/uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01-editorial.webp",
+      "publicPath": "/news-media/2026-12-01/uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01-editorial.webp",
+      "fileName": "uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01-editorial.webp",
+      "filename": "uk-home-office-95m-vawg-perpetrator-helpline-fund-dcms-ofcom-hash-matching-2026-12-01-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId14",
+      "docxMediaEntry": "word/media/image8.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 72476,
+      "byteSize": 72476,
+      "sha256": "f9b57a1daf5e1752481508d3d2439f5b9e51acfd38d927765cb49390c112b841",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国内政部9558万英镑反暴力干预资金配置与Ofcom强制网络平台部署哈希匹配算法清理违法内容主题，并非司法机构或监管部门现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国内政部9558万英镑反暴力干预资金配置与Ofcom强制网络平台部署哈希匹配算法清理违法内容主题，并非司法机构或监管部门现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國內政部9558萬英鎊反暴力干預資金配置與Ofcom強制網路平台部署雜湊匹配演算法清理違法內容主題，並非司法機構或監管部門現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK Home Office £95.58 million VAWG intervention and helpline funding allocations alongside Ofcom's mandatory hash-matching online safety rules, not a photograph of a court or regulator.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему распределения 95,58 млн фунтов МВД Великобритании на защиту от насилия и обязательного внедрения алгоритмов хеш-сопоставления по правилам Ofcom, не являющаяся фотографией ведомства.",
+        "fr": "Illustration conceptuelle générée par IA illustrant la répartition des 95,58 millions de livres du Home Office britannique contre les violences faites aux femmes et l'obligation de hachage numérique imposée par l'Ofcom, et non une photographie de tribunal."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国内政部9558万英镑反暴力干预资金配置与Ofcom强制网络平台部署哈希匹配算法清理违法内容主题，并非司法机构或监管部门现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國內政部9558萬英鎊反暴力干預資金配置與Ofcom強制網路平台部署雜湊匹配演算法清理違法內容主題，並非司法機構或監管部門現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK Home Office £95.58 million VAWG intervention and helpline funding allocations alongside Ofcom's mandatory hash-matching online safety rules, not a photograph of a court or regulator.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему распределения 95,58 млн фунтов МВД Великобритании на защиту от насилия и обязательного внедрения алгоритмов хеш-сопоставления по правилам Ofcom, не являющаяся фотографией ведомства.",
+        "fr": "Illustration conceptuelle générée par IA illustrant la répartition des 95,58 millions de livres du Home Office britannique contre les violences faites aux femmes et l'obligation de hachage numérique imposée par l'Ofcom, et non une photographie de tribunal."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing prevention helpline funding and mandatory hash-matching online safety technology duties: a matte grey-blue ceramic shield plaque without crests, a translucent frosted-glass optical filter block, and a navy statutory volume. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-01 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-30",
+          "title": "Nearly £100 million boost to tackle violence against women and girls",
+          "url": "https://www.gov.uk/government/news/nearly-100-million-boost-to-tackle-violence-against-women-and-girls",
+          "publisher": "英国内政部（UK Home Office & Minister Satvir Kaur MP）"
+        },
+        {
+          "date": "2026-11-16",
+          "title": "Crackdown on child sexual abuse material as new laws force porn sites to use tech to clean up their sites",
+          "url": "https://www.gov.uk/government/news/crackdown-on-child-sexual-abuse-material-as-new-laws-force-porn-sites-to-use-tech-to-clean-up-their-sites",
+          "publisher": "英国数字、文化、媒体和体育部与英国通信管理局（DCMS, Ofcom & Online Safety Minister Ian Murray MP）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01",
+      "article": "uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-01/uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01-editorial.webp",
+      "publicPath": "/news-media/2026-12-01/uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01-editorial.webp",
+      "fileName": "uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01-editorial.webp",
+      "filename": "uk-desnz-clean-energy-neet-workforce-plan-acer-eu-flex-open-source-model-2026-12-01-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId15",
+      "docxMediaEntry": "word/media/image10.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 98254,
+      "byteSize": 98254,
+      "sha256": "d00318a21d19429a730a847bdaef2c6ae39d8e478f5ca0b0545621fa4ee54e15",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国清洁能源行业青年就业培训计划与欧盟ACER开源电力灵活性模型EU-Flex主题，并非风电场或电网调度中心现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国清洁能源行业青年就业培训计划与欧盟ACER开源电力灵活性模型EU-Flex主题，并非风电场或电网调度中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國清潔能源行業青年就業培訓計畫與歐盟ACER開源電力靈活性模型EU-Flex主題，並非風電場或電網調度中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK clean-energy workforce and apprenticeship commitments for NEET youth alongside the European Union ACER open-source EU-Flex electricity flexibility model, not a photograph of a wind farm or grid control center.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему британской программы подготовки кадров для чистой энергетики из числа молодежи NEET и европейской открытой модели гибкости электросетей ACER EU-Flex, не являющаяся фотографией электростанции.",
+        "fr": "Illustration conceptuelle générée par IA illustrant le plan britannique d'emplois et d'apprentissages dans l'énergie propre pour les jeunes NEET ainsi que le modèle open-source de flexibilité électrique EU-Flex de l'ACER, et non une photographie de parc éolien."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国清洁能源行业青年就业培训计划与欧盟ACER开源电力灵活性模型EU-Flex主题，并非风电场或电网调度中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國清潔能源行業青年就業培訓計畫與歐盟ACER開源電力靈活性模型EU-Flex主題，並非風電場或電網調度中心現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK clean-energy workforce and apprenticeship commitments for NEET youth alongside the European Union ACER open-source EU-Flex electricity flexibility model, not a photograph of a wind farm or grid control center.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему британской программы подготовки кадров для чистой энергетики из числа молодежи NEET и европейской открытой модели гибкости электросетей ACER EU-Flex, не являющаяся фотографией электростанции.",
+        "fr": "Illustration conceptuelle générée par IA illustrant le plan britannique d'emplois et d'apprentissages dans l'énergie propre pour les jeunes NEET ainsi que le modèle open-source de flexibilité électrique EU-Flex de l'ACER, et non une photographie de parc éolien."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing clean energy youth workforce mobilization and open-source European grid flexibility modeling: a matte sage-green miniature battery storage cabinet, a white ceramic high-voltage insulator on a copper pin, and an open kraft notebook. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-01 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-30",
+          "title": "Tens of thousands of clean energy roles for British NEETs",
+          "url": "https://www.gov.uk/government/news/tens-of-thousands-of-clean-energy-roles-for-british-neets",
+          "publisher": "英国能源安全与净零部及英国工作与养老金部（DESNZ & DWP）"
+        },
+        {
+          "date": "2026-11-05",
+          "title": "Assessing EU electricity flexibility needs: a first look at ACER's open-source model",
+          "url": "https://www.acer.europa.eu/news/assessing-eu-electricity-flexibility-needs-first-look-acers-open-source-model",
+          "publisher": "欧盟能源监管机构合作署（ACER）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

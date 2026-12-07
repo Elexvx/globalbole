@@ -1,0 +1,29 @@
+{
+  "issue": "2026-11-29",
+  "reviewedAt": "2026-11-29T04:31:00Z",
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-dwp-ncsc-cyber-incident-response-cisa-java4shell-hotspot-jvm-alert-2026-11-29",
+    "uk-mhra-linvoseltamab-lynozyfic-myeloma-approval-wipo-pct-mia33-2026-11-29",
+    "imf-turkiye-2026-article-iv-mission-wto-germany-global-trust-fund-2026-11-29",
+    "uk-dwp-160-billion-db-pension-surplus-reforms-disability-confident-overhaul-2026-11-29",
+    "uk-mhclg-874m-rough-sleeping-accommodation-fcdo-27m-thrive-online-safety-2026-11-29",
+    "uk-cabinet-office-125gw-grid-backlog-reform-acer-eu-12b-electricity-support-cyber-2026-11-29"
+  ],
+  "deferredCandidates": [
+    {
+      "slug": "ema-pms-product-ui-and-api-technical-clinic-2026-11",
+      "category": "innovation",
+      "sourceUrl": "https://www.ema.europa.eu/en/events/pms-qa-clinic-product-user-interface-pui-application-programming-interface-api-november-2026",
+      "publishedAt": "2026-11-23",
+      "reason": "Routine technical Q&A webinar clinic on Product Management Service PUI and API interfaces without new marketing authorizations or safety referrals."
+    },
+    {
+      "slug": "oecd-economic-survey-indonesia-2026-media-advisory",
+      "category": "business",
+      "sourceUrl": "https://www.oecd.org/en/about/news/media-advisories/2026/11/oecd-economic-survey-of-indonesia-2026-thursday-26-november.html",
+      "publishedAt": "2026-11-23",
+      "reason": "Advance media launch schedule advisory ahead of the Indonesia survey briefing rather than a full quantitative statistical dataset release."
+    }
+  ]
+}

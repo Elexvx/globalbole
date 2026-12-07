@@ -1,0 +1,343 @@
+{
+  "issue": "2026-11-30",
+  "generatedAt": "2026-11-30T04:34:00Z",
+  "assets": [
+    {
+      "slug": "uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30",
+      "article": "uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30",
+      "category": "technology",
+      "localPath": "/news-media/2026-11-30/uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30-editorial.webp",
+      "publicPath": "/news-media/2026-11-30/uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30-editorial.webp",
+      "fileName": "uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30-editorial.webp",
+      "filename": "uk-norway-ai-joint-intent-esa-maap-earth-observation-algorithm-platform-2026-11-30-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId14",
+      "docxMediaEntry": "word/media/image9.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 95806,
+      "byteSize": 95806,
+      "sha256": "8a34254b1e9a4e4bac7172ee9285458fd4747ef4d3d4c4d7a0b7766bf310a258",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英挪跨境主权AI算力安全协议与欧空局MAAP天基遥感算法云平台升级主题，并非算力中心或地面站现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英挪跨境主权AI算力安全协议与欧空局MAAP天基遥感算法云平台升级主题，并非算力中心或地面站现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英挪跨境主權AI算力安全協議與歐空局MAAP天基遙測演算法雲平台升級主題，並非算力中心或地面站現場照片。",
+        "en": "AI-generated conceptual illustration: depicts UK-Norway sovereign AI compute cooperation and ESA's Multi-Mission Algorithm and Analysis Platform cloud architecture; not a data center photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует британско-норвежское сотрудничество по суверенным ИИ-вычислениям и облачную платформу алгоритмов наблюдения Земли ЕКА MAAP; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la coopération britannico-norvégienne sur le calcul souverain d’IA et la plateforme algorithmique spatiale MAAP de l’ESA ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英挪跨境主权AI算力安全协议与欧空局MAAP天基遥感算法云平台升级主题，并非算力中心或地面站现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英挪跨境主權AI算力安全協議與歐空局MAAP天基遙測演算法雲平台升級主題，並非算力中心或地面站現場照片。",
+        "en": "AI-generated conceptual illustration: depicts UK-Norway sovereign AI compute cooperation and ESA's Multi-Mission Algorithm and Analysis Platform cloud architecture; not a data center photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует британско-норвежское сотрудничество по суверенным ИИ-вычислениям и облачную платформу алгоритмов наблюдения Земли ЕКА MAAP; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la coopération britannico-norvégienne sur le calcul souverain d’IA et la plateforme algorithmique spatiale MAAP de l’ESA ; il ne s’agit pas d’une photographie."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing sovereign clean-energy AI compute cooperation and spaceborne Earth observation algorithm platforms: a matte slate-blue modular compute block, two upright translucent frosted-glass panes in a wooden groove, and a navy treaty folio. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-30 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-12",
+          "title": "United Kingdom-Norway Joint Statement of intent on Artificial Intelligence",
+          "url": "https://www.gov.uk/government/news/united-kingdom-norway-joint-statement-of-intent-on-artificial-intelligence",
+          "publisher": "英国内阁办公厅与挪威数字化和公共治理部"
+        },
+        {
+          "date": "2026-11-20",
+          "title": "Maintenance on ESA MAAP Product Algorithm Laboratory (PAL) on 23 November 2026",
+          "url": "https://earth.esa.int/eogateway/news/maintenance-on-esa-maap-product-algorithm-laboratory-pal-on-23-november-2026",
+          "publisher": "欧洲航天局地球观测门户（ESA Earth Online）"
+        },
+        {
+          "date": "2026-11-21",
+          "title": "Maintenance on ESA MAAP Explorer on 24 November 2026",
+          "url": "https://earth.esa.int/eogateway/news/maintenance-on-esa-maap-explorer-on-24-november-2026",
+          "publisher": "欧洲航天局地球观测门户（ESA Earth Online）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30",
+      "article": "uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30",
+      "category": "innovation",
+      "localPath": "/news-media/2026-11-30/uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30-editorial.webp",
+      "publicPath": "/news-media/2026-11-30/uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30-editorial.webp",
+      "fileName": "uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30-editorial.webp",
+      "filename": "uk-apha-one-health-amr-private-labs-surveillance-wipo-spark-deep-science-patents-2026-11-30-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId15",
+      "docxMediaEntry": "word/media/image1.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 109806,
+      "byteSize": 109806,
+      "sha256": "b29dd798daa7a82fd2462073dd6ab2f34b489c74b79689093fcfb2cf1a614a48",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国跨部门抗微生物药物耐药性实验室监测网络与世界知识产权组织硬科技初创专利转化主题，并非实验室现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国跨部门抗微生物药物耐药性实验室监测网络与世界知识产权组织硬科技初创专利转化主题，并非实验室现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國跨部門抗微生物藥物抗藥性實驗室監測網絡與世界智慧財產權組織硬科技初創專利轉化主題，並非實驗室現場照片。",
+        "en": "AI-generated conceptual illustration: depicts UK One Health antimicrobial resistance diagnostic surveillance and WIPO deep-science startup patent commercialization; not a laboratory photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает мониторинг устойчивости к противомикробным препаратам APHA и коммерциализацию патентов научных стартапов ВОИС; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la surveillance diagnostique de l’antibiorésistance selon l’approche Une seule santé et la valorisation des brevets deep-tech de l’OMPI ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国跨部门抗微生物药物耐药性实验室监测网络与世界知识产权组织硬科技初创专利转化主题，并非实验室现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國跨部門抗微生物藥物抗藥性實驗室監測網絡與世界智慧財產權組織硬科技初創專利轉化主題，並非實驗室現場照片。",
+        "en": "AI-generated conceptual illustration: depicts UK One Health antimicrobial resistance diagnostic surveillance and WIPO deep-science startup patent commercialization; not a laboratory photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает мониторинг устойчивости к противомикробным препаратам APHA и коммерциализацию патентов научных стартапов ВОИС; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la surveillance diagnostique de l’antibiorésistance selon l’approche Une seule santé et la valorisation des brevets deep-tech de l’OMPI ; il ne s’agit pas d’une photographie."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing One Health antimicrobial resistance laboratory surveillance and deep-science startup patenting: a clear glass laboratory petri dish without labels, a brushed-aluminum cylindrical optical barrel, and an ivory research notebook. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-30 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-19",
+          "title": "APHA marks World AMR Awareness Week 2026",
+          "url": "https://www.gov.uk/government/news/apha-marks-world-amr-awareness-week-2026",
+          "publisher": "英国动植物卫生局（APHA / GOV.UK）"
+        },
+        {
+          "date": "2026-11-24",
+          "title": "Join us on November 26, 2026, for the launch of the WIPO Technology SPARK report on Patenting in Deep Science Startups and Spinouts",
+          "url": "https://www.wipo.int/en/web/patent-analytics/w/news/2026/launch-of-the-wipo-technology-spark-report-on-patenting-in-deep-science-startups-and-spinouts",
+          "publisher": "世界知识产权组织（WIPO）"
+        },
+        {
+          "date": "2026-11-25",
+          "title": "WIPO and Algeria Venture Join Forces to Launch a Joint IP for Business Center for Algerian Startups and SMEs",
+          "url": "https://www.wipo.int/en/web/business/w/news/2026/wipo-and-algeria-venture-join-forces-to-launch-a-joint-ip-for-business-center-for-algerian-startups-and-smes",
+          "publisher": "世界知识产权组织（WIPO）"
+        }
+      ]
+    },
+    {
+      "slug": "unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30",
+      "article": "unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30",
+      "category": "business",
+      "localPath": "/news-media/2026-11-30/unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30-editorial.webp",
+      "publicPath": "/news-media/2026-11-30/unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30-editorial.webp",
+      "fileName": "unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30-editorial.webp",
+      "filename": "unctad-south-south-cooperation-sdg-metrics-uk-gad-2024-public-pension-valuations-2026-11-30-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId6",
+      "docxMediaEntry": "word/media/image3.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 46522,
+      "byteSize": 46522,
+      "sha256": "43e4b5ec7c4055864449b8d883f9eb19025960fe8a9bdcdb26af093f8db29fca",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明发展中经济体跨境南南合作统计核算与主权公共养老金精算估值治理主题，并非统计局或金融机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明发展中经济体跨境南南合作统计核算与主权公共养老金精算估值治理主题，并非统计局或金融机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明發展中經濟體跨境南南合作統計核算與主權公共養老金精算估值治理主題，並非統計局或金融機構現場照片。",
+        "en": "AI-generated conceptual illustration: depicts cross-border South-South development finance accounting and sovereign public-sector pension actuarial governance; not an institutional photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует статистический учет потоков сотрудничества Юг—Юг и актуарную оценку государственных пенсионных обязательств; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la comptabilisation statistique de la coopération Sud-Sud et l’évaluation actuarielle des régimes publics de retraite ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明发展中经济体跨境南南合作统计核算与主权公共养老金精算估值治理主题，并非统计局或金融机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明發展中經濟體跨境南南合作統計核算與主權公共養老金精算估值治理主題，並非統計局或金融機構現場照片。",
+        "en": "AI-generated conceptual illustration: depicts cross-border South-South development finance accounting and sovereign public-sector pension actuarial governance; not an institutional photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует статистический учет потоков сотрудничества Юг—Юг и актуарную оценку государственных пенсионных обязательств; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la comptabilisation statistique de la coopération Sud-Sud et l’évaluation actuarielle des régimes publics de retraite ; il ne s’agit pas d’une photographie."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing South-South development finance statistical accounting and public-sector pension actuarial valuations: an unlabelled smooth silicon disc in a frosted-glass cradle, a matte grey-blue miniature cargo container, and a kraft statistical folder. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-30 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-17",
+          "title": "New UNCTAD course helps measure South-South cooperation",
+          "url": "https://unctad.org/news/new-unctad-course-helps-measure-south-south-cooperation",
+          "publisher": "联合国贸易和发展会议（UNCTAD）"
+        },
+        {
+          "date": "2026-11-26",
+          "title": "GAD publishes pension valuation reports on new online hub",
+          "url": "https://www.gov.uk/government/news/gad-publishes-pension-valuation-reports-on-new-online",
+          "publisher": "英国政府精算师部（GAD / GOV.UK）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30",
+      "article": "uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30",
+      "category": "work-life",
+      "localPath": "/news-media/2026-11-30/uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30-editorial.webp",
+      "publicPath": "/news-media/2026-11-30/uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30-editorial.webp",
+      "fileName": "uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30-editorial.webp",
+      "filename": "uk-dwp-90000-youth-jobs-guarantee-expansion-milburn-review-settlement-2026-11-30-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId7",
+      "docxMediaEntry": "word/media/image5.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 80614,
+      "byteSize": 80614,
+      "sha256": "c1f6b5c53dc30c2a5f777b1ff576671e4194625d256714d4519ccb56749a3048",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国青年就业保障计划全国推广与青年机会新契约主题，并非就业中心或招聘会现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国青年就业保障计划全国推广与青年机会新契约主题，并非就业中心或招聘会现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國青年就業保障計畫全國推廣與青年機會新契約主題，並非就業中心或招聘會現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK nationwide expansion of the Youth Jobs Guarantee and the new settlement for young people, not a photograph of a jobcentre or recruitment fair.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему общенационального расширения британской программы гарантированных рабочих мест для молодежи и реформы молодежной занятости, не являющаяся фотографией центра занятости.",
+        "fr": "Illustration conceptuelle générée par IA illustrant le déploiement national de la garantie d'emploi pour les jeunes au Royaume-Uni et le nouveau pacte d'insertion professionnelle, et non une photographie d'une agence pour l'emploi."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国青年就业保障计划全国推广与青年机会新契约主题，并非就业中心或招聘会现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國青年就業保障計畫全國推廣與青年機會新契約主題，並非就業中心或招聘會現場照片。",
+        "en": "AI-generated conceptual illustration depicting the UK nationwide expansion of the Youth Jobs Guarantee and the new settlement for young people, not a photograph of a jobcentre or recruitment fair.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему общенационального расширения британской программы гарантированных рабочих мест для молодежи и реформы молодежной занятости, не являющаяся фотографией центра занятости.",
+        "fr": "Illustration conceptuelle générée par IA illustrant le déploiement national de la garantie d'emploi pour les jeunes au Royaume-Uni et le nouveau pacte d'insertion professionnelle, et non une photographie d'une agence pour l'emploi."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing guaranteed youth employment pathways and vocational apprenticeship reform: a matte slate-blue miniature protective safety helmet without logos, a warm-wood joinery block, and an ivory training handbook. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-30 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-17",
+          "title": "Government commits to new settlement for young people and to invest in success rather than pay for failure",
+          "url": "https://www.gov.uk/government/news/government-commits-to-new-settlement-for-young-people-and-to-invest-in-success-rather-than-pay-for-failure",
+          "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+        },
+        {
+          "date": "2026-11-16",
+          "title": "90,000 young people furthest from work to be given guaranteed job, no matter where they live",
+          "url": "https://www.gov.uk/government/news/90000-young-people-furthest-from-work-to-be-given-guaranteed-job-no-matter-where-they-live",
+          "publisher": "英国工作与养老金部（UK Department for Work and Pensions, DWP）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30",
+      "article": "uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-11-30/uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30-editorial.webp",
+      "publicPath": "/news-media/2026-11-30/uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30-editorial.webp",
+      "fileName": "uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30-editorial.webp",
+      "filename": "uk-mhclg-awaabs-law-phase-2-social-housing-hazards-fcdo-kosovo-stability-2026-11-30-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId8",
+      "docxMediaEntry": "word/media/image4.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 53048,
+      "byteSize": 53048,
+      "sha256": "c8baea19beb38ee7132ea965098e6682841526a3aa9bcb09559724db2f2a3900",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国社会住房《阿瓦布法》第二阶段安全维修法定时限与西巴尔干地区稳定基金主题，并非住宅社区或外交机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国社会住房《阿瓦布法》第二阶段安全维修法定时限与西巴尔干地区稳定基金主题，并非住宅社区或外交机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國社會住房《阿瓦布法》第二階段安全維修法定時限與西巴爾幹地區穩定基金主題，並非住宅社區或外交機構現場照片。",
+        "en": "AI-generated conceptual illustration depicting the entry into force of Phase 2 of Awaab's Law for UK social housing safety and the FCDO Foundations for Stability peacebuilding programme in the Western Balkans, not a photograph of a residential estate or embassy.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему вступления в силу второй фазы британского «Закона Авааба» о безопасности социального жилья и программы миростроительства FCDO на Западных Балканах, не являющаяся фотографией жилого комплекса.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'entrée en vigueur de la phase 2 de la loi Awaab sur la sécurité du logement social au Royaume-Uni et le programme de consolidation de la paix du FCDO dans les Balkans occidentaux, et non une photographie d'immeuble."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国社会住房《阿瓦布法》第二阶段安全维修法定时限与西巴尔干地区稳定基金主题，并非住宅社区或外交机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國社會住房《阿瓦布法》第二階段安全維修法定時限與西巴爾幹地區穩定基金主題，並非住宅社區或外交機構現場照片。",
+        "en": "AI-generated conceptual illustration depicting the entry into force of Phase 2 of Awaab's Law for UK social housing safety and the FCDO Foundations for Stability peacebuilding programme in the Western Balkans, not a photograph of a residential estate or embassy.",
+        "ru": "Сгенерированная ИИ концептуальная иллюстрация, поясняющая тему вступления в силу второй фазы британского «Закона Авааба» о безопасности социального жилья и программы миростроительства FCDO на Западных Балканах, не являющаяся фотографией жилого комплекса.",
+        "fr": "Illustration conceptuelle générée par IA illustrant l'entrée en vigueur de la phase 2 de la loi Awaab sur la sécurité du logement social au Royaume-Uni et le programme de consolidation de la paix du FCDO dans les Balkans occidentaux, et non une photographie d'immeuble."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing statutory social housing hazard remediation and cross-border civic stability grants: a matte ivory-and-terracotta pitched-roof house miniature, a brushed-copper ventilation duct elbow, and a navy housing regulation folio. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-30 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-07-13",
+          "title": "Safer homes for 4m tenants with quicker action on dangerous homes",
+          "url": "https://www.gov.uk/government/news/safer-homes-for-4m-tenants-with-quicker-action-on-dangerous-homes",
+          "publisher": "英国住房、社区和地方政府部（Ministry of Housing, Communities and Local Government, MHCLG）"
+        },
+        {
+          "date": "2026-11-18",
+          "title": "Foundations for Stability Programme: call for proposals Kosovo",
+          "url": "https://www.gov.uk/government/news/foundations-for-stability-programme-call-for-proposals-kosovo",
+          "publisher": "英国驻普里什蒂纳大使馆与英国外交部（British Embassy Pristina & FCDO）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30",
+      "article": "uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30",
+      "category": "energy",
+      "localPath": "/news-media/2026-11-30/uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30-editorial.webp",
+      "publicPath": "/news-media/2026-11-30/uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30-editorial.webp",
+      "fileName": "uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30-editorial.webp",
+      "filename": "uk-rpc-energy-independence-bill-scrutiny-irena-cop31-electrification-decade-2026-11-30-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId9",
+      "docxMediaEntry": "word/media/image6.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 77046,
+      "byteSize": 77046,
+      "sha256": "47edb094356d60ef46dcfd8bf8fb5108acc07fefad9ca1d44ffd545839aacaf5",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国《能源独立法案》监管影响评估审查与全球终端能源电气化电网转型主题，并非能源设施或峰会现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国《能源独立法案》监管影响评估审查与全球终端能源电气化电网转型主题，并非能源设施或峰会现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國《能源獨立法案》監管影響評估審查與全球終端能源電氣化電網轉型主題，並非能源設施或峰會現場照片。",
+        "en": "AI-generated conceptual illustration: depicts UK Energy Independence Bill regulatory impact scrutiny and post-COP31 grid electrification infrastructure; not a power facility photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует регуляторную экспертизу Закона об энергонезависимости Великобритании и инфраструктуру электрификации энергосистем после COP31; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente l’examen réglementaire de la loi britannique d’indépendance énergétique et l’électrification des réseaux après la COP31 ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "AI生成概念示意图：用于说明英国《能源独立法案》监管影响评估审查与全球终端能源电气化电网转型主题，并非能源设施或峰会现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國《能源獨立法案》監管影響評估審查與全球終端能源電氣化電網轉型主題，並非能源設施或峰會現場照片。",
+        "en": "AI-generated conceptual illustration: depicts UK Energy Independence Bill regulatory impact scrutiny and post-COP31 grid electrification infrastructure; not a power facility photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует регуляторную экспертизу Закона об энергонезависимости Великобритании и инфраструктуру электрификации энергосистем после COP31; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente l’examen réglementaire de la loi britannique d’indépendance énergétique et l’électrification des réseaux après la COP31 ; il ne s’agit pas d’une photographie."
+      },
+      "prompt": "Editorial conceptual still-life photography for an international news magazine on a quiet, bright studio workbench, combining handcrafted paper art, matte ceramic, pale natural stone, frosted glass, warm wood, and matte metal textures. The background consists of softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and warm stone with subtle muted amber or burgundy accents (never a dark black background). Centered in the middle 55% of the horizontal 16:9 frame is a single low, flat pale natural stone slab (no multi-tiered pedestals or stepped altars). Resting in a restrained, balanced composition on the stone slab are three concrete miniature editorial objects representing independent energy legislation impact scrutiny and post-COP31 grid electrification: two matte warm-ivory cylindrical storage tanks linked by a copper pipe, a matte grey-blue finned transformer block, and a kraft dossier. Soft natural side daylight with crisp, delicate contact shadows. Clearly an editorial conceptual still-life model; strictly zero text, zero letters, zero numbers, zero ticks, zero logos, zero watermarks, zero human figures or faces, zero flags, zero maps, zero globes, zero charts, curves, or arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-11-30 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-11-26",
+          "title": "RPC statement: impact of Energy Independence Bill from DESNZ",
+          "url": "https://www.gov.uk/government/news/rpc-statement-impact-of-energy-independence-bill-from-desnz",
+          "publisher": "英国监管政策委员会（RPC / GOV.UK）"
+        },
+        {
+          "date": "2026-11-23",
+          "title": "IRENA Director-General: “COP31 will be remembered for opening the decade of electrification”",
+          "url": "https://www.irena.org/News/expertinsights/2026/Nov/IRENA-Director-General-COP31-will-be-remembered-for-opening-the-decade-of-electrification",
+          "publisher": "国际可再生能源署（IRENA）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}
