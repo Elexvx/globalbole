@@ -1,0 +1,331 @@
+{
+  "issue": "2026-12-08",
+  "generatedAt": "2026-12-08T04:25:00Z",
+  "assets": [
+    {
+      "slug": "uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08",
+      "article": "uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-08/uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08-editorial.webp",
+      "publicPath": "/news-media/2026-12-08/uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08-editorial.webp",
+      "fileName": "uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08-editorial.webp",
+      "filename": "uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId6",
+      "docxMediaEntry": "word/media/image3.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 112210,
+      "byteSize": 112210,
+      "sha256": "df9eca86c1f46957d2e6ead24ba4601f228c7b843973aa987305d9b7b617f011",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国《人工智能硬件计划》半年落地超3亿英镑投资及1.468亿英镑本土AI芯片先期采购承诺主题，并非半导体晶圆厂或超算中心现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国《人工智能硬件计划》半年落地超3亿英镑投资及1.468亿英镑本土AI芯片先期采购承诺主题，并非半导体晶圆厂或超算中心现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國《人工智慧硬體計畫》半年落地逾3億英鎊投資及1.468億英鎊本土AI晶片先期採購承諾主題，並非半導體晶圓廠或超算中心現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the UK AI Hardware Plan's £300 million six-month investment rollout and £146.8 million domestic AI chip Advanced Market Commitment; not a semiconductor facility photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает реализацию британского плана по ИИ-оборудованию на 300 млн фунтов и госзакупки отечественных чипов на 146,8 млн фунтов; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre le déploiement de 300 millions de livres du plan britannique sur le matériel d’IA et l’engagement d’achat anticipé de 146,8 millions de livres ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征先进计算芯片、光学互连技术与国家级人工智能算力基础设施的概念视觉",
+        "zh-TW": "象徵先進計算晶片、光學互連技術與國家級人工智慧算力基礎設施的概念視覺",
+        "en": "Conceptual visual representing advanced computing chips, optical interconnect hardware, and national artificial intelligence compute infrastructure",
+        "ru": "Концептуальное изображение передовых вычислительных чипов, оптических технологий и национальной ИИ-инфраструктуры",
+        "fr": "Visuel conceptuel représentant les puces de calcul avancé, les technologies optiques et l’infrastructure nationale de calcul d’IA"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, warm ivory, and warm stone, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting neatly on the stone slab are three concrete miniature props representing advanced computing hardware and photonic AI chips: a smooth unlabelled silicon wafer die module in dark metallic sheen, a clean clear optical glass waveguide block without markings, and a minimalist matte-white miniature server rack cube. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-08 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-08",
+          "title": "Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware",
+          "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
+          "publisher": "英国政府内阁府与商业、创新、科学及贸易部"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "British AI hardware pioneers backed with over £140 million in further support for industries of the future",
+          "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+          "publisher": "英国商业、创新、科学及贸易部"
+        }
+      ]
+    },
+    {
+      "slug": "uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08",
+      "article": "uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-08/uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08-editorial.webp",
+      "publicPath": "/news-media/2026-12-08/uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08-editorial.webp",
+      "fileName": "uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08-editorial.webp",
+      "filename": "uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId7",
+      "docxMediaEntry": "word/media/image2.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 113796,
+      "byteSize": 113796,
+      "sha256": "8c7e67c0c4d6fc52dc7d85c5f8a801ade50e67029268c4ea4fcfd77d44e1a6d0",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国1.4亿英镑ProQure量子计算商用化资助与欧盟二十余年来最大药品监管立法刊登生效主题，并非量子实验室或制药设施照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国1.4亿英镑ProQure量子计算商用化资助与欧盟二十余年来最大药品监管立法刊登生效主题，并非量子实验室或制药设施照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國1.4億英鎊ProQure量子計算商用化資助與歐盟二十餘年來最大藥品監管立法刊登生效主題，並非量子實驗室或製藥設施照片。",
+        "en": "AI-generated conceptual illustration: depicts the UK's £140 million ProQure quantum computing contracts and the publication of the European Union's new pharmaceutical legislation; not a laboratory photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает британскую программу ProQure по квантовым вычислениям на 140 млн фунтов и публикацию нового фармацевтического законодательства ЕС; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente le programme quantique britannique ProQure de 140 millions de livres et la publication de la nouvelle législation pharmaceutique de l’UE ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征前沿量子计算硬件工程与欧洲医药创新监管改革的概念视觉",
+        "zh-TW": "象徵前沿量子計算硬體工程與歐洲醫藥創新監管改革的概念視覺",
+        "en": "Conceptual visual representing frontier quantum computing engineering and European pharmaceutical regulatory reform",
+        "ru": "Концептуальное изображение передовых квантовых вычислений и реформы регулирования лекарственных средств в Европе",
+        "fr": "Visuel conceptuel illustrant l’ingénierie quantique de pointe et la réforme réglementaire pharmaceutique en Europe"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, muted grey-blue, warm ivory, and soft stone, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting neatly on the stone slab are three concrete miniature props representing quantum computing systems and European medicines regulation: a minimalist tiered brushed-metal cylindrical cryostat miniature without markings, two sealed clear glass pharmaceutical vials without labels, and an open unlabelled warm-ivory hardbound folio with blank pages. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-08 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-05",
+          "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+          "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+          "publisher": "英国商业、创新、科学及贸易部与英国研究与创新署"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "EMA welcomes publication of new EU pharmaceutical legislation",
+          "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+          "publisher": "欧洲药品管理局（EMA）"
+        }
+      ]
+    },
+    {
+      "slug": "uk-switzerland-modernised-services-free-trade-agreement-2026-12-08",
+      "article": "uk-switzerland-modernised-services-free-trade-agreement-2026-12-08",
+      "category": "business",
+      "localPath": "/news-media/2026-12-08/uk-switzerland-modernised-services-free-trade-agreement-2026-12-08-editorial.webp",
+      "publicPath": "/news-media/2026-12-08/uk-switzerland-modernised-services-free-trade-agreement-2026-12-08-editorial.webp",
+      "fileName": "uk-switzerland-modernised-services-free-trade-agreement-2026-12-08-editorial.webp",
+      "filename": "uk-switzerland-modernised-services-free-trade-agreement-2026-12-08-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId8",
+      "docxMediaEntry": "word/media/image4.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 92552,
+      "byteSize": 92552,
+      "sha256": "4a3f4bfef557d74e60cf178e0b431d63944b80dd072e41a078af5bf3b904dbbe",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国与瑞士在伦敦签署现代化服务贸易自由贸易协定及配套跨境科研与金融投资落地主题，并非签约仪式现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国与瑞士在伦敦签署现代化服务贸易自由贸易协定及配套跨境科研与金融投资落地主题，并非签约仪式现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國與瑞士在倫敦簽署現代化服務貿易自由貿易協定及配套跨境科研與金融投資落地主題，並非簽約儀式現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the signing of the modernised UK-Switzerland services-focused Free Trade Agreement and accompanying cross-border investment commitments; not a signing ceremony photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: символизирует подписание модернизированного соглашения о свободной торговле услугами между Великобританией и Швейцарией и сопутствующие инвестиции; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre la signature de l’accord de libre-échange modernisé axé sur les services entre le Royaume-Uni et la Suisse et les investissements transfrontaliers associés ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征英瑞双边服务贸易联通、跨境金融合作与生命科学研发投资的概念视觉",
+        "zh-TW": "象徵英瑞雙邊服務貿易聯通、跨境金融合作與生命科學研發投資的概念視覺",
+        "en": "Conceptual visual representing UK-Switzerland bilateral services trade links, cross-border finance, and life sciences investment",
+        "ru": "Концептуальное изображение двусторонней торговли услугами, финансового партнерства и инвестиций между Великобританией и Швейцарией",
+        "fr": "Visuel conceptuel symbolisant les échanges bilatéraux de services, la coopération financière et les investissements entre le Royaume-Uni et la Suisse"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, warm stone, subtle muted burgundy accent, and warm ivory, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting neatly on the stone slab are three concrete miniature architectural and financial props representing bilateral services trade and cross-border investment: two clean matte-ceramic architectural blocks linked by a slender ceramic arch span, a neat stack of plain unlabelled metallic discs without numerals or emblems, and a minimalist frosted-glass and white-ceramic research pavilion miniature. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-08 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-07",
+          "title": "UK signs best ever services trade deal with Switzerland",
+          "url": "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland",
+          "publisher": "英国商业、创新、科学及贸易部"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "President Guy Parmelin signs modernised free trade agreement with the United Kingdom",
+          "url": "https://www.admin.ch/en/newnsb/f0Q2nPqUTCfN",
+          "publisher": "瑞士联邦委员会与联邦经济事务、教育和研究部"
+        }
+      ]
+    },
+    {
+      "slug": "ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08",
+      "article": "ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-08/ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08-editorial.webp",
+      "publicPath": "/news-media/2026-12-08/ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08-editorial.webp",
+      "fileName": "ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08-editorial.webp",
+      "filename": "ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId9",
+      "docxMediaEntry": "word/media/image5.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 102996,
+      "byteSize": 102996,
+      "sha256": "be71451c9b6bf8943078b251be3d95f78a0c57ff1e582585492151b946c22b73",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际劳工组织在欧盟未来工作会议强调高质量就业及COP31推动负责任商业行为与公正转型主题，并非会场或工厂现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际劳工组织在欧盟未来工作会议强调高质量就业及COP31推动负责任商业行为与公正转型主题，并非会场或工厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際勞工組織在歐盟未來工作會議強調高品質就業及COP31推動負責任商業行為與公正轉型主題，並非會場或工廠現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the ILO's call to anchor European competitiveness in quality jobs alongside COP31 discussions on responsible business conduct for a just transition; not an event photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает призыв МОТ сделать качественную занятость основой конкурентоспособности Европы и дискуссию на COP31 о справедливом переходе; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre l’appel de l’OIT à ancrer la compétitivité européenne dans des emplois de qualité ainsi que les échanges de la COP31 sur la transition juste ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征高质量就业、职业安全防护与低碳公正转型技能培训的职场概念视觉",
+        "zh-TW": "象徵高品質就業、職業安全防護與低碳公正轉型技能培訓的職場概念視覺",
+        "en": "Conceptual workplace visual representing quality employment, occupational safety, and vocational training for a just green transition",
+        "ru": "Концептуальное изображение качественной занятости, охраны труда и переобучения в условиях справедливого перехода",
+        "fr": "Visuel conceptuel illustrant les emplois de qualité, la sécurité au travail et la formation professionnelle dans la transition juste"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, warm ivory, muted grey-blue, and subtle muted amber accent, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting neatly on the stone slab are three concrete miniature workplace and vocational props representing quality jobs and a just green transition: a clean natural-wood miniature workshop stool, a matte-white miniature safety helmet without logos, and a closed unlabelled warm-ivory training handbook. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-08 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-07",
+          "title": "Quality jobs are key to Europe's competitiveness, ILO tells EU conference",
+          "url": "https://www.ilo.org/resource/news/quality-jobs-are-key-europe%E2%80%99s-competitiveness-ilo-tells-eu-conference",
+          "publisher": "国际劳工组织（ILO）"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Scaling responsible business conduct for a just transition: moving from commitments to action",
+          "url": "https://www.ilo.org/resource/news/scaling-responsible-business-conduct-just-transition-moving-commitments",
+          "publisher": "国际劳工组织（ILO）与联合国全球契约组织"
+        }
+      ]
+    },
+    {
+      "slug": "uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08",
+      "article": "uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-08/uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08-editorial.webp",
+      "publicPath": "/news-media/2026-12-08/uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08-editorial.webp",
+      "fileName": "uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08-editorial.webp",
+      "filename": "uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId10",
+      "docxMediaEntry": "word/media/image1.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 113636,
+      "byteSize": 113636,
+      "sha256": "87b2a017f5cd605251c49a64e226a65ae193a541e1397822898b81ff73a3220c",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国环境署2027年防洪与海岸侵蚀气候韧性战略及世卫组织阿布贾全球抗微生物药物耐药性部长级会议主题，并非防洪工程或会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国环境署2027年防洪与海岸侵蚀气候韧性战略及世卫组织阿布贾全球抗微生物药物耐药性部长级会议主题，并非防洪工程或会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國環境署2027年防洪與海岸侵蝕氣候韌性戰略及世衛組織阿布賈全球抗微生物藥物耐藥性部長級會議主題，並非防洪工程或會議現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the UK Environment Agency's 2027 Flood and Coastal Erosion Risk Management Strategy and the WHO Fifth Global Ministerial Conference on Antimicrobial Resistance in Abuja; not a site photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает британскую стратегию защиты от наводнений с 2027 года и министерскую конференцию ВОЗ в Абудже по борьбе с устойчивостью к противомикробным препаратам; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la stratégie britannique 2027 contre les inondations et l’érosion côtière ainsi que la conférence ministérielle de l’OMS à Abuja sur la résistance aux antimicrobiens ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征海岸防洪工程、韧性交通基础设施与全球公共卫生防控治理的概念视觉",
+        "zh-TW": "象徵海岸防洪工程、韌性交通基礎設施與全球公共衛生防控治理的概念視覺",
+        "en": "Conceptual civic visual representing coastal flood defences, resilient transport networks, and global public health governance",
+        "ru": "Концептуальное изображение берегозащитных сооружений, устойчивой транспортной инфраструктуры и глобального здравоохранения",
+        "fr": "Visuel civique conceptuel représentant les défenses côtières, les infrastructures de transport résilientes et la gouvernance sanitaire mondiale"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in muted grey-blue, sage green, warm stone, and warm ivory, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting neatly on the stone slab are three concrete miniature civic infrastructure and public health props representing flood resilience and global antimicrobial governance: a stepped pale-grey matte ceramic coastal seawall miniature, a short clean brushed-steel railway viaduct segment miniature, and a smooth matte-white miniature medical supply case without markings. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-08 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-08",
+          "title": "New flood and coastal strategy to put communities at heart of climate plans",
+          "url": "https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans",
+          "publisher": "英国环境署（Environment Agency）"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "WHO Director-General's opening remarks at the Fifth Global High-Level Ministerial Conference on Antimicrobial Resistance – 7 December 2026",
+          "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-fifth-global-high-level-ministerial-conference-on-antimicrobial-resistance-7-december-2026",
+          "publisher": "世界卫生组织（WHO）"
+        }
+      ]
+    },
+    {
+      "slug": "irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08",
+      "article": "irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-08/irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08-editorial.webp",
+      "publicPath": "/news-media/2026-12-08/irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08-editorial.webp",
+      "fileName": "irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08-editorial.webp",
+      "filename": "irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "docxRelationId": "rId11",
+      "docxMediaEntry": "word/media/image6.jpg",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 125472,
+      "byteSize": 125472,
+      "sha256": "d0b104dd883c224e72228c85e8b72c7d9e758bbde648391a4d0969934847d977",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际可再生能源署在2026年联合国水大会前发布风光储海水淡化成本评估及波恩能源规划周八大共识主题，并非电站或水厂现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际可再生能源署在2026年联合国水大会前发布风光储海水淡化成本评估及波恩能源规划周八大共识主题，并非电站或水厂现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際可再生能源署在2026年聯合國水大會前發布風光儲海水淡化成本評估及波恩能源規劃週八大共識主題，並非電站或水廠現場照片。",
+        "en": "AI-generated conceptual illustration: depicts IRENA's preliminary findings on renewable-powered desalination ahead of the 2026 UN Water Conference and takeaways from Energy Planning Week 2026 in Bonn; not a facility photograph.",
+        "ru": "Концептуальная иллюстрация, созданная ИИ: отражает предварительные оценки IRENA по опреснению воды на базе ВИЭ к Водной конференции ООН 2026 года и итоги Недели энергетического планирования в Бонне; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre les résultats préliminaires de l’IRENA sur le dessalement renouvelable à la veille de la Conférence de l’ONU sur l’eau 2026 et les enseignements de la Semaine de la planification énergétique à Bonn ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征风电、光伏发电与清洁淡水淡化协同发展的可再生能源转型概念视觉",
+        "zh-TW": "象徵風電、太陽光電與潔淨淡水淡化協同發展的可再生能源轉型概念視覺",
+        "en": "Conceptual energy transition visual representing wind power, solar photovoltaics, and renewable-powered freshwater desalination",
+        "ru": "Концептуальное изображение ветроэнергетики, солнечной генерации и опреснения воды на основе ВИЭ",
+        "fr": "Visuel conceptuel de la transition énergétique associant énergie éolienne, solaire photovoltaïque et dessalement renouvelable"
+      },
+      "prompt": "Editorial conceptual still-life photography on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, deep navy, warm stone, and warm ivory, centered around a single low flat pale natural stone slab occupying the central 55% of the 16:9 frame. Resting neatly on the stone slab are three concrete miniature clean energy and water props representing renewable-powered desalination and long-term energy planning: a minimalist matte-white miniature wind turbine, a sleek dark-blue unlabelled solar panel tile miniature, and a smooth clear glass vessel containing crystal-clear water. Soft diffused natural studio daylight, crisp gentle contact shadows, generous negative space, zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-08 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-07",
+          "title": "When Water Security Turns Renewable-Powered Desalination into Opportunity",
+          "url": "https://www.irena.org/News/articles/2026/Dec/When-Water-Security-Turns-Renewable-Powered-Desalination-into-Opportunity",
+          "publisher": "国际可再生能源署（IRENA）"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Key Takeaways: Energy Planning Week 2026",
+          "url": "https://www.irena.org/News/articles/2026/Dec/Key-Takeaways-Energy-Planning-Week-2026",
+          "publisher": "国际可再生能源署（IRENA）"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

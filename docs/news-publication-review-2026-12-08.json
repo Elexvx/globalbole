@@ -1,0 +1,30 @@
+{
+  "issue": "2026-12-08",
+  "reviewedAt": "2026-12-08T04:25:00Z",
+  "totalCandidates": 8,
+  "selectedCount": 6,
+  "selectedSlugs": [
+    "uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08",
+    "uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08",
+    "uk-switzerland-modernised-services-free-trade-agreement-2026-12-08",
+    "ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08",
+    "uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08",
+    "irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08"
+  ],
+  "deferredCandidates": [
+    {
+      "category": "business",
+      "title": "WTO marks 10th anniversary of Young Professionals Programme, praises 2026 cohort",
+      "url": "https://www.wto.org/english/news_e/news26_e/ypp_07dec26_574_e.htm",
+      "date": "2026-12-07",
+      "reason": "Routine institutional anniversary ceremony for a 10-person cohort without new multilateral trade rules, dispute decisions, or quantitative policy changes."
+    },
+    {
+      "category": "current-affairs",
+      "title": "PM meeting with President Parmelin of the Swiss Confederation: 7 December 2026",
+      "url": "https://www.gov.uk/government/news/pm-meeting-with-president-parmelin-of-the-swiss-confederation-7-december-2026",
+      "date": "2026-12-07",
+      "reason": "Brief bilateral readout whose substantive economic deliverable is already covered in depth by the primary UK DBIST and Swiss Federal Council FTA signing releases."
+    }
+  ]
+}

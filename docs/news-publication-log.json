@@ -10964,6 +10964,185 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-08",
+      "publishedAt": "2026-12-08",
+      "locales": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articleCount": 6,
+      "localeFileCount": 30,
+      "reviewFile": "docs/news-publication-review-2026-12-08.json",
+      "mediaProvenanceFile": "docs/news-media/2026-12-08/provenance.json",
+      "articles": [
+        {
+          "slug": "uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08",
+          "translationKey": "uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08",
+          "category": "technology",
+          "title": "英国半年落地超3亿英镑AI硬件投资，以1.468亿英镑先期采购力挺本土芯片",
+          "cover": "/news-media/2026-12-08/uk-ai-hardware-plan-300m-delivery-146-8m-amc-semiconductor-push-2026-12-08-editorial.webp",
+          "coverSha256": "df9eca86c1f46957d2e6ead24ba4601f228c7b843973aa987305d9b7b617f011",
+          "status": "published",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
+            "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-08",
+              "title": "Over £300 million of investment delivered in six months to reindustrialise Britain through advanced computing hardware",
+              "url": "https://www.gov.uk/government/news/over-300-million-of-investment-delivered-in-six-months-to-reindustrialise-britain-through-advanced-computing-hardware",
+              "publisher": "英国政府内阁府与商业、创新、科学及贸易部"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "British AI hardware pioneers backed with over £140 million in further support for industries of the future",
+              "url": "https://www.gov.uk/government/news/british-ai-hardware-pioneers-backed-with-over-140-million-in-further-support-for-industries-of-the-future",
+              "publisher": "英国商业、创新、科学及贸易部"
+            }
+          ]
+        },
+        {
+          "slug": "uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08",
+          "translationKey": "uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08",
+          "category": "innovation",
+          "title": "英国1.4亿英镑资助11家量子计算企研落地，欧盟二十余年来最大药品新法刊登公报",
+          "cover": "/news-media/2026-12-08/uk-140m-proqure-quantum-computers-eu-new-pharmaceutical-legislation-2026-12-08-editorial.webp",
+          "coverSha256": "8c7e67c0c4d6fc52dc7d85c5f8a801ade50e67029268c4ea4fcfd77d44e1a6d0",
+          "status": "published",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+            "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-05",
+              "title": "Britain's quantum pioneers backed to kickstart new era of reindustrialisation",
+              "url": "https://www.gov.uk/government/news/britains-quantum-pioneers-backed-to-kickstart-new-era-of-reindustrialisation",
+              "publisher": "英国商业、创新、科学及贸易部与英国研究与创新署"
+            },
+            {
+              "date": "2026-12-03",
+              "title": "EMA welcomes publication of new EU pharmaceutical legislation",
+              "url": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+              "publisher": "欧洲药品管理局（EMA）"
+            }
+          ]
+        },
+        {
+          "slug": "uk-switzerland-modernised-services-free-trade-agreement-2026-12-08",
+          "translationKey": "uk-switzerland-modernised-services-free-trade-agreement-2026-12-08",
+          "category": "business",
+          "title": "英瑞签署现代化服务贸易自贸协定，长期每年或撬动52亿英镑服务出口",
+          "cover": "/news-media/2026-12-08/uk-switzerland-modernised-services-free-trade-agreement-2026-12-08-editorial.webp",
+          "coverSha256": "4a3f4bfef557d74e60cf178e0b431d63944b80dd072e41a078af5bf3b904dbbe",
+          "status": "published",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland",
+            "https://www.admin.ch/en/newnsb/f0Q2nPqUTCfN"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "title": "UK signs best ever services trade deal with Switzerland",
+              "url": "https://www.gov.uk/government/news/uk-signs-best-ever-services-trade-deal-with-switzerland",
+              "publisher": "英国商业、创新、科学及贸易部"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "President Guy Parmelin signs modernised free trade agreement with the United Kingdom",
+              "url": "https://www.admin.ch/en/newnsb/f0Q2nPqUTCfN",
+              "publisher": "瑞士联邦委员会与联邦经济事务、教育和研究部"
+            }
+          ]
+        },
+        {
+          "slug": "ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08",
+          "translationKey": "ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08",
+          "category": "work-life",
+          "title": "国际劳工组织建言欧盟以高质量就业稳固竞争力，联合COP31推动低碳公正转型",
+          "cover": "/news-media/2026-12-08/ilo-eu-quality-jobs-competitiveness-cop31-just-transition-business-conduct-2026-12-08-editorial.webp",
+          "coverSha256": "be71451c9b6bf8943078b251be3d95f78a0c57ff1e582585492151b946c22b73",
+          "status": "published",
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/quality-jobs-are-key-europe%E2%80%99s-competitiveness-ilo-tells-eu-conference",
+            "https://www.ilo.org/resource/news/scaling-responsible-business-conduct-just-transition-moving-commitments"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "title": "Quality jobs are key to Europe's competitiveness, ILO tells EU conference",
+              "url": "https://www.ilo.org/resource/news/quality-jobs-are-key-europe%E2%80%99s-competitiveness-ilo-tells-eu-conference",
+              "publisher": "国际劳工组织（ILO）"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "Scaling responsible business conduct for a just transition: moving from commitments to action",
+              "url": "https://www.ilo.org/resource/news/scaling-responsible-business-conduct-just-transition-moving-commitments",
+              "publisher": "国际劳工组织（ILO）与联合国全球契约组织"
+            }
+          ]
+        },
+        {
+          "slug": "uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08",
+          "translationKey": "uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08",
+          "category": "current-affairs",
+          "title": "英国环境署发布42亿英镑防洪与海岸韧性战略，世卫在阿布贾推动全球抗耐药性行动契约",
+          "cover": "/news-media/2026-12-08/uk-environment-agency-2027-flood-strategy-who-abuja-amr-ministerial-2026-12-08-editorial.webp",
+          "coverSha256": "87b2a017f5cd605251c49a64e226a65ae193a541e1397822898b81ff73a3220c",
+          "status": "published",
+          "sourceUrls": [
+            "https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans",
+            "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-fifth-global-high-level-ministerial-conference-on-antimicrobial-resistance-7-december-2026"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-08",
+              "title": "New flood and coastal strategy to put communities at heart of climate plans",
+              "url": "https://www.gov.uk/government/news/new-flood-and-coastal-strategy-to-put-communities-at-heart-of-climate-plans",
+              "publisher": "英国环境署（Environment Agency）"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "WHO Director-General's opening remarks at the Fifth Global High-Level Ministerial Conference on Antimicrobial Resistance – 7 December 2026",
+              "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-opening-remarks-at-the-fifth-global-high-level-ministerial-conference-on-antimicrobial-resistance-7-december-2026",
+              "publisher": "世界卫生组织（WHO）"
+            }
+          ]
+        },
+        {
+          "slug": "irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08",
+          "translationKey": "irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08",
+          "category": "energy",
+          "title": "IRENA测算风光储海水淡化成本已低于1美元/立方米，波恩能源规划周确立电气化落地八大共识",
+          "cover": "/news-media/2026-12-08/irena-renewable-desalination-un-water-conference-bonn-energy-planning-week-2026-12-08-editorial.webp",
+          "coverSha256": "d0b104dd883c224e72228c85e8b72c7d9e758bbde648391a4d0969934847d977",
+          "status": "published",
+          "sourceUrls": [
+            "https://www.irena.org/News/articles/2026/Dec/When-Water-Security-Turns-Renewable-Powered-Desalination-into-Opportunity",
+            "https://www.irena.org/News/articles/2026/Dec/Key-Takeaways-Energy-Planning-Week-2026"
+          ],
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "title": "When Water Security Turns Renewable-Powered Desalination into Opportunity",
+              "url": "https://www.irena.org/News/articles/2026/Dec/When-Water-Security-Turns-Renewable-Powered-Desalination-into-Opportunity",
+              "publisher": "国际可再生能源署（IRENA）"
+            },
+            {
+              "date": "2026-12-04",
+              "title": "Key Takeaways: Energy Planning Week 2026",
+              "url": "https://www.irena.org/News/articles/2026/Dec/Key-Takeaways-Energy-Planning-Week-2026",
+              "publisher": "国际可再生能源署（IRENA）"
+            }
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
@@ -11055,6 +11234,6 @@
       "note": "Clarified Audi factory-plan headlines and Kimi K3.1 Pro cybersecurity-benchmark limits across five languages. Only these ten metadata-revised editions receive updatedAt. The other fifteen editions only receive the verified publication timestamp, which is not a substantive content revision. Slugs, article bodies, source links and media remain unchanged."
     }
   ],
-  "lastUpdated": "2026-11-27T04:15:00Z",
-  "latestIssue": "2026-11-27"
+  "lastUpdated": "2026-12-08T04:30:00Z",
+  "latestIssue": "2026-12-08"
 }
