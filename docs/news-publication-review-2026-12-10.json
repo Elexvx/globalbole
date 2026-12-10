@@ -1,0 +1,78 @@
+{
+  "issue": "2026-12-10",
+  "reviewedAt": "2026-12-10T04:15:00Z",
+  "selectedCount": 6,
+  "deferredCount": 2,
+  "selected": [
+    {
+      "slug": "eu-dma-cloud-gatekeepers-aws-azure-2026-12-10",
+      "category": "technology",
+      "title": "欧盟首次依据《数字市场法》指定云服务守门人：AWS 与 Azure 获六个月合规宽限期",
+      "primaryUrls": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+        "https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026"
+      ]
+    },
+    {
+      "slug": "nasa-italy-moon-base-habitat-partnership-2026-12-10",
+      "category": "innovation",
+      "title": "NASA 与意大利航天局签署月球基地栖息舱协议：支持宇航员月面驻留长达30天",
+      "primaryUrls": [
+        "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+        "https://www.nasa.gov/moonbase/"
+      ]
+    },
+    {
+      "slug": "uk-pakistan-jetco-wto-trade-facilitation-2026-12-10",
+      "category": "business",
+      "title": "英巴升级联合经贸委员会拓展五大合作领域，WTO《贸易便利化协定》全球履约率升至89.6%",
+      "primaryUrls": [
+        "https://www.gov.uk/government/news/uk-pakistan-2026-jetco-joint-statement",
+        "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm"
+      ]
+    },
+    {
+      "slug": "ilo-windhoek-ai-work-asean-digigreen-2026-12-10",
+      "category": "work-life",
+      "title": "国际劳工组织发布非洲《温得和克宣言》锚定AI时代体面劳动，东盟数字绿色建筑技能项目在菲结业",
+      "primaryUrls": [
+        "https://www.ilo.org/resource/news/africa-adopts-windhoek-declaration-shape-its-future-work-age-ai",
+        "https://www.ilo.org/resource/news/young-filipinos-graduate-digital-skills-new-construction-careers"
+      ]
+    },
+    {
+      "slug": "uk-national-security-surveillance-public-protection-2026-12-10",
+      "category": "current-affairs",
+      "title": "英国就外交人员涉嫌遭监视案召见伊朗大使，公共场所快速毒气监测创新竞标同日收官第一阶段",
+      "primaryUrls": [
+        "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk",
+        "https://www.gov.uk/government/news/safe-to-breathe-new-competition-for-rapid-toxic-gas-detection-innovation"
+      ]
+    },
+    {
+      "slug": "eu-electricity-risk-preparedness-grid-integration-2026-12-10",
+      "category": "energy",
+      "title": "欧盟公开各成员国电力风险防备计划审查意见，ACER：跨区市场整合年创320亿欧元红利但仍有40亿欧元待释放",
+      "primaryUrls": [
+        "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
+        "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "date": "2026-12-08",
+      "title": "PM call with OpenAI CEO Sam Altman: 8 December 2026",
+      "url": "https://www.gov.uk/government/news/pm-call-with-openai-ceo-sam-altman-8-december-2026",
+      "publisher": "UK Prime Minister's Office (GOV.UK)",
+      "reason": "Brief diplomatic/courtesy readout without new binding regulatory rules, funding commitments, or concrete implementation milestones."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Food Standards Agency Board meeting takes place today (9 December 2026)",
+      "url": "https://www.gov.uk/government/news/food-standards-agency-board-meeting-takes-place-today-9-december-2026",
+      "publisher": "UK Food Standards Agency (GOV.UK)",
+      "reason": "Routine public board meeting notice in Norwich without finalized policy resolutions or substantive regulatory changes."
+    }
+  ]
+}

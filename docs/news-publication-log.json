@@ -11143,6 +11143,114 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-10",
+      "publishedAt": "2026-12-10T04:15:00Z",
+      "articles": [
+        {
+          "slug": "eu-dma-cloud-gatekeepers-aws-azure-2026-12-10",
+          "translationKey": "eu-dma-cloud-gatekeepers-aws-azure-2026-12-10",
+          "category": "technology",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+            "https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026"
+          ]
+        },
+        {
+          "slug": "nasa-italy-moon-base-habitat-partnership-2026-12-10",
+          "translationKey": "nasa-italy-moon-base-habitat-partnership-2026-12-10",
+          "category": "innovation",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+            "https://www.nasa.gov/moonbase/"
+          ]
+        },
+        {
+          "slug": "uk-pakistan-jetco-wto-trade-facilitation-2026-12-10",
+          "translationKey": "uk-pakistan-jetco-wto-trade-facilitation-2026-12-10",
+          "category": "business",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.gov.uk/government/news/uk-pakistan-2026-jetco-joint-statement",
+            "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm"
+          ]
+        },
+        {
+          "slug": "ilo-windhoek-ai-work-asean-digigreen-2026-12-10",
+          "translationKey": "ilo-windhoek-ai-work-asean-digigreen-2026-12-10",
+          "category": "work-life",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/africa-adopts-windhoek-declaration-shape-its-future-work-age-ai",
+            "https://www.ilo.org/resource/news/young-filipinos-graduate-digital-skills-new-construction-careers"
+          ]
+        },
+        {
+          "slug": "uk-national-security-surveillance-public-protection-2026-12-10",
+          "translationKey": "uk-national-security-surveillance-public-protection-2026-12-10",
+          "category": "current-affairs",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk",
+            "https://www.gov.uk/government/news/safe-to-breathe-new-competition-for-rapid-toxic-gas-detection-innovation"
+          ]
+        },
+        {
+          "slug": "eu-electricity-risk-preparedness-grid-integration-2026-12-10",
+          "translationKey": "eu-electricity-risk-preparedness-grid-integration-2026-12-10",
+          "category": "energy",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
+            "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
@@ -11235,5 +11343,6 @@
     }
   ],
   "lastUpdated": "2026-12-08T04:30:00Z",
-  "latestIssue": "2026-12-08"
+  "latestIssue": "2026-12-08",
+  "updatedAt": "2026-12-10T04:15:00Z"
 }

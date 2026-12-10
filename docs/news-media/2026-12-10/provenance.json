@@ -1,0 +1,319 @@
+{
+  "issue": "2026-12-10",
+  "generatedAt": "2026-12-10T04:15:00Z",
+  "assets": [
+    {
+      "slug": "eu-dma-cloud-gatekeepers-aws-azure-2026-12-10",
+      "article": "eu-dma-cloud-gatekeepers-aws-azure-2026-12-10",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-10/eu-dma-cloud-gatekeepers-aws-azure-2026-12-10-editorial.webp",
+      "publicPath": "/news-media/2026-12-10/eu-dma-cloud-gatekeepers-aws-azure-2026-12-10-editorial.webp",
+      "fileName": "eu-dma-cloud-gatekeepers-aws-azure-2026-12-10-editorial.webp",
+      "filename": "eu-dma-cloud-gatekeepers-aws-azure-2026-12-10-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 102446,
+      "byteSize": 102446,
+      "sha256": "fc37725d6f31deafa80995ac8bd36043f532a1f36583825c88c897dc9ec9ca25",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "图：AI生成概念示意图（对应欧盟依据《数字市场法》指定 AWS 与 Azure 为云服务守门人议题）。",
+      "captions": {
+        "zh-CN": "图：AI生成概念示意图（对应欧盟依据《数字市场法》指定 AWS 与 Azure 为云服务守门人议题）。",
+        "zh-TW": "圖：AI生成概念示意圖（對應歐盟依據《數位市場法》指定 AWS 與 Azure 為雲端服務守門人議題）。",
+        "en": "AI-generated conceptual illustration depicting the European Union's Digital Markets Act designation of AWS and Microsoft Azure as cloud gatekeepers.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ включения AWS и Microsoft Azure в реестр облачных «привратников» Европейского союза.",
+        "fr": "Illustration conceptuelle générée par l’IA évoquant la désignation d’AWS et de Microsoft Azure comme contrôleurs d’accès du cloud dans l’Union européenne."
+      },
+      "coverAlt": {
+        "zh-CN": "两座微缩金属服务器机柜模型之间架起半透明磨砂玻璃连接桥，旁置一座陶瓷拱门，象征云计算互操作性与数字市场准入监管。",
+        "zh-TW": "兩座微縮金屬伺服器機櫃模型之間架起半透明磨砂玻璃連接橋，旁置一座陶瓷拱門，象徵雲端運算互通性與數位市場准入監管。",
+        "en": "Two miniature brushed-steel server rack models linked by a removable translucent frosted-glass bridge beside a matte ceramic gateway arch, symbolizing open cloud interoperability and digital market oversight.",
+        "ru": "Две миниатюрные модели серверных стоек из матовой стали, соединенные съемным полупрозрачным стеклянным мостиком рядом с керамической аркой, символизирующие открытую облачную совместимость и регулирование цифровых рынков.",
+        "fr": "Deux maquettes miniatures de baies serveurs en acier brossé reliées par une passerelle amovible en verre dépoli à côté d’une arche en céramique mate, symbolisant l’interopérabilité du cloud et la régulation numérique."
+      },
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-10 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-08",
+          "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+          "publisher": "European Commission (DG CONNECT)"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Europe's technological sovereignty highlighted at UnitedXR Europe 2026",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/europes-technological-sovereignty-highlighted-unitedxr-europe-2026",
+          "publisher": "European Commission (DG CONNECT)"
+        }
+      ],
+      "prompt": "Clean editorial studio tabletop still-life photograph in 16:9 composition, viewed from a gentle high 30-degree angle on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, and warm ivory. Resting on a single low flat pale natural stone slab occupying the central 55 percent of the frame are three minimalist miniature architectural objects: two interlocking brushed-steel server rack blocks separated by a removable translucent frosted-glass bridge piece and a small matte ceramic gateway arch, symbolizing open cloud interoperability and digital market regulation. Soft diffused natural daylight from the left casting gentle clean shadows, crisp depth of field, contemporary museum-catalog editorial photography. Strictly zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows."
+    },
+    {
+      "slug": "nasa-italy-moon-base-habitat-partnership-2026-12-10",
+      "article": "nasa-italy-moon-base-habitat-partnership-2026-12-10",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-10/nasa-italy-moon-base-habitat-partnership-2026-12-10-editorial.webp",
+      "publicPath": "/news-media/2026-12-10/nasa-italy-moon-base-habitat-partnership-2026-12-10-editorial.webp",
+      "fileName": "nasa-italy-moon-base-habitat-partnership-2026-12-10-editorial.webp",
+      "filename": "nasa-italy-moon-base-habitat-partnership-2026-12-10-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 139314,
+      "byteSize": 139314,
+      "sha256": "48f2162104906fe560eef46614db459735d3f8ccb8d61668f53880490d32135a",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "图：AI生成概念示意图（对应 NASA 与意大利航天局签署月球基地多用途栖息舱合作协议议题）。",
+      "captions": {
+        "zh-CN": "图：AI生成概念示意图（对应 NASA 与意大利航天局签署月球基地多用途栖息舱合作协议议题）。",
+        "zh-TW": "圖：AI生成概念示意圖（對應 NASA 與義大利航太局簽署月球基地多用途棲息艙合作協議議題）。",
+        "en": "AI-generated conceptual illustration depicting the NASA and Italian Space Agency partnership to develop and deploy a lunar surface habitation module.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ совместного проекта NASA и Итальянского космического агентства по созданию лунного жилого модуля.",
+        "fr": "Illustration conceptuelle générée par l’IA évoquant l’accord entre la NASA et l’Agence spatiale italienne pour un module d’habitation lunaire."
+      },
+      "coverAlt": {
+        "zh-CN": "一具带筋条的哑光白色圆柱形月面栖息舱模型与一台紧凑型金属灰色月球车底盘模型对接停靠，象征国际月球南极基地与深空探索工程合作。",
+        "zh-TW": "一具帶筋條的啞光白色圓柱形月面棲息艙模型與一台緊湊型金屬灰色月球車底盤模型對接停靠，象徵國際月球南極基地與深空探索工程合作。",
+        "en": "A miniature ribbed matte-white cylindrical lunar habitat model docked beside a compact metallic-grey planetary rover chassis, symbolizing international Moon Base engineering collaboration.",
+        "ru": "Миниатюрная матовая белая модель цилиндрического лунного жилого модуля, состыкованная с компактным серым шасси планетохода, символизирующая международное сотрудничество в создании лунной базы.",
+        "fr": "Une maquette miniature d’habitat lunaire cylindrique blanc mat à nervures, arrimée à un châssis compact de rover gris métallisé, symbolisant la coopération internationale pour la base lunaire."
+      },
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-10 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-08",
+          "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+          "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+          "publisher": "NASA"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Moon Base - NASA",
+          "url": "https://www.nasa.gov/moonbase/",
+          "publisher": "NASA"
+        }
+      ],
+      "prompt": "Clean editorial studio tabletop still-life photograph in 16:9 composition, viewed from a gentle high 30-degree angle on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, warm stone, and muted grey-blue with a subtle warm amber edge. Resting on a single low flat pale natural stone slab occupying the central 55 percent of the frame are two minimalist miniature aerospace model objects: a sleek ribbed matte-white cylindrical lunar habitat module docked beside a compact articulated metallic-grey rover chassis with smooth blank solar-wing panels, symbolizing international lunar base engineering. Soft diffused natural daylight from the left casting gentle clean shadows, crisp depth of field, contemporary museum-catalog editorial photography. Strictly zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows."
+    },
+    {
+      "slug": "uk-pakistan-jetco-wto-trade-facilitation-2026-12-10",
+      "article": "uk-pakistan-jetco-wto-trade-facilitation-2026-12-10",
+      "category": "business",
+      "localPath": "/news-media/2026-12-10/uk-pakistan-jetco-wto-trade-facilitation-2026-12-10-editorial.webp",
+      "publicPath": "/news-media/2026-12-10/uk-pakistan-jetco-wto-trade-facilitation-2026-12-10-editorial.webp",
+      "fileName": "uk-pakistan-jetco-wto-trade-facilitation-2026-12-10-editorial.webp",
+      "filename": "uk-pakistan-jetco-wto-trade-facilitation-2026-12-10-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 100022,
+      "byteSize": 100022,
+      "sha256": "671c46a70757c4791cf33583e7a2ed9c7edff499e438900070e88f46924e3070",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "图：AI生成概念示意图（对应英巴升级联合经贸委员会及 WTO《贸易便利化协定》第二次审议议题）。",
+      "captions": {
+        "zh-CN": "图：AI生成概念示意图（对应英巴升级联合经贸委员会及 WTO《贸易便利化协定》第二次审议议题）。",
+        "zh-TW": "圖：AI生成概念示意圖（對應英巴升級聯合經貿委員會及 WTO《貿易便利化協定》第二次審議議題）。",
+        "en": "AI-generated conceptual illustration depicting the upgraded UK-Pakistan JETCO framework and global WTO Trade Facilitation Agreement progress.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ создания британско-пакистанского комитета JETCO и прогресса Соглашения ВТО об упрощении процедур торговли.",
+        "fr": "Illustration conceptuelle générée par l’IA évoquant le comité commercial Royaume-Uni–Pakistan et les avancées de l’Accord sur la facilitation des échanges de l’OMC."
+      },
+      "coverAlt": {
+        "zh-CN": "两只叠放的微缩赤陶色与板岩蓝集装箱模型通过一道平滑的铝制弧形连接桥与精密钢制平衡柱相连，象征双边经贸机制升级与跨境贸易便利化。",
+        "zh-TW": "兩只疊放的微縮赤陶色與板岩藍貨櫃模型透過一道平滑的鋁製弧形連接橋與精密鋼製平衡柱相連，象徵雙邊經貿機制升級與跨境貿易便利化。",
+        "en": "Two stacked miniature terracotta and slate-blue shipping container models joined by a curved anodized-aluminum rail to a precision steel cylinder, symbolizing bilateral trade governance and customs facilitation.",
+        "ru": "Две сложенные миниатюрные модели контейнеров терракотового и серо-синего цвета, соединенные плавной алюминиевой дугой с прецизионным стальным цилиндром, символизирующие двустороннюю торговлю и упрощение таможенных процедур.",
+        "fr": "Deux maquettes miniatures de conteneurs terre cuite et bleu ardoise reliées par un rail arqué en aluminium anodisé à un cylindre d’acier de précision, symbolisant la coopération commerciale bilatérale et la facilitation douanière."
+      },
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-10 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-08",
+          "title": "UK-Pakistan 2026 JETCO Joint Statement",
+          "url": "https://www.gov.uk/government/news/uk-pakistan-2026-jetco-joint-statement",
+          "publisher": "UK Department for Business and Trade (GOV.UK)"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Members finish review of Trade Facilitation Agreement, agree steps to boost implementation",
+          "url": "https://www.wto.org/english/news_e/news26_e/fac_04dec26_576_e.htm",
+          "publisher": "World Trade Organization (WTO)"
+        }
+      ],
+      "prompt": "Clean editorial studio tabletop still-life photograph in 16:9 composition, viewed from a gentle high 30-degree angle on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, warm ivory, and muted grey-blue with a subtle muted burgundy accent. Resting on a single low flat pale natural stone slab occupying the central 55 percent of the frame are three minimalist miniature trade objects: two neatly stacked ribbed matte-terracotta and slate-blue shipping container blocks connected by a smooth curved anodized-aluminum bridge rail and a small precision steel counterweight cylinder, symbolizing bilateral trade frameworks and customs facilitation. Soft diffused natural daylight from the left casting gentle clean shadows, crisp depth of field, contemporary museum-catalog editorial photography. Strictly zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows."
+    },
+    {
+      "slug": "ilo-windhoek-ai-work-asean-digigreen-2026-12-10",
+      "article": "ilo-windhoek-ai-work-asean-digigreen-2026-12-10",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-10/ilo-windhoek-ai-work-asean-digigreen-2026-12-10-editorial.webp",
+      "publicPath": "/news-media/2026-12-10/ilo-windhoek-ai-work-asean-digigreen-2026-12-10-editorial.webp",
+      "fileName": "ilo-windhoek-ai-work-asean-digigreen-2026-12-10-editorial.webp",
+      "filename": "ilo-windhoek-ai-work-asean-digigreen-2026-12-10-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 102434,
+      "byteSize": 102434,
+      "sha256": "25551d4f2e07110621edbb022ee5b9166985a60d8dfa2f5dd8b194d5fb76d0d1",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "图：AI生成概念示意图（对应国际劳工组织非洲《温得和克宣言》及菲律宾数字绿色建筑青年技能项目议题）。",
+      "captions": {
+        "zh-CN": "图：AI生成概念示意图（对应国际劳工组织非洲《温得和克宣言》及菲律宾数字绿色建筑青年技能项目议题）。",
+        "zh-TW": "圖：AI生成概念示意圖（對應國際勞工組織非洲《溫得和克宣言》及菲律賓數位綠色建築青年技能專案議題）。",
+        "en": "AI-generated conceptual illustration depicting the ILO's Windhoek Declaration on AI and work alongside digital construction skills training in the Philippines.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ Виндхукской декларации МОТ о будущем труда в эпоху ИИ и цифровой подготовки кадров в строительстве.",
+        "fr": "Illustration conceptuelle générée par l’IA évoquant la Déclaration de Windhoek de l’OIT sur l’IA et la formation aux métiers numériques de la construction."
+      },
+      "coverAlt": {
+        "zh-CN": "一件阶梯状浅色木质建筑结构模型、一块哑光陶瓷模块化构件与一把无刻度透明三角尺并置，象征数字建筑技能培训与以人为本的未来就业转型。",
+        "zh-TW": "一件階梯狀淺色木質建築結構模型、一塊啞光陶瓷模組化構件與一把無刻度透明三角尺並列，象徵數位建築技能培訓與以人為本的未來就業轉型。",
+        "en": "A stepped pale-wood architectural model, a smooth matte-ceramic modular block, and a blank translucent drafting triangle arranged together, symbolizing digital construction training and human-centered future of work.",
+        "ru": "Ступенчатая деревянная архитектурная модель, матовый керамический модульный блок и прозрачный чертежный треугольник без разметки, символизирующие цифровые строительные навыки и человекоцентричный рынок труда.",
+        "fr": "Une maquette architecturale en bois clair en gradins, un bloc modulaire en céramique mate et une équerre translucide sans graduation, symbolisant les compétences numériques dans le bâtiment et un avenir du travail centré sur l’humain."
+      },
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-10 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-09",
+          "title": "Africa adopts Windhoek Declaration to shape its future of work in the age of AI",
+          "url": "https://www.ilo.org/resource/news/africa-adopts-windhoek-declaration-shape-its-future-work-age-ai",
+          "publisher": "International Labour Organization (ILO)"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "Young Filipinos graduate with digital skills for new construction careers",
+          "url": "https://www.ilo.org/resource/news/young-filipinos-graduate-digital-skills-new-construction-careers",
+          "publisher": "International Labour Organization (ILO)"
+        }
+      ],
+      "prompt": "Clean editorial studio tabletop still-life photograph in 16:9 composition, viewed from a gentle high 30-degree angle on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, warm stone, and warm ivory with a subtle muted amber accent. Resting on a single low flat pale natural stone slab occupying the central 55 percent of the frame are three minimalist miniature craft and building objects: a stepped pale-wood architectural structural model, a smooth matte-ceramic modular building block, and a clean translucent acrylic drafting triangle with completely blank smooth edges, symbolizing digital construction skills and human-centered future of work. Soft diffused natural daylight from the left casting gentle clean shadows, crisp depth of field, contemporary museum-catalog editorial photography. Strictly zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows."
+    },
+    {
+      "slug": "uk-national-security-surveillance-public-protection-2026-12-10",
+      "article": "uk-national-security-surveillance-public-protection-2026-12-10",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-10/uk-national-security-surveillance-public-protection-2026-12-10-editorial.webp",
+      "publicPath": "/news-media/2026-12-10/uk-national-security-surveillance-public-protection-2026-12-10-editorial.webp",
+      "fileName": "uk-national-security-surveillance-public-protection-2026-12-10-editorial.webp",
+      "filename": "uk-national-security-surveillance-public-protection-2026-12-10-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 112334,
+      "byteSize": 112334,
+      "sha256": "0bcbe0c305b0b7487ee5bce8ff1676bd13666d5a43c4b6271155709805b611fe",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "图：AI生成概念示意图（对应英国依《国家安全法》召见伊朗大使及公共场所毒气监测安全计划议题）。",
+      "captions": {
+        "zh-CN": "图：AI生成概念示意图（对应英国依《国家安全法》召见伊朗大使及公共场所毒气监测安全计划议题）。",
+        "zh-TW": "圖：AI生成概念示意圖（對應英國依《國家安全法》召見伊朗大使及公共場所毒氣監測安全計畫議題）。",
+        "en": "AI-generated conceptual illustration depicting UK diplomatic security enforcement under the National Security Act and public-space hazard detection initiatives.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ мер Великобритании по защите дипломатического персонала и раннему выявлению угроз в общественных местах.",
+        "fr": "Illustration conceptuelle générée par l’IA évoquant la réaction diplomatique britannique au titre du National Security Act et les dispositifs de protection des espaces publics."
+      },
+      "coverAlt": {
+        "zh-CN": "一圈板岩蓝同心防护环环绕着一枚置于洁净陶瓷环内的半透明磨砂光学传感穹顶，象征外交安全防护与公共空间风险快速监测治理。",
+        "zh-TW": "一圈板岩藍同心防護環環繞著一枚置於潔淨陶瓷環內的半透明磨砂光學感測穹頂，象徵外交安全防護與公共空間風險快速監測治理。",
+        "en": "A matte slate-blue concentric protective shield ring surrounding a smooth frosted-glass optical dome sensor set in a clean ceramic collar, symbolizing diplomatic security and public-space hazard detection.",
+        "ru": "Матовое серо-синее концентрическое защитное кольцо вокруг гладкого матового стеклянного оптического купольного датчика в керамической оправе, символизирующее дипломатическую безопасность и защиту общественных пространств.",
+        "fr": "Un anneau protecteur concentrique bleu ardoise mat entourant un dôme optique en verre dépoli posé sur un col en céramique épuré, symbolisant la sécurité diplomatique et la détection rapide des risques publics."
+      },
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-10 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-09",
+          "title": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
+          "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk",
+          "publisher": "UK Foreign, Commonwealth & Development Office (GOV.UK)"
+        },
+        {
+          "date": "2026-11-12",
+          "title": "Safe to Breathe: New competition for rapid toxic gas detection innovation",
+          "url": "https://www.gov.uk/government/news/safe-to-breathe-new-competition-for-rapid-toxic-gas-detection-innovation",
+          "publisher": "UK Defence Innovation & Home Office (GOV.UK)"
+        }
+      ],
+      "prompt": "Clean editorial studio tabletop still-life photograph in 16:9 composition, viewed from a gentle high 30-degree angle on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, warm stone, and muted burgundy. Resting on a single low flat pale natural stone slab occupying the central 55 percent of the frame are two minimalist miniature institutional objects: a solid matte slate-blue concentric protective shield ring enclosing a small smooth frosted-glass optical dome sensor on a clean ceramic collar, symbolizing diplomatic security and public-space hazard detection. Soft diffused natural daylight from the left casting gentle clean shadows, crisp depth of field, contemporary museum-catalog editorial photography. Strictly zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows."
+    },
+    {
+      "slug": "eu-electricity-risk-preparedness-grid-integration-2026-12-10",
+      "article": "eu-electricity-risk-preparedness-grid-integration-2026-12-10",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-10/eu-electricity-risk-preparedness-grid-integration-2026-12-10-editorial.webp",
+      "publicPath": "/news-media/2026-12-10/eu-electricity-risk-preparedness-grid-integration-2026-12-10-editorial.webp",
+      "fileName": "eu-electricity-risk-preparedness-grid-integration-2026-12-10-editorial.webp",
+      "filename": "eu-electricity-risk-preparedness-grid-integration-2026-12-10-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 126108,
+      "byteSize": 126108,
+      "sha256": "6636520505c7fc8958c8d5e5cb0235a61b4c4770a9c9c4a4bff120ceef93546f",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "图：AI生成概念示意图（对应欧盟公布电力风险防备计划审查意见及 ACER 跨区电力市场整合评估议题）。",
+      "captions": {
+        "zh-CN": "图：AI生成概念示意图（对应欧盟公布电力风险防备计划审查意见及 ACER 跨区电力市场整合评估议题）。",
+        "zh-TW": "圖：AI生成概念示意圖（對應歐盟公布電力風險防備計畫審查意見及 ACER 跨區電力市場整合評估議題）。",
+        "en": "AI-generated conceptual illustration depicting EU electricity risk-preparedness reviews and cross-border European power market integration.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ проверки планов готовности электросетей ЕС к рискам и интеграции европейского рынка электроэнергии.",
+        "fr": "Illustration conceptuelle générée par l’IA évoquant les avis européens sur la préparation aux risques électriques et l’intégration du marché de l’électricité."
+      },
+      "coverAlt": {
+        "zh-CN": "两枚白色带肋陶瓷高压绝缘子由一根绷紧的拉丝铜质导线相连，旁置一块哑光板岩色模块化电网储能电池单元，象征欧洲跨境电网互联与电力安全防备。",
+        "zh-TW": "兩枚白色帶肋陶瓷高壓絕緣子由一根繃緊的拉絲銅質導線相連，旁置一塊啞光板岩色模組化電網儲能電池單元，象徵歐洲跨境電網互聯與電力安全防備。",
+        "en": "Two ribbed white ceramic high-voltage insulator cylinders joined by a taut brushed-copper conductor arc beside a compact matte-slate modular grid battery unit, symbolizing European cross-border grid integration and electricity risk preparedness.",
+        "ru": "Два белых ребристых керамических высоковольтных изолятора, соединенные натянутой медной дугой рядом с компактным модульным аккумуляторным блоком, символизирующие трансграничную интеграцию электросетей ЕС.",
+        "fr": "Deux isolateurs haute tension cylindriques en céramique blanche nervurée reliés par un arc conducteur en cuivre brossé à côté d’un bloc modulaire de stockage réseau, symbolisant l’intégration électrique européenne et la sécurité des réseaux."
+      },
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-10 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-09",
+          "title": "Commission publishes opinions on EU countries electricity risk-preparedness plans",
+          "url": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
+          "publisher": "European Commission (DG Energy)"
+        },
+        {
+          "date": "2026-11-04",
+          "title": "EU electricity market integration progresses but significant benefits remain untapped",
+          "url": "https://www.acer.europa.eu/news/eu-electricity-market-integration-progresses-significant-benefits-remain-untapped",
+          "publisher": "EU Agency for the Cooperation of Energy Regulators (ACER)"
+        }
+      ],
+      "prompt": "Clean editorial studio tabletop still-life photograph in 16:9 composition, viewed from a gentle high 30-degree angle on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in muted grey-blue, sage green, and warm ivory with a subtle muted amber edge. Resting on a single low flat pale natural stone slab occupying the central 55 percent of the frame are three minimalist miniature power-grid objects: two ribbed white ceramic high-voltage insulator cylinders linked by a taut brushed-copper conductor arc and a compact matte-slate modular grid battery block, symbolizing cross-border electricity market integration and grid risk preparedness. Soft diffused natural daylight from the left casting gentle clean shadows, crisp depth of field, contemporary museum-catalog editorial photography. Strictly zero text, zero letters, zero numbers, zero ruler ticks, zero gauges, zero crests, zero logos, zero watermarks, zero faces, zero flags, zero maps, zero globes, zero charts, zero curves, zero arrows."
+    }
+  ],
+  "retiredAssets": []
+}
