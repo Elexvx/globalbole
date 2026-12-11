@@ -11251,6 +11251,114 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-11",
+      "publishedAt": "2026-12-11T04:15:00Z",
+      "articles": [
+        {
+          "slug": "boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11",
+          "translationKey": "boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11",
+          "category": "technology",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+            "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+          ]
+        },
+        {
+          "slug": "who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11",
+          "translationKey": "who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11",
+          "category": "innovation",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+            "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species"
+          ]
+        },
+        {
+          "slug": "uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11",
+          "translationKey": "uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11",
+          "category": "business",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
+            "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+          ]
+        },
+        {
+          "slug": "ilo-latin-america-labour-overview-2026-12-11",
+          "translationKey": "ilo-latin-america-labour-overview-2026-12-11",
+          "category": "work-life",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/employment-gains-lose-momentum-latin-america-and-caribbean-ilo-warns",
+            "https://www.ilo.org/publications/labour-overview-2026-latin-america-and-caribbean"
+          ]
+        },
+        {
+          "slug": "un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11",
+          "translationKey": "un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11",
+          "category": "current-affairs",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/",
+            "https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites"
+          ]
+        },
+        {
+          "slug": "iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11",
+          "translationKey": "iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11",
+          "category": "energy",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+            "https://energy.ec.europa.eu/news/biomethane-mechanism-first-matching-round-connect-buyers-and-suppliers-2026-11-04_en"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
@@ -11344,5 +11452,5 @@
   ],
   "lastUpdated": "2026-12-08T04:30:00Z",
   "latestIssue": "2026-12-08",
-  "updatedAt": "2026-12-10T04:15:00Z"
+  "updatedAt": "2026-12-11T04:15:00Z"
 }

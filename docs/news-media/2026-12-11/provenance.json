@@ -1,0 +1,319 @@
+{
+  "issue": "2026-12-11",
+  "generatedAt": "2026-12-11T04:15:00Z",
+  "assets": [
+    {
+      "slug": "boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11",
+      "article": "boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-11/boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11-editorial.webp",
+      "publicPath": "/news-media/2026-12-11/boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11-editorial.webp",
+      "fileName": "boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11-editorial.webp",
+      "filename": "boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 103468,
+      "byteSize": 103468,
+      "sha256": "a2469948be807e9dd6ef5de2131c12bd18b8ea91e23bf899b9b91e416f360ada",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英格兰银行系统韧性委员会启动AI网络防御与后量子密码工作流及英国批发市场代币化路线主题，并非金融交易大厅现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英格兰银行系统韧性委员会启动AI网络防御与后量子密码工作流及英国批发市场代币化路线主题，并非金融交易大厅现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英格蘭銀行系統韌性委員會啟動AI網路防禦與後量子密碼工作流及英國批發市場代幣化路線主題，並非金融交易大廳現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the Bank of England's Systemic Resilience Council workstreams and the UK wholesale market tokenisation roadmap; not a facility photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ инициатив Совета системной устойчивости Банка Англии и программы токенизации оптовых рынков Великобритании; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque les chantiers du Conseil de résilience systémique de la Banque d’Angleterre et la feuille de route sur la tokenisation des marchés britanniques ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征英国金融基础设施网络韧性、后量子密码安全与批发市场代币化结算升级的概念视觉。",
+        "zh-TW": "象徵英國金融基礎設施網路韌性、後量子密碼安全與批發市場代幣化結算升級的概念視覺。",
+        "en": "Conceptual visual representing UK financial cyber resilience, post-quantum cryptographic agility, and wholesale settlement tokenisation.",
+        "ru": "Концептуальное изображение киберустойчивости финансовой инфраструктуры Великобритании, постквантовой криптографии и токенизации расчетов.",
+        "fr": "Visuel conceptuel illustrant la cyber-résilience financière britannique, la cryptographie post-quantique et la tokenisation des règlements de gros."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing financial cyber resilience, post-quantum cryptography readiness, and wholesale settlement tokenisation.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-11 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-09",
+          "title": "First meeting of the Systemic Resilience Council",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+          "publisher": "Bank of England"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+          "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+          "publisher": "Bank of England & Financial Conduct Authority"
+        }
+      ]
+    },
+    {
+      "slug": "who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11",
+      "article": "who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-11/who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11-editorial.webp",
+      "publicPath": "/news-media/2026-12-11/who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11-editorial.webp",
+      "fileName": "who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11-editorial.webp",
+      "filename": "who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 94964,
+      "byteSize": 94964,
+      "sha256": "74d7ab55c9a0d6d4da214f04f751aa1a3980324ce1fb9a4479528b855df6eb92",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明世界卫生组织《2026年世界疟疾报告》及欧洲药品管理局首份按动物物种监测抗菌药使用报告主题，并非实验室现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明世界卫生组织《2026年世界疟疾报告》及欧洲药品管理局首份按动物物种监测抗菌药使用报告主题，并非实验室现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明世界衛生組織《2026年世界瘧疾報告》及歐洲藥品管理局首份按動物物種監測抗菌藥使用報告主題，並非實驗室現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the WHO World Malaria Report 2026 and the European Medicines Agency's first EU-level species-based veterinary antimicrobial surveillance report; not a laboratory photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ Всемирного доклада ВОЗ о малярии 2026 года и отчета EMA о мониторинге ветеринарных антимикробных препаратов; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque le Rapport mondial sur le paludisme 2026 de l’OMS et la première analyse par espèce animale de l’EMA sur les antimicrobiens vétérinaires ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征全球传染病流行病学监测、抗疟防控创新与欧洲兽用抗菌药物耐药性治理的概念视觉。",
+        "zh-TW": "象徵全球傳染病流行病學監測、抗瘧防控創新與歐洲獸用抗菌藥物抗藥性治理的概念視覺。",
+        "en": "Conceptual visual representing global epidemiological surveillance, malaria control innovation, and European antimicrobial stewardship.",
+        "ru": "Концептуальное изображение глобального эпидемиологического надзора, борьбы с малярией и мониторинга устойчивости к противомикробным препаратам в Европе.",
+        "fr": "Visuel conceptuel représentant la surveillance épidémiologique mondiale, la lutte contre le paludisme et le suivi européen de la résistance aux antimicrobiens."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing global malaria epidemiology surveillance and European veterinary antimicrobial stewardship research.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-11 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-09",
+          "title": "Malaria gains under pressure as disease changes and progress slows",
+          "url": "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+          "publisher": "World Health Organization (WHO)"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "New report provides first EU-level analysis of antimicrobial use by animal species",
+          "url": "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species",
+          "publisher": "European Medicines Agency (EMA)"
+        }
+      ]
+    },
+    {
+      "slug": "uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11",
+      "article": "uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11",
+      "category": "business",
+      "localPath": "/news-media/2026-12-11/uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11-editorial.webp",
+      "publicPath": "/news-media/2026-12-11/uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11-editorial.webp",
+      "fileName": "uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11-editorial.webp",
+      "filename": "uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 98816,
+      "byteSize": 98816,
+      "sha256": "9f3d0033d5e935aeaa99a3a989cabe095b13271a675d7fdf1efd4b37b8192753",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英印第十四次经济财金对话超5.5亿英镑投资落地及欧洲央行数字欧元2027年试点进展主题，并非签约现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英印第十四次经济财金对话超5.5亿英镑投资落地及欧洲央行数字欧元2027年试点进展主题，并非签约现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英印第十四次經濟財金對話逾5.5億英鎊投資落地及歐洲央行數位歐元2027年試點進展主題，並非簽約現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the £550 million UK-India investment package and the European Central Bank's digital euro pilot preparations; not a signing ceremony photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ британско-индийского инвестиционного пакета на £550 млн и подготовки пилотного проекта цифрового евро ЕЦБ; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque l’accord d’investissement Royaume-Uni–Inde de 550 millions de livres et la préparation du pilote de l’euro numérique par la BCE ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征英印跨境产业资本合作与欧洲数字货币支付基础设施演进的概念视觉。",
+        "zh-TW": "象徵英印跨境產業資本合作與歐洲數位貨幣支付基礎設施演進的概念視覺。",
+        "en": "Conceptual visual representing UK-India bilateral investment flows and European digital currency payment infrastructure.",
+        "ru": "Концептуальное изображение британско-индийских инвестиционных потоков и платежной инфраструктуры цифрового евро.",
+        "fr": "Visuel conceptuel illustrant les flux d’investissements entre le Royaume-Uni et l’Inde ainsi que l’infrastructure de paiement de l’euro numérique."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing UK-India bilateral capital investment flows and European Central Bank digital euro payment infrastructure.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-11 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-10",
+          "title": "Chancellor India deal to bring UK thousands of jobs and millions in investment",
+          "url": "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
+          "publisher": "HM Treasury (GOV.UK)"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "ECB publishes new digital euro progress report",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+          "publisher": "European Central Bank (ECB)"
+        }
+      ]
+    },
+    {
+      "slug": "ilo-latin-america-labour-overview-2026-12-11",
+      "article": "ilo-latin-america-labour-overview-2026-12-11",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-11/ilo-latin-america-labour-overview-2026-12-11-editorial.webp",
+      "publicPath": "/news-media/2026-12-11/ilo-latin-america-labour-overview-2026-12-11-editorial.webp",
+      "fileName": "ilo-latin-america-labour-overview-2026-12-11-editorial.webp",
+      "filename": "ilo-latin-america-labour-overview-2026-12-11-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 93626,
+      "byteSize": 93626,
+      "sha256": "8576ac54bf38a650a65b24dd1c6d5a87a9832aa9684c7f3614eaa9eeda8ab269",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际劳工组织《2026年拉丁美洲和加勒比地区劳动展望》报告主题，并非职场现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际劳工组织《2026年拉丁美洲和加勒比地区劳动展望》报告主题，并非职场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際勞工組織《2026年拉丁美洲和加勒比地區勞動展望》報告主題，並非職場現場照片。",
+        "en": "AI-generated conceptual illustration: depicts findings from the ILO's 2026 Labour Overview of Latin America and the Caribbean; not a workplace photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ выводов отчета МОТ «Обзор рынка труда Латинской Америки и Карибского бассейна 2026»; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque les conclusions du Panorama du travail 2026 de l’OIT pour l’Amérique latine et les Caraïbes ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征拉丁美洲和加勒比地区劳动力市场结构、正规就业促进与职场政策转型的概念视觉。",
+        "zh-TW": "象徵拉丁美洲和加勒比地區勞動力市場結構、正規就業促進與職場政策轉型的概念視覺。",
+        "en": "Conceptual workplace visual representing labour market dynamics, formal job creation, and workforce transition policy in Latin America and the Caribbean.",
+        "ru": "Концептуальное изображение динамики рынка труда, политики формализации занятости и адаптации кадров в Латинской Америке и Карибском бассейне.",
+        "fr": "Visuel conceptuel illustrant la dynamique du marché du travail, la formalisation de l’emploi et les politiques de compétences en Amérique latine et dans les Caraïbes."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing regional labour market dynamics, formal employment policy, and workforce resilience in Latin America and the Caribbean.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-11 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-09",
+          "title": "Employment gains lose momentum in Latin America and the Caribbean, ILO warns",
+          "url": "https://www.ilo.org/resource/news/employment-gains-lose-momentum-latin-america-and-caribbean-ilo-warns",
+          "publisher": "International Labour Organization (ILO)"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "Labour Overview 2026 of Latin America and the Caribbean",
+          "url": "https://www.ilo.org/publications/labour-overview-2026-latin-america-and-caribbean",
+          "publisher": "ILO Regional Office for Latin America and the Caribbean"
+        }
+      ]
+    },
+    {
+      "slug": "un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11",
+      "article": "un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-11/un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11-editorial.webp",
+      "publicPath": "/news-media/2026-12-11/un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11-editorial.webp",
+      "fileName": "un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11-editorial.webp",
+      "filename": "un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 95368,
+      "byteSize": 95368,
+      "sha256": "dcf0a92b081d6ac134f140f382afc7888560f59e141b519ec14cee3873ac2c43",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明2026年联合国水大会阿布扎比闭幕成果及英国地方清理非法倾倒场税费减免政策主题，并非会场或整治现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明2026年联合国水大会阿布扎比闭幕成果及英国地方清理非法倾倒场税费减免政策主题，并非会场或整治现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明2026年聯合國水大會阿布達比閉幕成果及英國地方清理非法傾倒場稅費減免政策主題，並非會場或整治現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the 2026 UN Water Conference outcomes in Abu Dhabi and the UK's Landfill Tax rebate for clearing illegal waste sites; not a site photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ итогов Водной конференции ООН 2026 года в Абу-Даби и британской программы налоговых вычетов за ликвидацию нелегальных свалок; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque les résultats de la Conférence de l’ONU sur l’eau 2026 à Abou Dabi et l’allègement fiscal britannique pour nettoyer les décharges illégales ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征全球水资源多边治理、清洁饮水安全与地方市政环境修复执法的概念视觉。",
+        "zh-TW": "象徵全球水資源多邊治理、潔淨飲水安全與地方市政環境修復執法的概念視覺。",
+        "en": "Conceptual civic-environment visual representing global water governance and municipal environmental remediation.",
+        "ru": "Концептуальное изображение глобального управления водными ресурсами и муниципальной экологической очистки.",
+        "fr": "Visuel civique conceptuel représentant la gouvernance mondiale de l’eau et la réhabilitation environnementale municipale."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing global UN water governance and municipal environmental remediation policy.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-11 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-10",
+          "title": "UN Water Conference delivers major outcomes for global water action",
+          "url": "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/",
+          "publisher": "United Nations Sustainable Development"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Government to cut councils' bills for clearing illegal waste sites",
+          "url": "https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites",
+          "publisher": "UK Department for Environment, Food & Rural Affairs (GOV.UK)"
+        }
+      ]
+    },
+    {
+      "slug": "iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11",
+      "article": "iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-11/iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11-editorial.webp",
+      "publicPath": "/news-media/2026-12-11/iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11-editorial.webp",
+      "fileName": "iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11-editorial.webp",
+      "filename": "iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 139252,
+      "byteSize": 139252,
+      "sha256": "18f2ae57d09e6a58f0520d09717ef8851eb5554dd622c30968c13b38170c0225",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际能源署政企能源与AI论坛及欧盟生物甲烷机制首轮撮合窗口主题，并非数据中心或燃气站现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际能源署政企能源与AI论坛及欧盟生物甲烷机制首轮撮合窗口主题，并非数据中心或燃气站现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際能源署政企能源與AI論壇及歐盟生物甲烷機制首輪撮合窗口主題，並非資料中心或燃氣站現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the IEA's energy and AI policy forum and the European Union's first Biomethane Mechanism matching round; not a facility photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ форума МЭА по энергетике и ИИ и первого раунда механизма сопоставления спроса и предложения биометана в ЕС; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque le forum de l’AIE sur l’énergie et l’IA ainsi que le premier tour de mise en relation du mécanisme européen du biométhane ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征人工智能算力电力保障、电网扩容规划与欧洲生物甲烷清洁燃气转型的概念视觉。",
+        "zh-TW": "象徵人工智慧算力電力保障、電網擴容規劃與歐洲生物甲烷潔淨燃氣轉型的概念視覺。",
+        "en": "Conceptual energy-transition visual representing artificial intelligence power infrastructure planning and European biomethane market matching.",
+        "ru": "Концептуальное изображение планирования энергоинфраструктуры для искусственного интеллекта и европейского рынка биометана.",
+        "fr": "Visuel conceptuel de la transition énergétique illustrant l’alimentation électrique de l’IA et le marché européen du biométhane."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing artificial intelligence power infrastructure planning and European biomethane clean gas market matching.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-11 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-10",
+          "title": "IEA convenes government and industry leaders to address key issues in fast-moving field of energy and AI",
+          "url": "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+          "publisher": "International Energy Agency (IEA)"
+        },
+        {
+          "date": "2026-11-04",
+          "title": "Biomethane Mechanism: First matching round to connect buyers and suppliers",
+          "url": "https://energy.ec.europa.eu/news/biomethane-mechanism-first-matching-round-connect-buyers-and-suppliers-2026-11-04_en",
+          "publisher": "European Commission (DG Energy)"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

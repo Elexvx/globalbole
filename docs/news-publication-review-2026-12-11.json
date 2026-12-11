@@ -1,0 +1,78 @@
+{
+  "issue": "2026-12-11",
+  "reviewedAt": "2026-12-11T04:15:00Z",
+  "selectedCount": 6,
+  "deferredCount": 2,
+  "selected": [
+    {
+      "slug": "boe-systemic-resilience-ai-post-quantum-tokenisation-2026-12-11",
+      "category": "technology",
+      "title": "英格兰银行系统韧性委员会确立AI防御与后量子密码四大议程，协同推进批发市场代币化",
+      "primaryUrls": [
+        "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+        "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation"
+      ]
+    },
+    {
+      "slug": "who-world-malaria-report-ema-antimicrobial-surveillance-2026-12-11",
+      "category": "innovation",
+      "title": "世卫《2026年世界疟疾报告》警示耐药与气候冲击，EMA首次按动物物种发布欧盟抗菌药使用监测",
+      "primaryUrls": [
+        "https://www.who.int/news/item/09-12-2026-malaria-gains-under-pressure-as-disease-changes-and-progress-slows",
+        "https://www.ema.europa.eu/en/news/new-report-provides-first-eu-level-analysis-antimicrobial-use-animal-species"
+      ]
+    },
+    {
+      "slug": "uk-india-550m-investment-deal-ecb-digital-euro-progress-2026-12-11",
+      "category": "business",
+      "title": "英印财金对话签下超5.5亿英镑投资协议创造2600岗位，欧央行锚定2027年下半年数字欧元试点",
+      "primaryUrls": [
+        "https://www.gov.uk/government/news/chancellor-india-deal-to-bring-uk-thousands-of-jobs-and-millions-in-investment--2",
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+      ]
+    },
+    {
+      "slug": "ilo-latin-america-labour-overview-2026-12-11",
+      "category": "work-life",
+      "title": "国际劳工组织拉美就业展望：疫情后适龄就业率首次回落，非正规就业压降陷入停滞",
+      "primaryUrls": [
+        "https://www.ilo.org/resource/news/employment-gains-lose-momentum-latin-america-and-caribbean-ilo-warns",
+        "https://www.ilo.org/publications/labour-overview-2026-latin-america-and-caribbean"
+      ]
+    },
+    {
+      "slug": "un-water-conference-abu-dhabi-uk-illegal-waste-crackdown-2026-12-11",
+      "category": "current-affairs",
+      "title": "2026年联合国水大会在阿布扎比闭幕动员数十亿美元资金，英国削减地方清理非法垃圾场填埋税账单",
+      "primaryUrls": [
+        "https://www.un.org/sustainabledevelopment/blog/2026/12/closing-press-release-2026-un-water-conference/",
+        "https://www.gov.uk/government/news/government-to-cut-councils-bills-for-clearing-illegal-waste-sites"
+      ]
+    },
+    {
+      "slug": "iea-energy-ai-g7-forum-eu-biomethane-matching-2026-12-11",
+      "category": "energy",
+      "title": "国际能源署发布《为人工智能供能》报告支撑G7议程，欧盟生物甲烷首轮供需撮合进入冲刺窗口",
+      "primaryUrls": [
+        "https://www.iea.org/news/iea-convenes-government-and-industry-leaders-to-address-key-issues-in-fast-moving-field-of-energy-and-ai",
+        "https://energy.ec.europa.eu/news/biomethane-mechanism-first-matching-round-connect-buyers-and-suppliers-2026-11-04_en"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "date": "2026-12-10",
+      "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports",
+      "url": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
+      "publisher": "World Trade Organization (WTO)",
+      "reason": "Routine archival web portal launch for Basic Instruments and Selected Documents (BISD) compilations without new substantive trade rules or binding member commitments."
+    },
+    {
+      "date": "2026-12-10",
+      "title": "PM statement on Gadi Eisenkot's election as Prime Minister of Israel: 10 December 2026",
+      "url": "https://www.gov.uk/government/news/pm-statement-on-gadi-eisenkots-election-as-prime-minister-of-israel-10-december-2026",
+      "publisher": "UK Prime Minister's Office (GOV.UK)",
+      "reason": "Brief diplomatic congratulatory statement without new concrete policy instruments, funding allocations, or operational commitments."
+    }
+  ]
+}
