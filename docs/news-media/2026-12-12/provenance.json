@@ -1,0 +1,321 @@
+{
+  "issue": "2026-12-12",
+  "generatedAt": "2026-12-12T05:18:00Z",
+  "assets": [
+    {
+      "slug": "eu-ai-cybersecurity-challenge-business-wallets-2026-12-12",
+      "article": "eu-ai-cybersecurity-challenge-business-wallets-2026-12-12",
+      "category": "technology",
+      "localPath": "/news-media/2026-12-12/eu-ai-cybersecurity-challenge-business-wallets-2026-12-12-editorial.webp",
+      "publicPath": "/news-media/2026-12-12/eu-ai-cybersecurity-challenge-business-wallets-2026-12-12-editorial.webp",
+      "fileName": "eu-ai-cybersecurity-challenge-business-wallets-2026-12-12-editorial.webp",
+      "filename": "eu-ai-cybersecurity-challenge-business-wallets-2026-12-12-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 114284,
+      "byteSize": 114284,
+      "sha256": "a4faa4ef57d4ae1a0110695587b352118c6df20e3e529ae6dd3efcdef07211e4",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟1500万欧元AI驱动网络安全大挑战赛及欧洲企业数字钱包政治协议主题，并非赛事或机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟1500万欧元AI驱动网络安全大挑战赛及欧洲企业数字钱包政治协议主题，并非赛事或机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟1500萬歐元AI驅動網路安全大挑戰賽及歐洲企業數位錢包政治協議主題，並非賽事或機構現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the European Commission's €15 million AI cybersecurity Grand Challenge and the political agreement on European Business Wallets; not an event photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ европейского конкурса по ИИ-кибербезопасности на €15 млн и соглашения о цифровых бизнес-кошельках ЕС; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque le Grand Challenge européen de cybersécurité par l’IA et l’accord sur les portefeuilles numériques d’entreprise ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征欧盟人工智能辅助网络安全漏洞修复与跨成员国企业数字钱包互认体系的概念视觉。",
+        "zh-TW": "象徵歐盟人工智慧輔助網路安全漏洞修復與跨成員國企業數位錢包互認體系的概念視覺。",
+        "en": "Conceptual visual representing European AI-assisted cybersecurity vulnerability remediation and cross-border European Business Wallets.",
+        "ru": "Концептуальное изображение европейских решений ИИ-кибербезопасности и трансграничных цифровых кошельков для бизнеса в ЕС.",
+        "fr": "Visuel conceptuel illustrant la cybersécurité européenne assistée par l’IA et les portefeuilles numériques d’entreprise dans les 27 États membres."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing European AI-assisted cybersecurity vulnerability remediation and cross-border European Business Wallets digital identity infrastructure.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-12 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-11",
+          "title": "Commission launches challenge on AI-powered cybersecurity",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+          "publisher": "European Commission (DG CONNECT)"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Commission welcomes political agreement on European Business Wallets",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets",
+          "publisher": "European Commission (DG CONNECT)"
+        }
+      ]
+    },
+    {
+      "slug": "ema-chmp-december-approvals-2027-work-programme-2026-12-12",
+      "article": "ema-chmp-december-approvals-2027-work-programme-2026-12-12",
+      "category": "innovation",
+      "localPath": "/news-media/2026-12-12/ema-chmp-december-approvals-2027-work-programme-2026-12-12-editorial.webp",
+      "publicPath": "/news-media/2026-12-12/ema-chmp-december-approvals-2027-work-programme-2026-12-12-editorial.webp",
+      "fileName": "ema-chmp-december-approvals-2027-work-programme-2026-12-12-editorial.webp",
+      "filename": "ema-chmp-december-approvals-2027-work-programme-2026-12-12-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 95992,
+      "byteSize": 95992,
+      "sha256": "16f0e2ed459f964aee66f8fbec0190b41baabc7f88aaf91b3288665af1d742ee",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧洲药品管理局CHMP十二月新药推荐获批及管理委员会通过2027年工作计划主题，并非实验室或会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧洲药品管理局CHMP十二月新药推荐获批及管理委员会通过2027年工作计划主题，并非实验室或会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐洲藥品管理局CHMP十二月新藥推薦獲批及管理委員會通過2027年工作計畫主題，並非實驗室或會議現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the European Medicines Agency's December 2026 CHMP medicine recommendations and Management Board 2027 work programme adoption; not a laboratory photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ декабрьских рекомендаций комитета CHMP и утверждения рабочей программы EMA на 2027 год; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque les recommandations de décembre 2026 du comité CHMP et l’adoption du programme de travail 2027 de l’EMA ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征欧洲创新药物审评获批、罕见病疗法突破与新药事监管立法落地的概念视觉。",
+        "zh-TW": "象徵歐洲創新藥物審評獲批、罕見病療法突破與新藥事監管立法落地的概念視覺。",
+        "en": "Conceptual visual representing European pharmaceutical authorizations, orphan rare-disease breakthroughs, and regulatory framework modernization.",
+        "ru": "Концептуальное изображение регистрации новых лекарственных препаратов в ЕС, терапии орфанных заболеваний и реформы фармацевтического регулирования.",
+        "fr": "Visuel conceptuel représentant l’évaluation européenne des médicaments innovants, les thérapies orphelines et la mise en œuvre de la nouvelle législation pharmaceutique."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing European Medicines Agency new drug approvals, rare disease therapies, and the 2027 EU pharmaceutical regulatory work programme.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-12 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-11",
+          "title": "Meeting highlights from the Committee for Medicinal Products for Human Use (CHMP) 7-10 December 2026",
+          "url": "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+          "publisher": "European Medicines Agency (EMA)"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "EMA Management Board: highlights of December 2026 meeting",
+          "url": "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting",
+          "publisher": "European Medicines Agency (EMA)"
+        }
+      ]
+    },
+    {
+      "slug": "wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12",
+      "article": "wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12",
+      "category": "business",
+      "localPath": "/news-media/2026-12-12/wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12-editorial.webp",
+      "publicPath": "/news-media/2026-12-12/wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12-editorial.webp",
+      "fileName": "wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12-editorial.webp",
+      "filename": "wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 112000,
+      "byteSize": 112000,
+      "sha256": "5aee6d77157d5fb23b03a61bf8a53e99df78bb230019f0babb2da8e3d87a6120",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明世界贸易组织103.2货物贸易晴雨表及联合国贸发会议2026年41万亿美元全球贸易预测主题，并非港口现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明世界贸易组织103.2货物贸易晴雨表及联合国贸发会议2026年41万亿美元全球贸易预测主题，并非港口现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明世界貿易組織103.2貨物貿易晴雨表及聯合國貿發會議2026年41兆美元全球貿易預測主題，並非港口現場照片。",
+        "en": "AI-generated conceptual illustration: depicts the December 2026 WTO Goods Trade Barometer reading of 103.2 and UNCTAD's $41 trillion global trade projection; not a port photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ декабрьского Барометра торговли товарами ВТО (103,2) и прогноза ЮНКТАД по мировому товарообороту в $41 трлн; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque le baromètre du commerce des marchandises de l’OMC à 103,2 et la prévision de 41 000 milliards de dollars de la CNUCED ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征全球集装箱航运复苏、人工智能硬件供应链需求与年度跨境贸易规模创新高的概念视觉。",
+        "zh-TW": "象徵全球貨櫃航運復甦、人工智慧硬體供應鏈需求與年度跨境貿易規模創新高的概念視覺。",
+        "en": "Conceptual visual representing resilient container shipping, AI-enabling semiconductor hardware trade, and record global trade volumes.",
+        "ru": "Концептуальное изображение устойчивости контейнерных перевозок, торговли полупроводниковым оборудованием для ИИ и рекордного мирового товарооборота.",
+        "fr": "Visuel conceptuel illustrant la résilience du fret conteneurisé, les échanges de composants pour l’IA et le niveau record du commerce mondial en 2026."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing resilient global container shipping, AI-enabling semiconductor hardware trade flows, and record 2026 global merchandise trade.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-12 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-11",
+          "title": "Barometer signals resilient goods trade through the end of 2026",
+          "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+          "publisher": "World Trade Organization (WTO)"
+        },
+        {
+          "date": "2026-12-03",
+          "title": "Global trade set to reach a record $41 trillion in 2026",
+          "url": "https://unctad.org/news/global-trade-set-reach-record-41-trillion-2026",
+          "publisher": "UN Trade and Development (UNCTAD)"
+        }
+      ]
+    },
+    {
+      "slug": "ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12",
+      "article": "ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12",
+      "category": "work-life",
+      "localPath": "/news-media/2026-12-12/ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12.jpg",
+      "publicPath": "/news-media/2026-12-12/ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12.jpg",
+      "fileName": "ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12.jpg",
+      "filename": "ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "sourceURL": "https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent",
+      "rightsEvidenceURL": "https://www.ilo.org/rights-and-permissions",
+      "license": "International Labour Organization Rights and Permissions (© Alioune Ndiaye/ILO)",
+      "licenseURL": "https://www.ilo.org/rights-and-permissions",
+      "width": 1440,
+      "height": 960,
+      "format": "jpeg",
+      "bytes": 225723,
+      "byteSize": 225723,
+      "sha256": "1566ca893a7f669c62f674dd7cb0685b41239487d0f1f08ddf6572e1ff7e13f9",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "2026年12月10日国际劳工组织（ILO）与法国开发署（AFD）在日内瓦总部举行战略与技术磋商现场（摄影：© Alioune Ndiaye/ILO），依据 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 条款使用，原图载于 [ILO News](https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent)。",
+      "captions": {
+        "zh-CN": "2026年12月10日国际劳工组织（ILO）与法国开发署（AFD）在日内瓦总部举行战略与技术磋商现场（摄影：© Alioune Ndiaye/ILO），依据 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 条款使用，原图载于 [ILO News](https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent)。",
+        "zh-TW": "2026年12月10日國際勞工組織（ILO）與法國開發署（AFD）在日內瓦總部舉行戰略與技術磋商現場（攝影：© Alioune Ndiaye/ILO），依據 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 條款使用，原圖載於 [ILO News](https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent)。",
+        "en": "Official photograph from the 10 December 2026 ILO and French Development Agency (AFD) consultation in Geneva (Credit: © Alioune Ndiaye/ILO), used under [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), sourced from [ILO News](https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent).",
+        "ru": "Официальная фотография стратегических консультаций МОТ и Французского агентства развития (AFD) в Женеве 10 декабря 2026 года (фото: © Alioune Ndiaye/ILO), условия использования: [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), источник: [ILO News](https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent).",
+        "fr": "Photographie officielle de la consultation stratégique du 10 décembre 2026 entre l’OIT et l’Agence française de développement (AFD) à Genève (crédit : © Alioune Ndiaye/ILO), utilisée conformément aux [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), source : [ILO News](https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent)."
+      },
+      "coverAlt": {
+        "zh-CN": "国际劳工组织与法国开发署代表在日内瓦总部举行促进体面就业与公正转型战略技术磋商现场",
+        "zh-TW": "國際勞工組織與法國開發署代表在日內瓦總部舉行促進體面就業與公正轉型戰略技術磋商現場",
+        "en": "Officials from the International Labour Organization and the French Development Agency during strategic consultations on decent employment in Geneva",
+        "ru": "Участники стратегических консультаций Международной организации труда и Французского агентства развития в штаб-квартире МОТ в Женеве",
+        "fr": "Représentants de l’Organisation internationale du travail et de l’Agence française de développement réunis en consultation stratégique à Genève"
+      },
+      "primarySources": [
+        {
+          "date": "2026-12-11",
+          "title": "ILO and the French Development Agency strengthen collaboration to advance decent job creation and just transitions",
+          "url": "https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent",
+          "publisher": "International Labour Organization (ILO)"
+        },
+        {
+          "date": "2026-12-08",
+          "title": "AI skills at work: building a competitive advantage for Europe",
+          "url": "https://www.cedefop.europa.eu/en/news/ai-skills-work-building-competitive-advantage-europe",
+          "publisher": "European Centre for the Development of Vocational Training (Cedefop)"
+        }
+      ]
+    },
+    {
+      "slug": "un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12",
+      "article": "un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12",
+      "category": "current-affairs",
+      "localPath": "/news-media/2026-12-12/un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12-editorial.webp",
+      "publicPath": "/news-media/2026-12-12/un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12-editorial.webp",
+      "fileName": "un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12-editorial.webp",
+      "filename": "un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "width": 1376,
+      "height": 768,
+      "format": "webp",
+      "bytes": 86440,
+      "byteSize": 86440,
+      "sha256": "977689c37dce3386db87d2e9e5ec9ecfba23857163166f5f6e349a230f65a7ed",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明联合国人权高专就黎巴嫩局势呼吁降温及联合国专家联合警示独立监督受阻主题，并非日内瓦会场或实地照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明联合国人权高专就黎巴嫩局势呼吁降温及联合国专家联合警示独立监督受阻主题，并非日内瓦会场或实地照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明聯合國人權高專就黎巴嫩局勢呼籲降溫及聯合國專家聯合警示獨立監督受阻主題，並非日內瓦會場或實地照片。",
+        "en": "AI-generated conceptual illustration: depicts the UN High Commissioner's appeal for de-escalation in Lebanon and the joint UN warning against intimidation of independent human rights monitors; not a field photograph.",
+        "ru": "Иллюстрация создана ИИ: концептуальный образ призыва Верховного комиссара ООН к деэскалации в Ливане и совместного заявления экспертов ООН в защиту независимого мониторинга; не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : évoque l’appel du Haut-Commissaire de l’ONU à la désescalade au Liban et l’alerte conjointe sur la protection des experts indépendants ; il ne s’agit pas d’une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "象征国际冲突降温呼吁、多边法治问责与联合国独立人权监督机制保障的概念视觉。",
+        "zh-TW": "象徵國際衝突降溫呼籲、多邊法治問責與聯合國獨立人權監督機制保障的概念視覺。",
+        "en": "Conceptual visual representing international conflict de-escalation, legal accountability, and independent UN human rights monitoring.",
+        "ru": "Концептуальное изображение дипломатической деэскалации, международной правовой ответственности и независимого правозащитного мониторинга ООН.",
+        "fr": "Visuel conceptuel illustrant l’appel à la désescalade diplomatique, la redevabilité juridique et la protection du suivi indépendant des droits humains de l’ONU."
+      },
+      "prompt": "Editorial studio tabletop still-life photograph representing United Nations diplomatic de-escalation appeals and the protection of independent international human rights monitoring mandates.",
+      "rightsBasis": "Original AI-generated conceptual editorial still-life illustration created specifically for Globalbole 2026-12-12 issue following docs/daily-news-publishing.md Rule 5; zero third-party logos or copyrighted imagery.",
+      "primarySources": [
+        {
+          "date": "2026-12-11",
+          "title": "Lebanon: Türk calls on all concerned to refrain from violence and inflammatory",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/lebanon-turk-calls-all-concerned-refrain-violence-and-inflammatory",
+          "publisher": "UN Human Rights Office (OHCHR)"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Harassment, threats of arrest and intimidation risk silencing independent human rights monitoring, UN experts warn",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/harassment-threats-arrest-and-intimidation-risk-silencing-independent-human",
+          "publisher": "UN Human Rights Treaty Bodies & Special Procedures (OHCHR)"
+        }
+      ]
+    },
+    {
+      "slug": "eu-north-seas-offshore-wind-fusion-strategy-2026-12-12",
+      "article": "eu-north-seas-offshore-wind-fusion-strategy-2026-12-12",
+      "category": "energy",
+      "localPath": "/news-media/2026-12-12/eu-north-seas-offshore-wind-fusion-strategy-2026-12-12.jpg",
+      "publicPath": "/news-media/2026-12-12/eu-north-seas-offshore-wind-fusion-strategy-2026-12-12.jpg",
+      "fileName": "eu-north-seas-offshore-wind-fusion-strategy-2026-12-12.jpg",
+      "filename": "eu-north-seas-offshore-wind-fusion-strategy-2026-12-12.jpg",
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "sourceURL": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+      "rightsEvidenceURL": "https://commission.europa.eu/legal-notice_en",
+      "license": "European Union CC BY 4.0 / Commission Reuse Notice",
+      "licenseURL": "https://commission.europa.eu/legal-notice_en",
+      "width": 991,
+      "height": 661,
+      "format": "jpeg",
+      "bytes": 113200,
+      "byteSize": 113200,
+      "sha256": "a1217b3bfa67414d698cc0ee5b7ab79a87118c2548d54cc77ad25afe5c061139",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "欧盟能源委员丹·约根森（Dan Jørgensen）出席2026年12月10日北海能源合作机制（NSEC）部长级会议官方照片，遵循 [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en) 许可协议，图像源自 [European Commission DG Energy / AV Portal](https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en)。",
+      "captions": {
+        "zh-CN": "欧盟能源委员丹·约根森（Dan Jørgensen）出席2026年12月10日北海能源合作机制（NSEC）部长级会议官方照片，遵循 [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en) 许可协议，图像源自 [European Commission DG Energy / AV Portal](https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en)。",
+        "zh-TW": "歐盟能源委員丹·約根森（Dan Jørgensen）出席2026年12月10日北海能源合作機制（NSEC）部長級會議官方照片，遵循 [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en) 授權條款，圖像源自 [European Commission DG Energy / AV Portal](https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en)。",
+        "en": "Official European Commission photograph showing Energy Commissioner Dan Jørgensen at the 10 December 2026 North Seas Energy Cooperation Ministerial Meeting, licensed under [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en), sourced from [European Commission DG Energy / AV Portal](https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en).",
+        "ru": "Официальная фотография участия еврокомиссара по энергетике Дана Йоргенсена в министерской встрече Энергетического сотрудничества стран Северного моря 10 декабря 2026 года, лицензия [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en), источник: [European Commission DG Energy / AV Portal](https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en).",
+        "fr": "Photographie officielle de la participation du commissaire européen Dan Jørgensen à la réunion ministérielle de la Coopération énergétique des mers du Nord le 10 décembre 2026, sous licence [European Union CC BY 4.0](https://commission.europa.eu/legal-notice_en), issue de [European Commission DG Energy / AV Portal](https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en)."
+      },
+      "coverAlt": {
+        "zh-CN": "欧盟能源委员丹·约根森出席北海能源合作机制部长级会议推进区域海上风电部署官方现场照片",
+        "zh-TW": "歐盟能源委員丹·約根森出席北海能源合作機制部長級會議推進區域離岸風電部署官方現場照片",
+        "en": "European Energy Commissioner Dan Jørgensen participating in the North Seas Energy Cooperation Ministerial Meeting on regional offshore wind deployment",
+        "ru": "Еврокомиссар по энергетике Дан Йоргенсен на министерском заседании Сотрудничества стран Северного моря по развитию морской ветроэнергетики",
+        "fr": "Le commissaire européen à l’Énergie Dan Jørgensen lors de la réunion ministérielle de la Coopération énergétique des mers du Nord consacrée à l’éolien offshore"
+      },
+      "primarySources": [
+        {
+          "date": "2026-12-10",
+          "title": "The North Seas Energy Cooperation advance on regional offshore wind deployment",
+          "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+          "publisher": "European Commission (DG Energy)"
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Fusion energy and ITER — EU Fusion Strategy",
+          "url": "https://energy.ec.europa.eu/topics/research-and-technology/fusion-energy-and-iter_en",
+          "publisher": "European Commission (DG Energy)"
+        }
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

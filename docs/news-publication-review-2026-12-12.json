@@ -1,0 +1,84 @@
+{
+  "issue": "2026-12-12",
+  "reviewedAt": "2026-12-12T05:18:00Z",
+  "selectedCount": 6,
+  "deferredCount": 2,
+  "selected": [
+    {
+      "slug": "eu-ai-cybersecurity-challenge-business-wallets-2026-12-12",
+      "category": "technology",
+      "assetKind": "ai_generated_editorial_illustration",
+      "title": "欧盟启动1500万欧元AI网络安全大挑战赛，欧洲企业数字钱包达成政治协议年省最高1500亿欧元",
+      "primaryUrls": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+        "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+      ]
+    },
+    {
+      "slug": "ema-chmp-december-approvals-2027-work-programme-2026-12-12",
+      "category": "innovation",
+      "assetKind": "ai_generated_editorial_illustration",
+      "title": "欧洲药管局12月推荐批准10款新药全年累计达89款，管理委员会通过2027年工作计划迎接新药事立法",
+      "primaryUrls": [
+        "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+        "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting"
+      ]
+    },
+    {
+      "slug": "wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12",
+      "category": "business",
+      "assetKind": "ai_generated_editorial_illustration",
+      "title": "WTO货物贸易晴雨表升至103.2展现年末韧性，贸发会议预计2026年全球贸易额首破41万亿美元",
+      "primaryUrls": [
+        "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+        "https://unctad.org/news/global-trade-set-reach-record-41-trillion-2026"
+      ]
+    },
+    {
+      "slug": "ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12",
+      "category": "work-life",
+      "assetKind": "official_editorial_photo",
+      "title": "国际劳工组织与法国开发署深化发展融资促就业协作，欧盟调查揭示61%劳动者面临AI技能升级需求",
+      "primaryUrls": [
+        "https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent",
+        "https://www.cedefop.europa.eu/en/news/ai-skills-work-building-competitive-advantage-europe"
+      ]
+    },
+    {
+      "slug": "un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12",
+      "category": "current-affairs",
+      "assetKind": "ai_generated_editorial_illustration",
+      "title": "联合国人权高专呼吁黎巴嫩各方克制降温，两大联合国机制联合警示针对独立人权专家的恐吓威胁",
+      "primaryUrls": [
+        "https://www.ohchr.org/en/press-releases/2026/12/lebanon-turk-calls-all-concerned-refrain-violence-and-inflammatory",
+        "https://www.ohchr.org/en/press-releases/2026/12/harassment-threats-arrest-and-intimidation-risk-silencing-independent-human"
+      ]
+    },
+    {
+      "slug": "eu-north-seas-offshore-wind-fusion-strategy-2026-12-12",
+      "category": "energy",
+      "assetKind": "official_editorial_photo",
+      "title": "北海能源合作机制推进跨国海上风电与能源岛建设，欧盟首份核聚变战略锚定2034年商业化框架",
+      "primaryUrls": [
+        "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+        "https://energy.ec.europa.eu/topics/research-and-technology/fusion-energy-and-iter_en"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "date": "2026-12-11",
+      "title": "Temporary disruption to Insolvency Service online services",
+      "url": "https://www.gov.uk/government/news/temporary-disruption-to-insolvency-service-online-services",
+      "publisher": "UK Insolvency Service (GOV.UK)",
+      "reason": "Routine single-day IT maintenance service notice with zero policy or regulatory substance."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "New statistics provide detailed picture of UK fishing activity over 14 years",
+      "url": "https://www.gov.uk/government/news/new-statistics-provide-detailed-picture-of-uk-fishing-activity-over-14-years",
+      "publisher": "UK Marine Management Organisation (GOV.UK)",
+      "reason": "Historical 2012–2025 statistical dataset alignment release without new catch quotas, licensing changes, or binding policy measures."
+    }
+  ]
+}

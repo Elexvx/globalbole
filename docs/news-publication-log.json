@@ -11359,6 +11359,114 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-12",
+      "publishedAt": "2026-12-12T05:18:00Z",
+      "articles": [
+        {
+          "slug": "eu-ai-cybersecurity-challenge-business-wallets-2026-12-12",
+          "translationKey": "eu-ai-cybersecurity-challenge-business-wallets-2026-12-12",
+          "category": "technology",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity",
+            "https://digital-strategy.ec.europa.eu/en/news/commission-welcomes-political-agreement-european-business-wallets"
+          ]
+        },
+        {
+          "slug": "ema-chmp-december-approvals-2027-work-programme-2026-12-12",
+          "translationKey": "ema-chmp-december-approvals-2027-work-programme-2026-12-12",
+          "category": "innovation",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ema.europa.eu/en/news/meeting-highlights-committee-medicinal-products-human-use-chmp-7-10-december-2026",
+            "https://www.ema.europa.eu/en/news/ema-management-board-highlights-december-2026-meeting"
+          ]
+        },
+        {
+          "slug": "wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12",
+          "translationKey": "wto-goods-barometer-103-2-unctad-41-trillion-trade-2026-12-12",
+          "category": "business",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+            "https://unctad.org/news/global-trade-set-reach-record-41-trillion-2026"
+          ]
+        },
+        {
+          "slug": "ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12",
+          "translationKey": "ilo-afd-decent-jobs-cedefop-ai-skills-2026-12-12",
+          "category": "work-life",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/ilo-and-french-development-agency-strengthen-collaboration-advance-decent",
+            "https://www.cedefop.europa.eu/en/news/ai-skills-work-building-competitive-advantage-europe"
+          ]
+        },
+        {
+          "slug": "un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12",
+          "translationKey": "un-ohchr-lebanon-deescalation-independent-monitoring-2026-12-12",
+          "category": "current-affairs",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ohchr.org/en/press-releases/2026/12/lebanon-turk-calls-all-concerned-refrain-violence-and-inflammatory",
+            "https://www.ohchr.org/en/press-releases/2026/12/harassment-threats-arrest-and-intimidation-risk-silencing-independent-human"
+          ]
+        },
+        {
+          "slug": "eu-north-seas-offshore-wind-fusion-strategy-2026-12-12",
+          "translationKey": "eu-north-seas-offshore-wind-fusion-strategy-2026-12-12",
+          "category": "energy",
+          "status": "published",
+          "languages": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+            "https://energy.ec.europa.eu/topics/research-and-technology/fusion-energy-and-iter_en"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
@@ -11452,5 +11560,5 @@
   ],
   "lastUpdated": "2026-12-08T04:30:00Z",
   "latestIssue": "2026-12-08",
-  "updatedAt": "2026-12-11T04:15:00Z"
+  "updatedAt": "2026-12-12T05:18:00Z"
 }
