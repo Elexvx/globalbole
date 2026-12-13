@@ -1,0 +1,261 @@
+{
+  "issue": "2026-12-13",
+  "generatedAt": "2026-12-13T13:30:00+09:00",
+  "policyNote": "Primary source pages were inspected first. Technology (DG CONNECT GettyImages stock), Business (OECD report covers), and Work-Life (OECD fallback graphic) lacked reusable official photos; Innovation (ESA), Current Affairs (UNDP/UN News), and Energy (EIB) hosted official photos on their primary pages, but unattended scheduled execution does not grant interactive shell network approval for external binary download, so all six stories use canonical Rule 5 16:9 studio editorial still-life illustrations (1376x768 metadata-stripped WebP) with explicit five-language AI disclosure.",
+  "retiredAssets": [],
+  "assets": [
+    {
+      "slug": "eu-uk-fourth-cyber-dialogue-london-2026",
+      "translationKey": "eu-uk-fourth-cyber-dialogue-london-2026",
+      "category": "technology",
+      "fileName": "eu-uk-fourth-cyber-dialogue-london-2026.webp",
+      "filename": "eu-uk-fourth-cyber-dialogue-london-2026.webp",
+      "publicPath": "/news-media/2026-12-13/eu-uk-fourth-cyber-dialogue-london-2026.webp",
+      "localPath": "/news-media/2026-12-13/eu-uk-fourth-cyber-dialogue-london-2026.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Quiet, bright editorial studio tabletop still-life photograph on a clean light architectural workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three minimalist miniature objects: two interlocking brushed satin-steel rings, a translucent smoked-glass shield block, and a neat small loop of clear optical glass filament. Soft diffused overhead studio daylight, subtle realistic contact shadows, shallow editorial depth of field, calm institutional aesthetic. Strictly zero text, zero letters, zero numbers, zero ticks, zero gauges, zero logos, zero flags, zero maps, zero charts, zero human figures.",
+      "rightsBasis": "Original AI-generated editorial still-life illustration created for Globalbole under Rule 5 with explicit five-language AI disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 107142,
+      "byteSize": 107142,
+      "sha256": "d0e118046f445cddeca2c89b99f2dc18c923133332b8aad37b9c33aa535b2ffe",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "配图：AI生成概念示意图，呼应欧盟与英国第四次网络对话中的关键服务韧性与跨境协同防护议题（非现场新闻照片）。",
+      "captions": {
+        "zh-CN": "配图：AI生成概念示意图，呼应欧盟与英国第四次网络对话中的关键服务韧性与跨境协同防护议题（非现场新闻照片）。",
+        "zh-TW": "配圖：AI生成概念示意圖，呼應歐盟與英國第四次網路對話中的關鍵服務韌性與跨境協同防護議題（非現場新聞照片）。",
+        "en": "Illustration: AI-generated conceptual illustration reflecting cross-Channel cybersecurity coordination and critical-infrastructure resilience at the 4th EU-UK Cyber Dialogue (not a documentary news photograph).",
+        "ru": "Иллюстрация: концептуальная иллюстрация, созданная ИИ, отражающая трансграничную координацию кибербезопасности и защиту критических сервисов в рамках четвёртого кибердиалога ЕС и Великобритании (не документальная новостная фотография).",
+        "fr": "Illustration : illustration conceptuelle générée par l’IA évoquant la coordination transmanche en matière de cybersécurité et de résilience des services critiques lors du 4e dialogue cyber UE–Royaume-Uni (il ne s’agit pas d’une photographie de presse)."
+      },
+      "coverAlt": {
+        "zh-CN": "反映欧盟与英国网络安全机制协作与关键基础设施防护的概念静物画面",
+        "zh-TW": "反映歐盟與英國網路安全機制協作與關鍵基礎設施防護的概念靜物畫面",
+        "en": "Conceptual studio still-life composition symbolizing EU-UK cybersecurity cooperation and critical service resilience",
+        "ru": "Концептуальная студийная композиция, символизирующая координацию кибербезопасности между ЕС и Великобританией",
+        "fr": "Composition éditoriale conceptuelle évoquant la coopération en cybersécurité entre l’Union européenne et le Royaume-Uni"
+      },
+      "sourceURLs": [
+        "https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london",
+        "https://www.eeas.europa.eu/eeas/eu-uk-press-release-4th-cyber-dialogue-london_en"
+      ]
+    },
+    {
+      "slug": "bepicolombo-two-spacecraft-mercury-separation-2026",
+      "translationKey": "bepicolombo-two-spacecraft-mercury-separation-2026",
+      "category": "innovation",
+      "fileName": "bepicolombo-two-spacecraft-mercury-separation-2026.webp",
+      "filename": "bepicolombo-two-spacecraft-mercury-separation-2026.webp",
+      "publicPath": "/news-media/2026-12-13/bepicolombo-two-spacecraft-mercury-separation-2026.webp",
+      "localPath": "/news-media/2026-12-13/bepicolombo-two-spacecraft-mercury-separation-2026.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Quiet, bright editorial studio tabletop still-life photograph on a clean light architectural workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, warm stone, warm ivory, and subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three minimalist miniature objects: a smooth matte pale-grey ceramic planetary sphere, a small brushed satin-aluminum octagonal satellite module, and a sleek rectangular satin-aluminum orbiter module with a matte navy fin resting separately across the slab. Soft diffused overhead studio daylight, subtle realistic contact shadows, clean institutional editorial aesthetic. Strictly zero text, zero letters, zero numbers, zero ticks, zero gauges, zero logos, zero flags, zero maps, zero charts, zero human figures.",
+      "rightsBasis": "Original AI-generated editorial still-life illustration created for Globalbole under Rule 5 with explicit five-language AI disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 96692,
+      "byteSize": 96692,
+      "sha256": "8972dfe52ebd0ac8dd7c7ae59a9e693d8dcbeb68136520b6489b86cdd4afed58",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "配图：AI生成概念示意图，呼应欧日“贝皮可伦坡号”MPO与Mio双探测器在轨分离及水星协同观测里程碑（非现场新闻照片）。",
+      "captions": {
+        "zh-CN": "配图：AI生成概念示意图，呼应欧日“贝皮可伦坡号”MPO与Mio双探测器在轨分离及水星协同观测里程碑（非现场新闻照片）。",
+        "zh-TW": "配圖：AI生成概念示意圖，呼應歐日「貝皮可倫坡號」MPO與Mio雙探測器在軌分離及水星協同觀測里程碑（非現場新聞照片）。",
+        "en": "Illustration: AI-generated conceptual illustration reflecting the BepiColombo MPO and Mio dual-orbiter separation around Mercury (not a documentary news photograph).",
+        "ru": "Иллюстрация: концептуальная иллюстрация, созданная ИИ, отражающая разделение аппаратов MPO и Mio миссии BepiColombo на орбите Меркурия (не документальная новостная фотография).",
+        "fr": "Illustration : illustration conceptuelle générée par l’IA évoquant la séparation des orbiteurs MPO et Mio de la mission BepiColombo autour de Mercure (il ne s’agit pas d’une photographie de presse)."
+      },
+      "coverAlt": {
+        "zh-CN": "反映欧日水星双轨探测器成功分离并展开协同探测的概念静物画面",
+        "zh-TW": "反映歐日水星雙軌探測器成功分離並展開協同探測的概念靜物畫面",
+        "en": "Conceptual studio still-life composition symbolizing the dual-orbiter BepiColombo separation around Mercury",
+        "ru": "Концептуальная студийная композиция, символизирующая разделение двух орбитальных аппаратов BepiColombo у Меркурия",
+        "fr": "Composition éditoriale conceptuelle évoquant la séparation des deux orbiteurs BepiColombo autour de Mercure"
+      },
+      "sourceURLs": [
+        "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+        "https://www.esa.int/media/about-us/directorates/science/bepicolombo/media-briefing-bepicolombo-becomes-two-spacecraft-mission-at-mercury"
+      ]
+    },
+    {
+      "slug": "oecd-tax-to-gdp-vat-record-highs-2026",
+      "translationKey": "oecd-tax-to-gdp-vat-record-highs-2026",
+      "category": "business",
+      "fileName": "oecd-tax-to-gdp-vat-record-highs-2026.webp",
+      "filename": "oecd-tax-to-gdp-vat-record-highs-2026.webp",
+      "publicPath": "/news-media/2026-12-13/oecd-tax-to-gdp-vat-record-highs-2026.webp",
+      "localPath": "/news-media/2026-12-13/oecd-tax-to-gdp-vat-record-highs-2026.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Quiet, bright editorial studio tabletop still-life photograph on a clean light architectural workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, warm ivory, warm stone, muted grey-blue, and subtle muted burgundy accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three minimalist miniature objects: three graduated matte off-white ceramic stepped blocks arranged in ascending height, two neatly stacked brushed-copper civic discs, and a small clear solid optical glass cube. Soft diffused overhead studio daylight, subtle realistic contact shadows, crisp editorial composition. Strictly zero text, zero letters, zero numbers, zero ruler marks, zero gauges, zero logos, zero flags, zero maps, zero charts, zero human figures.",
+      "rightsBasis": "Original AI-generated editorial still-life illustration created for Globalbole under Rule 5 with explicit five-language AI disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 94178,
+      "byteSize": 94178,
+      "sha256": "bb6e9d35e7314e21e87c2a56f869b06b7daa7efd451951b589499e647d7ff259",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "配图：AI生成概念示意图，呼应经合组织2026年宏观税负与标准增值税率双创新高及跨境电商税制数字化趋势（非现场新闻照片）。",
+      "captions": {
+        "zh-CN": "配图：AI生成概念示意图，呼应经合组织2026年宏观税负与标准增值税率双创新高及跨境电商税制数字化趋势（非现场新闻照片）。",
+        "zh-TW": "配圖：AI生成概念示意圖，呼應經合組織2026年宏觀稅負與標準加值稅率雙創新高及跨境電商稅制數位化趨勢（非現場新聞照片）。",
+        "en": "Illustration: AI-generated conceptual illustration reflecting record OECD tax-to-GDP ratios, higher standard VAT rates, and digital tax compliance (not a documentary news photograph).",
+        "ru": "Иллюстрация: концептуальная иллюстрация, созданная ИИ, отражающая рекордную налоговую нагрузку в странах ОЭСР и цифровизацию администрирования НДС (не документальная новостная фотография).",
+        "fr": "Illustration : illustration conceptuelle générée par l’IA évoquant les niveaux records de pression fiscale et de taux de TVA dans les pays de l’OCDE ainsi que la numérisation de la conformité fiscale (il ne s’agit pas d’une photographie de presse)."
+      },
+      "coverAlt": {
+        "zh-CN": "反映经合组织成员国宏观税负攀升与增值税数字化征管变革的概念静物画面",
+        "zh-TW": "反映經合組織成員國宏觀稅負攀升與加值稅數位化徵管變革的概念靜物畫面",
+        "en": "Conceptual studio still-life composition symbolizing rising OECD tax revenues and digitalized VAT administration",
+        "ru": "Концептуальная студийная композиция, символизирующая рост налоговых поступлений ОЭСР и цифровизацию администрирования НДС",
+        "fr": "Composition éditoriale conceptuelle évoquant la hausse des recettes fiscales et la numérisation de la TVA dans les pays de l’OCDE"
+      },
+      "sourceURLs": [
+        "https://www.oecd.org/en/about/news/press-releases/2026/12/labour-taxes-push-tax-revenues-in-oecd-countries-to-new-high-in-2025.html",
+        "https://www.oecd.org/en/publications/consumption-tax-trends-2026_1597a636-en.html",
+        "https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en.html"
+      ]
+    },
+    {
+      "slug": "oecd-unemployment-35-5-million-youth-gap-2026",
+      "translationKey": "oecd-unemployment-35-5-million-youth-gap-2026",
+      "category": "work-life",
+      "fileName": "oecd-unemployment-35-5-million-youth-gap-2026.webp",
+      "filename": "oecd-unemployment-35-5-million-youth-gap-2026.webp",
+      "publicPath": "/news-media/2026-12-13/oecd-unemployment-35-5-million-youth-gap-2026.webp",
+      "localPath": "/news-media/2026-12-13/oecd-unemployment-35-5-million-youth-gap-2026.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Quiet, bright editorial studio tabletop still-life photograph on a clean light architectural workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, warm ivory, muted grey-blue, warm stone, and subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three minimalist miniature objects: two parallel matte-ceramic architectural arch bridges of slightly different heights, a smooth warm-ash wood connecting beam, and three simple faceless glazed ceramic geometric cylinders representing workforce pathways. Soft diffused overhead studio daylight, subtle realistic contact shadows, serene editorial framing. Strictly zero text, zero letters, zero numbers, zero ticks, zero gauges, zero logos, zero flags, zero maps, zero charts, zero human faces.",
+      "rightsBasis": "Original AI-generated editorial still-life illustration created for Globalbole under Rule 5 with explicit five-language AI disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 65248,
+      "byteSize": 65248,
+      "sha256": "ca57b00b76c50dfe7e83d3bb8fbd2ecf1921c087e08f0a8b1096a1cfe973657c",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "配图：AI生成概念示意图，呼应经合组织3550万失业人口规模与青年群体就业结构性落差（非现场新闻照片）。",
+      "captions": {
+        "zh-CN": "配图：AI生成概念示意图，呼应经合组织3550万失业人口规模与青年群体就业结构性落差（非现场新闻照片）。",
+        "zh-TW": "配圖：AI生成概念示意圖，呼應經合組織3550萬失業人口規模與青年群體就業結構性落差（非現場新聞照片）。",
+        "en": "Illustration: AI-generated conceptual illustration reflecting OECD labour market divergence and the gap between youth and prime-age employment (not a documentary news photograph).",
+        "ru": "Иллюстрация: концептуальная иллюстрация, созданная ИИ, отражающая расслоение рынков труда ОЭСР и разрыв между занятостью молодёжи и старших возрастных групп (не документальная новостная фотография).",
+        "fr": "Illustration : illustration conceptuelle générée par l’IA évoquant les divergences du marché du travail dans l’OCDE et l’écart persistant entre l’emploi des jeunes et celui des actifs plus âgés (il ne s’agit pas d’une photographie de presse)."
+      },
+      "coverAlt": {
+        "zh-CN": "反映经合组织就业市场结构分化与青年群体求职代际落差的概念静物画面",
+        "zh-TW": "反映經合組織就業市場結構分化與青年群體求職代際落差的概念靜物畫面",
+        "en": "Conceptual studio still-life composition symbolizing labour market divergence and the youth employment gap across OECD economies",
+        "ru": "Концептуальная студийная композиция, символизирующая расслоение рынка труда и разрыв в занятости молодёжи в странах ОЭСР",
+        "fr": "Composition éditoriale conceptuelle évoquant les écarts de marché du travail et le chômage des jeunes dans la zone OCDE"
+      },
+      "sourceURLs": [
+        "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/unemployment-rates-updated-december-2026.html",
+        "https://www.oecd.org/en/topics/employment.html"
+      ]
+    },
+    {
+      "slug": "un-undp-gaza-firas-market-recovery-2026",
+      "translationKey": "un-undp-gaza-firas-market-recovery-2026",
+      "category": "current-affairs",
+      "fileName": "un-undp-gaza-firas-market-recovery-2026.webp",
+      "filename": "un-undp-gaza-firas-market-recovery-2026.webp",
+      "publicPath": "/news-media/2026-12-13/un-undp-gaza-firas-market-recovery-2026.webp",
+      "localPath": "/news-media/2026-12-13/un-undp-gaza-firas-market-recovery-2026.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Quiet, bright editorial studio tabletop still-life photograph on a clean light architectural workbench with softly overlapping large geometric matte cardstock color-block planes in warm ivory, sage green, warm stone, muted grey-blue, and subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three minimalist miniature objects: two warm unglazed terracotta miniature architectural arcade blocks with clean arches, a small neatly woven natural-fiber market tray, and a neatly folded square of muted sage-green woven linen. Soft diffused overhead studio daylight, subtle realistic contact shadows, dignified calm editorial aesthetic. Strictly zero text, zero letters, zero numbers, zero ticks, zero gauges, zero logos, zero flags, zero maps, zero charts, zero human figures.",
+      "rightsBasis": "Original AI-generated editorial still-life illustration created for Globalbole under Rule 5 with explicit five-language AI disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 83876,
+      "byteSize": 83876,
+      "sha256": "a452dc5f2096a5a103dec0605634c86e4dff5809de8afd4ec326950d3b827c26",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "配图：AI生成概念示意图，呼应联合国开发计划署推动加沙城菲拉斯集市清废修复与早期生计复苏（非现场新闻照片）。",
+      "captions": {
+        "zh-CN": "配图：AI生成概念示意图，呼应联合国开发计划署推动加沙城菲拉斯集市清废修复与早期生计复苏（非现场新闻照片）。",
+        "zh-TW": "配圖：AI生成概念示意圖，呼應聯合國開發計畫署推動加薩城菲拉斯集市清廢修復與早期生計復甦（非現場新聞照片）。",
+        "en": "Illustration: AI-generated conceptual illustration reflecting the UNDP-supported clearance and early-recovery reopening of Gaza City’s historic Firas Market (not a documentary news photograph).",
+        "ru": "Иллюстрация: концептуальная иллюстрация, созданная ИИ, отражающая расчистку и восстановление исторического рынка Фирас в Газе при поддержке ПРООН (не документальная новостная фотография).",
+        "fr": "Illustration : illustration conceptuelle générée par l’IA évoquant le déblaiement et la réhabilitation du marché historique Firas de Gaza soutenus par le PNUD (il ne s’agit pas d’une photographie de presse)."
+      },
+      "coverAlt": {
+        "zh-CN": "反映加沙城历史集市清废修复与社区商业生计复苏的概念静物画面",
+        "zh-TW": "反映加薩城歷史集市清廢修復與社區商業生計復甦的概念靜物畫面",
+        "en": "Conceptual studio still-life composition symbolizing urban market rehabilitation and livelihood recovery in Gaza City",
+        "ru": "Концептуальная студийная композиция, символизирующая восстановление исторического городского рынка и местных средств к существованию",
+        "fr": "Composition éditoriale conceptuelle évoquant la réhabilitation d’un marché urbain historique et la reprise des moyens de subsistance"
+      },
+      "sourceURLs": [
+        "https://news.un.org/en/story/2026/12/1168987",
+        "https://www.undp.org/stories/bringing-gaza-citys-historic-firas-market-back-life"
+      ]
+    },
+    {
+      "slug": "eib-hungary-230m-electricity-grid-modernisation-2026",
+      "translationKey": "eib-hungary-230m-electricity-grid-modernisation-2026",
+      "category": "energy",
+      "fileName": "eib-hungary-230m-electricity-grid-modernisation-2026.webp",
+      "filename": "eib-hungary-230m-electricity-grid-modernisation-2026.webp",
+      "publicPath": "/news-media/2026-12-13/eib-hungary-230m-electricity-grid-modernisation-2026.webp",
+      "localPath": "/news-media/2026-12-13/eib-hungary-230m-electricity-grid-modernisation-2026.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Quiet, bright editorial studio tabletop still-life photograph on a clean light architectural workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, sage green, muted grey-blue, warm ivory, and subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three minimalist miniature objects: two slender brushed satin-steel geometric pylon forms connected by a clean taut brushed-copper wire, and a ribbed matte off-white ceramic electrical insulator cylinder resting beside them. Soft diffused overhead studio daylight, subtle realistic contact shadows, crisp institutional editorial framing. Strictly zero text, zero letters, zero numbers, zero ticks, zero gauges, zero logos, zero flags, zero maps, zero charts, zero human figures.",
+      "rightsBasis": "Original AI-generated editorial still-life illustration created for Globalbole under Rule 5 with explicit five-language AI disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 84812,
+      "byteSize": 84812,
+      "sha256": "9b59bcb136dbb1fb7eddcda8cf649cf766be50778cd7916593c67584f222a585",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "配图：AI生成概念示意图，呼应欧洲投资银行2.3亿欧元支持匈牙利国家输电网升级与可再生能源并网（非现场新闻照片）。",
+      "captions": {
+        "zh-CN": "配图：AI生成概念示意图，呼应欧洲投资银行2.3亿欧元支持匈牙利国家输电网升级与可再生能源并网（非现场新闻照片）。",
+        "zh-TW": "配圖：AI生成概念示意圖，呼應歐洲投資銀行2.3億歐元支持匈牙利國家輸電網升級與再生能源併網（非現場新聞照片）。",
+        "en": "Illustration: AI-generated conceptual illustration reflecting the €230 million EIB financing package for modernising Hungary’s national electricity transmission grid (not a documentary news photograph).",
+        "ru": "Иллюстрация: концептуальная иллюстрация, созданная ИИ, отражающая пакет финансирования ЕИБ в размере 230 млн евро на модернизацию национальной электросети Венгрии (не документальная новостная фотография).",
+        "fr": "Illustration : illustration conceptuelle générée par l’IA évoquant l’enveloppe de 230 millions d’euros de la BEI dédiée à la modernisation du réseau de transport d’électricité hongrois (il ne s’agit pas d’une photographie de presse)."
+      },
+      "coverAlt": {
+        "zh-CN": "反映欧洲投资银行支持匈牙利高压输电网络升级与清洁能源并网的概念静物画面",
+        "zh-TW": "反映歐洲投資銀行支持匈牙利高壓輸電網路升級與潔淨能源併網的概念靜物畫面",
+        "en": "Conceptual studio still-life composition symbolizing high-voltage transmission grid modernisation and clean-energy integration in Hungary",
+        "ru": "Концептуальная студийная композиция, символизирующая модернизацию высоковольтных электросетей и интеграцию возобновляемой энергетики в Венгрии",
+        "fr": "Composition éditoriale conceptuelle évoquant la modernisation du réseau électrique haute tension et l’intégration des énergies renouvelables en Hongrie"
+      },
+      "sourceURLs": [
+        "https://www.eib.org/en/press/all/2026-460-eib-and-hungarian-partners-sign-a-eur230-million-financing-package-for-hungary-s-electricity-networks",
+        "https://www.eib.org/en/press/all/2026-273-eib-approves-over-eur9-billion-in-financing-to-boost-european-businesses-and-energy-autonomy"
+      ]
+    }
+  ]
+}

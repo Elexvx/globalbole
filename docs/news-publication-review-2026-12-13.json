@@ -1,0 +1,161 @@
+{
+  "issue": "2026-12-13",
+  "reviewedAt": "2026-12-13T13:30:00+09:00",
+  "summary": {
+    "candidatesEvaluated": 8,
+    "selectedForPublication": 6,
+    "deferredRoutineCandidates": 2,
+    "locales": [
+      "zh-CN",
+      "zh-TW",
+      "en",
+      "ru",
+      "fr"
+    ]
+  },
+  "published": [
+    {
+      "slug": "eu-uk-fourth-cyber-dialogue-london-2026",
+      "category": "technology",
+      "title": "欧盟与英国在伦敦举行第四次网络对话，深化人工智能安全与关键服务韧性合作",
+      "titleEn": "EU and UK deepen AI cybersecurity and critical-service resilience ties at 4th London Cyber Dialogue",
+      "sources": [
+        {
+          "date": "2026-12-11",
+          "title": "EU and UK deepen cooperation on cyber security at 4th Cyber Dialogue in London",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/eu-and-uk-deepen-cooperation-cyber-security-4th-cyber-dialogue-london"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "EU-UK : Press release on the 4th Cyber Dialogue in London",
+          "url": "https://www.eeas.europa.eu/eeas/eu-uk-press-release-4th-cyber-dialogue-london_en"
+        }
+      ],
+      "media": "/news-media/2026-12-13/eu-uk-fourth-cyber-dialogue-london-2026.webp",
+      "mediaKind": "ai_generated_editorial_illustration"
+    },
+    {
+      "slug": "bepicolombo-two-spacecraft-mercury-separation-2026",
+      "category": "innovation",
+      "title": "欧日“贝皮可伦坡号”成功实现双星分离，人类首次在轨双航天器同步探测水星",
+      "titleEn": "ESA and JAXA’s BepiColombo separates into Mercury’s first dual-spacecraft mission",
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Media briefing: BepiColombo becomes two-spacecraft mission at Mercury",
+          "url": "https://www.esa.int/media/about-us/directorates/science/bepicolombo/media-briefing-bepicolombo-becomes-two-spacecraft-mission-at-mercury"
+        }
+      ],
+      "media": "/news-media/2026-12-13/bepicolombo-two-spacecraft-mercury-separation-2026.webp",
+      "mediaKind": "ai_generated_editorial_illustration"
+    },
+    {
+      "slug": "oecd-tax-to-gdp-vat-record-highs-2026",
+      "category": "business",
+      "title": "OECD宏观税负升至34.2%历史新高，标准增值税率均值突破19.5%",
+      "titleEn": "OECD tax-to-GDP ratio hits record 34.2% as average standard VAT rate climbs to 19.5%",
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "title": "Labour taxes push tax revenues in OECD countries to new high in 2025",
+          "url": "https://www.oecd.org/en/about/news/press-releases/2026/12/labour-taxes-push-tax-revenues-in-oecd-countries-to-new-high-in-2025.html"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Consumption Tax Trends 2026: VAT/GST and Excise, Core Features and Trends",
+          "url": "https://www.oecd.org/en/publications/consumption-tax-trends-2026_1597a636-en.html"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "Revenue Statistics 2026: Convergence of Tax Revenues",
+          "url": "https://www.oecd.org/en/publications/revenue-statistics-2026_a8a96038-en.html"
+        }
+      ],
+      "media": "/news-media/2026-12-13/oecd-tax-to-gdp-vat-record-highs-2026.webp",
+      "mediaKind": "ai_generated_editorial_illustration"
+    },
+    {
+      "slug": "oecd-unemployment-35-5-million-youth-gap-2026",
+      "category": "work-life",
+      "title": "OECD整体失业率稳于5.0%但失业人数增至3550万，青年与成年就业代际落差凸显",
+      "titleEn": "OECD unemployment holds at 5.0% as jobless total climbs to 35.5 million amid wide youth gap",
+      "sources": [
+        {
+          "date": "2026-12-10",
+          "title": "Unemployment Rates, OECD - Updated: October 2026",
+          "url": "https://www.oecd.org/en/data/insights/statistical-releases/2026/12/unemployment-rates-updated-december-2026.html"
+        },
+        {
+          "date": "2026-12-10",
+          "title": "OECD Employment Policy Portal",
+          "url": "https://www.oecd.org/en/topics/employment.html"
+        }
+      ],
+      "media": "/news-media/2026-12-13/oecd-unemployment-35-5-million-youth-gap-2026.webp",
+      "mediaKind": "ai_generated_editorial_illustration"
+    },
+    {
+      "slug": "un-undp-gaza-firas-market-recovery-2026",
+      "category": "current-affairs",
+      "title": "清运逾40万立方米垃圾后，联合国开发计划署推动加沙城百年菲拉斯集市明年初重开",
+      "titleEn": "UN-backed rehabilitation prepares Gaza City’s historic Firas Market to reopen after 400,000 m³ waste clearance",
+      "sources": [
+        {
+          "date": "2026-12-12",
+          "title": "Bringing war-torn Gaza's historic Firas Market back to life",
+          "url": "https://news.un.org/en/story/2026/12/1168987"
+        },
+        {
+          "date": "2026-11-07",
+          "title": "Bringing Gaza City's historic Firas Market back to life",
+          "url": "https://www.undp.org/stories/bringing-gaza-citys-historic-firas-market-back-life"
+        }
+      ],
+      "media": "/news-media/2026-12-13/un-undp-gaza-firas-market-recovery-2026.webp",
+      "mediaKind": "ai_generated_editorial_illustration"
+    },
+    {
+      "slug": "eib-hungary-230m-electricity-grid-modernisation-2026",
+      "category": "energy",
+      "title": "欧洲投资银行与匈牙利签署2.3亿欧元电网现代化融资方案，扩容工业区与新能源消纳能力",
+      "titleEn": "EIB signs €230 million grid modernisation package with Hungary to expand industrial and renewable capacity",
+      "sources": [
+        {
+          "date": "2026-12-02",
+          "title": "EIB and Hungarian partners sign a €230 million financing package for Hungary's electricity networks",
+          "url": "https://www.eib.org/en/press/all/2026-460-eib-and-hungarian-partners-sign-a-eur230-million-financing-package-for-hungary-s-electricity-networks"
+        },
+        {
+          "date": "2026-08-27",
+          "title": "EIB approves over €9 billion in financing to boost European businesses and energy autonomy",
+          "url": "https://www.eib.org/en/press/all/2026-273-eib-approves-over-eur9-billion-in-financing-to-boost-european-businesses-and-energy-autonomy"
+        }
+      ],
+      "media": "/news-media/2026-12-13/eib-hungary-230m-electricity-grid-modernisation-2026.webp",
+      "mediaKind": "ai_generated_editorial_illustration"
+    }
+  ],
+  "deferred": [
+    {
+      "slug": "wto-bisd-annual-compilation-web-portal-2026-12-10",
+      "category": "business",
+      "title": "WTO Secretariat launches new web portal for annual compilation of key WTO decisions, reports (BISD)",
+      "sourceDate": "2026-12-10",
+      "sourceUrl": "https://www.wto.org/english/news_e/news26_e/publ_10dec26_582_e.htm",
+      "reason": "Routine archival document web portal launch without new trade policy or macroeconomic data increment; logged as deferred."
+    },
+    {
+      "slug": "itcilo-hdpn-decent-work-mooc-2026-12-11",
+      "category": "work-life",
+      "title": "Promoting decent work across the humanitarian, development and peace nexus (HDPN) MOOC",
+      "sourceDate": "2026-12-11",
+      "sourceUrl": "https://www.ilo.org/publications/promoting-decent-work-across-humanitarian-development-and-peace-nexus-hdpn",
+      "reason": "Routine training course / MOOC enrollment announcement without new labour-market statistics or regulatory changes; logged as deferred."
+    }
+  ]
+}
