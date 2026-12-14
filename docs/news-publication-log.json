@@ -11553,6 +11553,85 @@
           "cover": "/news-media/2026-12-13/eib-hungary-230m-electricity-grid-modernisation-2026.webp"
         }
       ]
+    },
+    {
+      "issue": "2026-12-14",
+      "publishedAt": "2026-12-14T13:15:00+09:00",
+      "languages": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articles": [
+        {
+          "slug": "esa-space-grade-linux-foundation-2026",
+          "category": "technology",
+          "title": "欧空局携手Linux基金会启动“太空级Linux”联盟，推动航天器星载AI与自主飞行软件标准化",
+          "status": "published",
+          "sourceURLs": [
+            "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/latest-news/esa-joins-international-team-to-advance-linux-for-space",
+            "https://www.prnewswire.com/news-releases/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems-302961166.html"
+          ],
+          "cover": "/news-media/2026-12-14/esa-space-grade-linux-foundation-2026-editorial.webp"
+        },
+        {
+          "slug": "eib-12-5b-techeu-scaleup-europe-fund-2026",
+          "category": "innovation",
+          "title": "欧投行集团批准125亿欧元一揽子融资，TechEU与扩容版欧洲科技冠军倡议落地首批硬科技投资",
+          "status": "published",
+          "sourceURLs": [
+            "https://www.eib.org/en/press/all/2026-489-eib-group-approves-first-investment-under-expanded-european-tech-champions-initiative-as-part-of-eur12-5-billion-financing-package",
+            "https://www.eib.org/en/press/all/2026-490-eib-brings-together-european-institutions-and-spanish-banks-to-unlock-new-financing-for-the-space-sector"
+          ],
+          "cover": "/news-media/2026-12-14/eib-12-5b-techeu-scaleup-europe-fund-2026-editorial.webp"
+        },
+        {
+          "slug": "imf-pakistan-1-2b-eff-rsf-reviews-2026",
+          "category": "business",
+          "title": "IMF完成巴基斯坦第四次EFF与第三次RSF审查，批准即时拨付约12亿美元并确认外储升至215亿美元",
+          "status": "published",
+          "sourceURLs": [
+            "https://www.imf.org/en/news/articles/2026/12/11/pr-26405-board-concludes-2026-article-iv-consultation-pakistan-and-completes-eff-and-rsf-reviews",
+            "https://www.imf.org/en/news/articles/2026/10/07/pr26326-pakistan-imf-complete-2026-aiv-consultation-reaches-sla-on-4th-review-eff-3rd-review-for-rsf"
+          ],
+          "cover": "/news-media/2026-12-14/imf-pakistan-1-2b-eff-rsf-reviews-2026-editorial.webp"
+        },
+        {
+          "slug": "who-health-spending-300x-gap-uhc-2026",
+          "category": "work-life",
+          "title": "世卫组织新报告警示：高收入国家人均公共卫生支出达低收入国家的300倍以上，逾21亿人面临看病财务困境",
+          "status": "published",
+          "sourceURLs": [
+            "https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
+            "https://www.who.int/news-room/events/detail/2026/12/12/default-calendar/universal-health-coverage-(uhc)-high-level-forum-2026"
+          ],
+          "cover": "/news-media/2026-12-14/who-health-spending-300x-gap-uhc-2026-editorial.webp"
+        },
+        {
+          "slug": "eu-council-ukraine-facility-tenth-payment-3b-2026",
+          "category": "current-affairs",
+          "title": "欧盟理事会批准“乌克兰援助机制”第十笔近30亿欧元拨款，累计计划放款将突破430亿欧元",
+          "status": "published",
+          "sourceURLs": [
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+            "https://www.consilium.europa.eu/en/policies/ukraine-facility/"
+          ],
+          "cover": "/news-media/2026-12-14/eu-council-ukraine-facility-tenth-payment-3b-2026-editorial.webp"
+        },
+        {
+          "slug": "eib-terna-unicredit-1-05b-sacoi3-interconnector-2026",
+          "category": "energy",
+          "title": "欧投行与裕信银行向Terna提供10.5亿欧元融资，推进意法Sa.Co.I.3海底高压直流电网互联工程",
+          "status": "published",
+          "sourceURLs": [
+            "https://www.eib.org/en/press/all/2026-462-terna-eib-and-unicredit-provide-eur1-05-billion-in-financing-for-sa-co-i-3-the-electricity-interconnector-between-tuscany-corsica-and-sardinia",
+            "https://www.eib.org/en/press/all/2026-273-eib-approves-over-eur9-billion-in-financing-to-boost-european-businesses-and-energy-autonomy"
+          ],
+          "cover": "/news-media/2026-12-14/eib-terna-unicredit-1-05b-sacoi3-interconnector-2026-editorial.webp"
+        }
+      ]
     }
   ],
   "revisions": [

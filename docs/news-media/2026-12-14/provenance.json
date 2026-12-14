@@ -1,0 +1,260 @@
+{
+  "issue": "2026-12-14",
+  "generatedAt": "2026-12-14T13:15:00+09:00",
+  "policy": "Primary-source photo audit performed first; Rule 5 studio editorial conceptual illustrations generated and disclosed where primary sources are text-only, graphic-card-only, or unfetchable in unattended non-networked shell mode.",
+  "assets": [
+    {
+      "slug": "esa-space-grade-linux-foundation-2026",
+      "translationKey": "esa-space-grade-linux-foundation-2026",
+      "category": "technology",
+      "fileName": "esa-space-grade-linux-foundation-2026-editorial.webp",
+      "filename": "esa-space-grade-linux-foundation-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-14/esa-space-grade-linux-foundation-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-14/esa-space-grade-linux-foundation-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Bright minimalist studio editorial still-life featuring a brushed-aluminum miniature cube satellite chassis with folded solar wing panels, a small matte-obsidian silicon flight-computer module with metallic contact pins, and a compact matte-cobalt anodized modular ring.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 88732,
+      "byteSize": 88732,
+      "sha256": "b0c39a72c98cc800b39cc50a2e9adab34dededf511dde2da069f1ca3bca7b34c",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征太空级Linux开源飞控平台与航天器模块化星载计算架构的极简静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征太空级Linux开源飞控平台与航天器模块化星载计算架构的极简静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵太空級Linux開源飛控平台與航太器模組化星載運算架構的極簡靜物構圖。",
+        "en": "AI-generated conceptual illustration: minimalist studio composition symbolizing the Space Grade Linux Foundation and modular open-source flight software architecture.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: минималистичная студийная композиция, символизирующая платформу Space Grade Linux и модульную архитектуру бортового ПО.",
+        "fr": "Illustration conceptuelle générée par l’IA : composition minimaliste de studio symbolisant la Space Grade Linux Foundation et l’architecture modulaire des logiciels de vol open source."
+      },
+      "coverAlt": {
+        "zh-CN": "象征航天器开源星载计算架构的微缩立方星、飞控芯片与模块化组件编辑室静物概念图",
+        "zh-TW": "象徵航太器開源星載運算架構的微縮立方星、飛控晶片與模組化組件編輯室靜物概念圖",
+        "en": "Minimalist studio conceptual still life depicting a miniature cube satellite, silicon flight-computer module, and modular hardware ring representing open-source spacecraft computing",
+        "ru": "Минималистичная студийная концептуальная композиция с миниатюрным кубсатом, кремниевым модулем бортового компьютера и модульным кольцом",
+        "fr": "Nature morte conceptuelle de studio minimaliste réunissant un micro-cubesat, un module de calculateur de vol en silicium et un anneau modulaire symbolisant l’informatique spatiale open source"
+      },
+      "sourceURLs": [
+        "https://www.esa.int/articles/about-us/directorates/technology-engineering-and-quality/latest-news/esa-joins-international-team-to-advance-linux-for-space",
+        "https://www.prnewswire.com/news-releases/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems-302961166.html"
+      ]
+    },
+    {
+      "slug": "eib-12-5b-techeu-scaleup-europe-fund-2026",
+      "translationKey": "eib-12-5b-techeu-scaleup-europe-fund-2026",
+      "category": "innovation",
+      "fileName": "eib-12-5b-techeu-scaleup-europe-fund-2026-editorial.webp",
+      "filename": "eib-12-5b-techeu-scaleup-europe-fund-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-14/eib-12-5b-techeu-scaleup-europe-fund-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-14/eib-12-5b-techeu-scaleup-europe-fund-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Bright minimalist studio editorial still-life featuring three ascending frosted-glass and brushed-titanium geometric stepped blocks, a small polished iridescent dark-silicon wafer disc, and a compact matte-navy optical lens ring.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 82462,
+      "byteSize": 82462,
+      "sha256": "5826f06918bc08d5c803ab73953edc3f90cb090e32c1c27de82d37d725b6e0e1",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征欧投行TechEU融资计划与欧洲硬科技成长期资本体系的极简静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征欧投行TechEU融资计划与欧洲硬科技成长期资本体系的极简静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵歐投行TechEU融資計畫與歐洲硬科技成長期資本體系的極簡靜物構圖。",
+        "en": "AI-generated conceptual illustration: minimalist studio composition symbolizing the EIB Group's TechEU financing architecture and European deep-tech scale-up capital.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: минималистичная студийная композиция, символизирующая программу финансирования TechEU и капитал роста для европейских технологий.",
+        "fr": "Illustration conceptuelle générée par l’IA : composition minimaliste de studio symbolisant le dispositif TechEU du Groupe BEI et le financement de la croissance deep tech en Europe."
+      },
+      "coverAlt": {
+        "zh-CN": "象征欧洲硬科技企业成长阶梯与半导体光子创新的几何阶梯模块、晶圆圆片与光学镜环静物概念图",
+        "zh-TW": "象徵歐洲硬科技企業成長階梯與半導體光子創新的幾何階梯模組、晶圓圓片與光學鏡環靜物概念圖",
+        "en": "Minimalist studio conceptual still life depicting ascending stepped geometric blocks, a polished silicon wafer disc, and an optical lens ring symbolizing European deep-tech scaling",
+        "ru": "Минималистичная студийная концептуальная композиция с восходящими ступенчатыми блоками, кремниевой пластиной и оптическим кольцом, символизирующая рост европейских глубоких технологий",
+        "fr": "Nature morte conceptuelle de studio minimaliste réunissant des blocs géométriques en gradins, une plaquette de silicium polie et un anneau optique symbolisant la croissance deep tech européenne"
+      },
+      "sourceURLs": [
+        "https://www.eib.org/en/press/all/2026-489-eib-group-approves-first-investment-under-expanded-european-tech-champions-initiative-as-part-of-eur12-5-billion-financing-package",
+        "https://www.eib.org/en/press/all/2026-490-eib-brings-together-european-institutions-and-spanish-banks-to-unlock-new-financing-for-the-space-sector"
+      ]
+    },
+    {
+      "slug": "imf-pakistan-1-2b-eff-rsf-reviews-2026",
+      "translationKey": "imf-pakistan-1-2b-eff-rsf-reviews-2026",
+      "category": "business",
+      "fileName": "imf-pakistan-1-2b-eff-rsf-reviews-2026-editorial.webp",
+      "filename": "imf-pakistan-1-2b-eff-rsf-reviews-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-14/imf-pakistan-1-2b-eff-rsf-reviews-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-14/imf-pakistan-1-2b-eff-rsf-reviews-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Bright minimalist studio editorial still-life featuring a minimalist matte-charcoal architectural balance scale in level equilibrium holding brushed-steel cylindrical weights on one side and three stacked matte-ivory ceramic discs on the other, beside a smooth matte-sage ceramic capsule.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 84970,
+      "byteSize": 84970,
+      "sha256": "cb3e7fb0f929dfce5b230a9144ef46ee5ea24b3f1643c6742412d2a1ab29554a",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征巴基斯坦宏观财政整顿、债务下行与气候韧性融资平衡的极简静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征巴基斯坦宏观财政整顿、债务下行与气候韧性融资平衡的极简静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵巴基斯坦總體財政整頓、債務下行與氣候韌性融資平衡的極簡靜物構圖。",
+        "en": "AI-generated conceptual illustration: minimalist studio composition symbolizing Pakistan's fiscal consolidation, external reserve rebuilding, and IMF programme milestones.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: минималистичная студийная композиция, символизирующая бюджетную консолидацию, рост резервов и программу МВФ для Пакистана.",
+        "fr": "Illustration conceptuelle générée par l’IA : composition minimaliste de studio symbolisant l’assainissement budgétaire, la reconstitution des réserves et les programmes du FMI au Pakistan."
+      },
+      "coverAlt": {
+        "zh-CN": "象征宏观财政收支平衡与外部缓冲重建的极简平衡天平与几何陶瓷配重编辑室静物概念图",
+        "zh-TW": "象徵總體財政收支平衡與外部緩衝重建的極簡平衡天平與幾何陶瓷配重編輯室靜物概念圖",
+        "en": "Minimalist studio conceptual still life of a charcoal balance scale in equilibrium with metallic weights and ceramic discs symbolizing fiscal consolidation and macroeconomic stability",
+        "ru": "Минималистичная студийная концептуальная композиция с уравновешенными архитектурными весами и керамическими дисками, символизирующая бюджетную консолидацию и макростабильность",
+        "fr": "Nature morte conceptuelle de studio minimaliste présentant une balance architecturale en équilibre avec des cylindres métalliques et des disques en céramique symbolisant l’assainissement budgétaire"
+      },
+      "sourceURLs": [
+        "https://www.imf.org/en/news/articles/2026/12/11/pr-26405-board-concludes-2026-article-iv-consultation-pakistan-and-completes-eff-and-rsf-reviews",
+        "https://www.imf.org/en/news/articles/2026/10/07/pr26326-pakistan-imf-complete-2026-aiv-consultation-reaches-sla-on-4th-review-eff-3rd-review-for-rsf"
+      ]
+    },
+    {
+      "slug": "who-health-spending-300x-gap-uhc-2026",
+      "translationKey": "who-health-spending-300x-gap-uhc-2026",
+      "category": "work-life",
+      "fileName": "who-health-spending-300x-gap-uhc-2026-editorial.webp",
+      "filename": "who-health-spending-300x-gap-uhc-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-14/who-health-spending-300x-gap-uhc-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-14/who-health-spending-300x-gap-uhc-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Bright minimalist studio editorial still-life featuring a tall smooth matte-ivory ceramic column standing beside a very low compact sage-green ceramic cylinder to convey scale contrast, paired with a small translucent frosted-glass architectural cross sculpture.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 59436,
+      "byteSize": 59436,
+      "sha256": "cb6509c7305bff24b29b13b60186a2fb23011071ee385d3574c67f9550ff9aee",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征高收入与低收入国家公共卫生投入300倍差距与全民健康覆盖议题的极简静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征高收入与低收入国家公共卫生投入300倍差距与全民健康覆盖议题的极简静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵高收入與低收入國家公共衛生投入300倍差距與全民健康覆蓋議題的極簡靜物構圖。",
+        "en": "AI-generated conceptual illustration: minimalist studio composition symbolizing the 300-fold gap in public health spending and universal health coverage priorities.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: минималистичная студийная композиция, символизирующая 300-кратный разрыв в государственных расходах на здравоохранение.",
+        "fr": "Illustration conceptuelle générée par l’IA : composition minimaliste de studio symbolisant l’écart de 1 à 300 des dépenses publiques de santé et les enjeux de la couverture sanitaire universelle."
+      },
+      "coverAlt": {
+        "zh-CN": "象征全球人均公共卫生支出悬殊差距与医疗保障体系的高低陶瓷圆柱与磨砂玻璃十字雕塑静物概念图",
+        "zh-TW": "象徵全球人均公共衛生支出懸殊差距與醫療保障體系的高低陶瓷圓柱與磨砂玻璃十字雕塑靜物概念圖",
+        "en": "Minimalist studio conceptual still life contrasting a tall ivory ceramic column with a low sage cylinder beside a frosted-glass cross sculpture symbolizing global health spending inequality",
+        "ru": "Минималистичная студийная концептуальная композиция с высокой светлой керамической колонной и низким цилиндром рядом с матовым стеклянным крестом, символизирующая разрыв в расходах на медицину",
+        "fr": "Nature morte conceptuelle de studio minimaliste opposant une haute colonne en céramique ivoire à un cylindre bas sauge à côté d’une croix en verre dépoli symbolisant l’écart des dépenses de santé"
+      },
+      "sourceURLs": [
+        "https://www.who.int/news/item/11-12-2026-high-income-countries-spend-over-300-times-more-on-health-per-person-than-low-income-countries-new-who-report",
+        "https://www.who.int/news-room/events/detail/2026/12/12/default-calendar/universal-health-coverage-(uhc)-high-level-forum-2026"
+      ]
+    },
+    {
+      "slug": "eu-council-ukraine-facility-tenth-payment-3b-2026",
+      "translationKey": "eu-council-ukraine-facility-tenth-payment-3b-2026",
+      "category": "current-affairs",
+      "fileName": "eu-council-ukraine-facility-tenth-payment-3b-2026-editorial.webp",
+      "filename": "eu-council-ukraine-facility-tenth-payment-3b-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-14/eu-council-ukraine-facility-tenth-payment-3b-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-14/eu-council-ukraine-facility-tenth-payment-3b-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Bright minimalist studio editorial still-life featuring a horizontal sequence of small interlocking matte-blue and warm-ochre ceramic bridge tiles leading toward a compact brushed-steel keystone arch resting upright beside a smooth frosted-glass structural block.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 85818,
+      "byteSize": 85818,
+      "sha256": "4c589fa73eb2997a0b2b60dbbf91285359fe882865a4e6c57c6325afdeb0e23f",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征欧盟“乌克兰援助机制”第十笔分阶段改革挂钩拨款的极简静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征欧盟“乌克兰援助机制”第十笔分阶段改革挂钩拨款的极简静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵歐盟「烏克蘭援助機制」第十筆分階段改革掛鉤撥款的極簡靜物構圖。",
+        "en": "AI-generated conceptual illustration: minimalist studio composition symbolizing the EU Council's tenth reform-linked payment under the Ukraine Facility.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: минималистичная студийная композиция, символизирующая десятый транш ЕС по линии Фонда поддержки Украины.",
+        "fr": "Illustration conceptuelle générée par l’IA : composition minimaliste de studio symbolisant le dixième versement de la Facilité pour l’Ukraine conditionné aux réformes."
+      },
+      "coverAlt": {
+        "zh-CN": "象征分阶段改革履约与财政重建通道的互锁蓝赭色陶瓷模块与拉丝钢拱门编辑室静物概念图",
+        "zh-TW": "象徵分階段改革履約與財政重建通道的互鎖藍赭色陶瓷模組與拉絲鋼拱門編輯室靜物概念圖",
+        "en": "Minimalist studio conceptual still life of interlocking blue and ochre ceramic bridge tiles leading through a brushed-steel keystone arch symbolizing staged reform-linked EU financing",
+        "ru": "Минималистичная студийная концептуальная композиция из соединённых синих и охристых керамических модулей и стальной арки, символизирующая поэтапное финансирование реформ",
+        "fr": "Nature morte conceptuelle de studio minimaliste composée de dalles de céramique bleues et ocre emboîtées menant à une arche en acier brossé symbolisant un financement européen conditionné aux réformes"
+      },
+      "sourceURLs": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/ukraine-facility-council-approves-a-tenth-payment-of-just-under-3-billion-to-support-kyiv-s-recovery-and-modernisation/",
+        "https://www.consilium.europa.eu/en/policies/ukraine-facility/"
+      ]
+    },
+    {
+      "slug": "eib-terna-unicredit-1-05b-sacoi3-interconnector-2026",
+      "translationKey": "eib-terna-unicredit-1-05b-sacoi3-interconnector-2026",
+      "category": "energy",
+      "fileName": "eib-terna-unicredit-1-05b-sacoi3-interconnector-2026-editorial.webp",
+      "filename": "eib-terna-unicredit-1-05b-sacoi3-interconnector-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-14/eib-terna-unicredit-1-05b-sacoi3-interconnector-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-14/eib-terna-unicredit-1-05b-sacoi3-interconnector-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Bright minimalist studio editorial still-life featuring a cleanly cut arched segment of a matte-black high-voltage submarine power cable revealing concentric metallic copper and insulated core layers, bridging across three small sculpted pale coastal ridge forms, alongside a compact brushed-aluminum ceramic-ribbed power insulator ring.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 86366,
+      "byteSize": 86366,
+      "sha256": "82ca4662ecd4e76b6c8659ee450cf8c709bd0425147b811d669dc96ee966e271",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征连接托斯卡纳、科西嘉与撒丁岛的Sa.Co.I.3高压直流海底电网互联工程的极简静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征连接托斯卡纳、科西嘉与撒丁岛的Sa.Co.I.3高压直流海底电网互联工程的极简静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵連接托斯卡納、科西嘉與薩丁尼亞島的Sa.Co.I.3高壓直流海底電網互聯工程的極簡靜物構圖。",
+        "en": "AI-generated conceptual illustration: minimalist studio composition symbolizing the Sa.Co.I.3 HVDC submarine electricity interconnector between Tuscany, Corsica, and Sardinia.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: минималистичная студийная композиция, символизирующая подводный энергомост HVDC Sa.Co.I.3 между Тосканой, Корсикой и Сардинией.",
+        "fr": "Illustration conceptuelle générée par l’IA : composition minimaliste de studio symbolisant l’interconnexion électrique sous-marine HVDC Sa.Co.I.3 entre la Toscane, la Corse et la Sardaigne."
+      },
+      "coverAlt": {
+        "zh-CN": "象征地中海海底高压直流输电电缆跨越三地海岸与变电绝缘组件的编辑室静物概念图",
+        "zh-TW": "象徵地中海海底高壓直流輸電電纜跨越三地海岸與變電絕緣組件的編輯室靜物概念圖",
+        "en": "Minimalist studio conceptual still life of a sectioned copper-core high-voltage submarine cable arching over three sculpted coastal forms beside an aluminum insulator ring",
+        "ru": "Минималистичная студийная концептуальная композиция с дугообразным фрагментом высоковольтного подводного кабеля над тремя прибрежными рельефами и алюминиевым изолятором",
+        "fr": "Nature morte conceptuelle de studio minimaliste présentant un segment arqué de câble sous-marin haute tension en cuivre au-dessus de trois reliefs côtiers à côté d’un isolateur en aluminium"
+      },
+      "sourceURLs": [
+        "https://www.eib.org/en/press/all/2026-462-terna-eib-and-unicredit-provide-eur1-05-billion-in-financing-for-sa-co-i-3-the-electricity-interconnector-between-tuscany-corsica-and-sardinia",
+        "https://www.eib.org/en/press/all/2026-273-eib-approves-over-eur9-billion-in-financing-to-boost-european-businesses-and-energy-autonomy"
+      ]
+    }
+  ],
+  "retiredAssets": []
+}
