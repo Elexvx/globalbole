@@ -1,0 +1,87 @@
+{
+  "issue": "2026-12-15",
+  "reviewedAt": "2026-12-15T13:20:00+09:00",
+  "totalCandidates": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "g7-cybersecurity-working-group-paris-2026",
+      "category": "technology",
+      "title": "七国集团网络安全工作组在巴黎收官2026年度议程，聚焦AI攻防、后量子迁移与中小企业韧性",
+      "sourceURLs": [
+        "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
+        "https://cyber.gouv.fr/en/news/g7-cybersecurity-working-group-steps-up-its-commitment-to-strengthening-cybersecurity-among-small-and-medium-sized-enterprises/"
+      ],
+      "decision": "published"
+    },
+    {
+      "slug": "erc-673m-consolidator-grants-309-researchers-2026",
+      "category": "innovation",
+      "title": "欧洲研究委员会揭晓2026年整合资助名单：6.73亿欧元支持26国309名中青年科学家探索前沿课题",
+      "sourceURLs": [
+        "https://erc.europa.eu/news-events/news/erc-2026-consolidator-grants-results",
+        "https://erc.europa.eu/news-events/news/consolidator-grants-2026-examples-projects"
+      ],
+      "decision": "published"
+    },
+    {
+      "slug": "ecb-opinions-hernandez-de-cos-president-board-2026",
+      "category": "business",
+      "title": "欧洲央行管理委员会无异议通过新任行长与两名执委任命意见，埃尔南德斯·德科斯将于2027年2月接棒拉加德",
+      "sourceURLs": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+      ],
+      "decision": "published"
+    },
+    {
+      "slug": "us-bls-november-2026-cpi-energy-food-costs-2026",
+      "category": "work-life",
+      "title": "美国11月CPI环比回落0.1%但同比仍达3.7%，汽油大跌8.6%难抵杂货与电费上涨压力",
+      "sourceURLs": [
+        "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "https://www.bls.gov/news.release/pdf/cpi.pdf"
+      ],
+      "decision": "published"
+    },
+    {
+      "slug": "un-opcw-syria-suspected-chemical-bombs-security-council-2026",
+      "category": "current-affairs",
+      "title": "禁化武组织向联合国安理会通报叙利亚新发现两枚疑似化学炸弹，呼吁持续财政支持完成核查销毁",
+      "sourceURLs": [
+        "https://news.un.org/en/story/2026/12/1169002",
+        "https://press.un.org/en/blog/sc16540"
+      ],
+      "decision": "published"
+    },
+    {
+      "slug": "iaea-fukushima-alps-water-discharge-safety-review-2026",
+      "category": "energy",
+      "title": "国际原子能机构工作组完成2026年12月东京与福岛核查任务，确认日本ALPS处理水排放持续符合国际安全标准",
+      "sourceURLs": [
+        "https://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+        "https://www.iaea.org/topics/response/fukushima-daiichi-nuclear-accident/fukushima-daiichi-alps-treated-water-discharge/press"
+      ],
+      "decision": "published"
+    }
+  ],
+  "deferred": [
+    {
+      "candidateId": "nasa-starliner-media-advisory-2026-12-14",
+      "category": "innovation",
+      "title": "NASA Invites Media to Boeing's Starliner Launch",
+      "sourceURL": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "decision": "deferred",
+      "reason": "Routine media accreditation advisory (M26-093) without new technical or flight readiness milestones."
+    },
+    {
+      "candidateId": "consilium-fac-media-advisory-2026-12-11",
+      "category": "current-affairs",
+      "title": "Media advisory - Foreign Affairs Council of 14 December 2026",
+      "sourceURL": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/media-advisory-foreign-affairs-council-of-14-december-2026/",
+      "decision": "deferred",
+      "reason": "Procedural meeting schedule advisory with indicative timings only and no adopted ministerial conclusions."
+    }
+  ]
+}

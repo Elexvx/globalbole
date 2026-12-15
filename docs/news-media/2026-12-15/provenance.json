@@ -1,0 +1,260 @@
+{
+  "issue": "2026-12-15",
+  "generatedAt": "2026-12-15T13:20:00+09:00",
+  "policy": "Primary-source photo audit performed first; Rule 5 studio editorial conceptual illustrations generated and disclosed where primary sources are text-only, paid-stock-only (Adobe Stock), or unfetchable in unattended non-networked shell mode.",
+  "assets": [
+    {
+      "slug": "g7-cybersecurity-working-group-paris-2026",
+      "translationKey": "g7-cybersecurity-working-group-paris-2026",
+      "category": "technology",
+      "fileName": "g7-cybersecurity-working-group-paris-2026-editorial.webp",
+      "filename": "g7-cybersecurity-working-group-paris-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-15/g7-cybersecurity-working-group-paris-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-15/g7-cybersecurity-working-group-paris-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist studio editorial conceptual illustration representing G7 cybersecurity cooperation, post-quantum cryptographic resilience, and coordinated digital infrastructure defence.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 106096,
+      "byteSize": 106096,
+      "sha256": "46c137def3715969cf6f78164377f25f718da01d016ef873fbd07995b782c822",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明七国集团网络安全工作组2026年巴黎会议与多边网络韧性协作主题，并非会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明七国集团网络安全工作组2026年巴黎会议与多边网络韧性协作主题，并非会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明七大工業國集團網路安全工作組2026年巴黎會議與多邊網路韌性協作主題，並非會議現場照片。",
+        "en": "AI-generated conceptual illustration: visualising the G7 Cybersecurity Working Group's 2026 Paris session and multilateral cyber resilience agenda; not an event photograph.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: отражает повестку парижской сессии Рабочей группы G7 по кибербезопасности 2026 года и не является фотографией с мероприятия.",
+        "fr": "Illustration conceptuelle générée par l’IA : représente la session 2026 du groupe de travail cybersécurité du G7 à Paris et non une photographie de la réunion."
+      },
+      "coverAlt": {
+        "zh-CN": "反映七国集团网络安全多边协作、后量子密码韧性与关键通信防护主题的概念示意图",
+        "zh-TW": "反映七大工業國集團網路安全多邊協作、後量子密碼韌性與關鍵通訊防護主題的概念示意圖",
+        "en": "Conceptual editorial illustration representing G7 cybersecurity coordination, post-quantum cryptographic resilience, and critical communications protection",
+        "ru": "Концептуальная редакционная иллюстрация, символизирующая многостороннее сотрудничество G7 по кибербезопасности и постквантовую устойчивость",
+        "fr": "Illustration conceptuelle éditoriale illustrant la coopération multilatérale du G7 en cybersécurité et la résilience cryptographique post-quantique"
+      },
+      "sourceURLs": [
+        "https://digital-strategy.ec.europa.eu/en/news/g7-cybersecurity-working-group-concludes-its-2026-session-paris",
+        "https://cyber.gouv.fr/en/news/g7-cybersecurity-working-group-steps-up-its-commitment-to-strengthening-cybersecurity-among-small-and-medium-sized-enterprises/"
+      ]
+    },
+    {
+      "slug": "erc-673m-consolidator-grants-309-researchers-2026",
+      "translationKey": "erc-673m-consolidator-grants-309-researchers-2026",
+      "category": "innovation",
+      "fileName": "erc-673m-consolidator-grants-309-researchers-2026-editorial.webp",
+      "filename": "erc-673m-consolidator-grants-309-researchers-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-15/erc-673m-consolidator-grants-309-researchers-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-15/erc-673m-consolidator-grants-309-researchers-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist studio editorial conceptual illustration representing European frontier science grants, laboratory optical research, and multidisciplinary innovation.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 76950,
+      "byteSize": 76950,
+      "sha256": "856e0b5c138f2fdbe1b47d7197397d881f11f3a66bc70fc4dbc79a305752d852",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧洲研究委员会2026年6.73亿欧元整合资助与前沿科研布局主题，并非实验室现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧洲研究委员会2026年6.73亿欧元整合资助与前沿科研布局主题，并非实验室现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐洲研究委員會2026年6.73億歐元整合資助與前沿科研布局主題，並非實驗室現場照片。",
+        "en": "AI-generated conceptual illustration: visualising the European Research Council's €673 million 2026 Consolidator Grants across 26 countries; not a laboratory photograph.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: отражает грантовую программу ERC Consolidator Grants 2026 года на 673 млн евро и не является фотографией из лаборатории.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre les 673 millions d’euros de bourses Consolidator Grants 2026 du CER et non une photographie de laboratoire."
+      },
+      "coverAlt": {
+        "zh-CN": "反映欧洲研究委员会前沿科学资助、多学科实验室研究与科研团队建设主题的概念示意图",
+        "zh-TW": "反映歐洲研究委員會前沿科學資助、多學科實驗室研究與科研團隊建設主題的概念示意圖",
+        "en": "Conceptual editorial illustration representing European Research Council frontier science funding and independent laboratory team building",
+        "ru": "Концептуальная редакционная иллюстрация, символизирующая гранты Европейского исследовательского совета на передовые научные исследования",
+        "fr": "Illustration conceptuelle éditoriale représentant les bourses de recherche exploratoire du Conseil européen de la recherche et la constitution d’équipes scientifiques"
+      },
+      "sourceURLs": [
+        "https://erc.europa.eu/news-events/news/erc-2026-consolidator-grants-results",
+        "https://erc.europa.eu/news-events/news/consolidator-grants-2026-examples-projects"
+      ]
+    },
+    {
+      "slug": "ecb-opinions-hernandez-de-cos-president-board-2026",
+      "translationKey": "ecb-opinions-hernandez-de-cos-president-board-2026",
+      "category": "business",
+      "fileName": "ecb-opinions-hernandez-de-cos-president-board-2026-editorial.webp",
+      "filename": "ecb-opinions-hernandez-de-cos-president-board-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-15/ecb-opinions-hernandez-de-cos-president-board-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-15/ecb-opinions-hernandez-de-cos-president-board-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist studio editorial conceptual illustration representing European Central Bank institutional governance and scheduled leadership transition.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 69290,
+      "byteSize": 69290,
+      "sha256": "17c6d398bf64e65f42aadc5b21d77262005696f0a0d8e2f7f53130be12c55596",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧洲央行管理委员会采纳2027年新任行长及执委任命意见主题，并非机构现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧洲央行管理委员会采纳2027年新任行长及执委任命意见主题，并非机构现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐洲央行管理委員會採納2027年新任行長及執委任命意見主題，並非機構現場照片。",
+        "en": "AI-generated conceptual illustration: visualising the ECB Governing Council's opinions on its 2027 President and Executive Board appointments; not an institutional photograph.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: отражает заключение Управляющего совета ЕЦБ по назначениям 2027 года и не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre les avis du Conseil des gouverneurs de la BCE sur ses nominations de 2027 et non une photographie institutionnelle."
+      },
+      "coverAlt": {
+        "zh-CN": "反映欧洲央行高层治理架构与2027年行长及执委有序交接主题的概念示意图",
+        "zh-TW": "反映歐洲央行高層治理架構與2027年行長及執委有序交接主題的概念示意圖",
+        "en": "Conceptual editorial illustration representing European Central Bank institutional governance and its 2027 leadership transition",
+        "ru": "Концептуальная редакционная иллюстрация, символизирующая институциональное управление Европейского центрального банка и смену руководства в 2027 году",
+        "fr": "Illustration conceptuelle éditoriale représentant la gouvernance institutionnelle de la Banque centrale européenne et sa transition de direction en 2027"
+      },
+      "sourceURLs": [
+        "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/"
+      ]
+    },
+    {
+      "slug": "us-bls-november-2026-cpi-energy-food-costs-2026",
+      "translationKey": "us-bls-november-2026-cpi-energy-food-costs-2026",
+      "category": "work-life",
+      "fileName": "us-bls-november-2026-cpi-energy-food-costs-2026-editorial.webp",
+      "filename": "us-bls-november-2026-cpi-energy-food-costs-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-15/us-bls-november-2026-cpi-energy-food-costs-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-15/us-bls-november-2026-cpi-energy-food-costs-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist studio editorial conceptual illustration representing household living costs, consumer price inflation, and everyday grocery and energy budget balance.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 72294,
+      "byteSize": 72294,
+      "sha256": "a3428ac65ea8108857387aa9f21c85c8abe29a91d9d3df2d13c60992ae79bd54",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明美国劳工统计局2026年11月消费者价格指数与家庭生活成本分化主题，并非商超现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明美国劳工统计局2026年11月消费者价格指数与家庭生活成本分化主题，并非商超现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明美國勞工統計局2026年11月消費者物價指數與家庭生活成本分化主題，並非賣場現場照片。",
+        "en": "AI-generated conceptual illustration: visualising the U.S. Bureau of Labor Statistics November 2026 CPI release and household cost-of-living pressures; not a retail photograph.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: отражает ноябрьские данные ИПЦ Бюро статистики труда США за 2026 год и не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre les chiffres de l’IPC américain de novembre 2026 publiés par le BLS et non une photographie."
+      },
+      "coverAlt": {
+        "zh-CN": "反映美国家庭日常消费支出、食品杂货与能源账单分化主题的概念示意图",
+        "zh-TW": "反映美國家庭日常消費支出、食品雜貨與能源帳單分化主題的概念示意圖",
+        "en": "Conceptual editorial illustration representing U.S. household living costs, grocery budgets, and diverging energy bills",
+        "ru": "Концептуальная редакционная иллюстрация, символизирующая структуру расходов домохозяйств США на продукты питания и энергию",
+        "fr": "Illustration conceptuelle éditoriale représentant le coût de la vie des ménages américains et la divergence entre prix alimentaires et énergie"
+      },
+      "sourceURLs": [
+        "https://www.bls.gov/news.release/cpi.nr0.htm",
+        "https://www.bls.gov/news.release/pdf/cpi.pdf"
+      ]
+    },
+    {
+      "slug": "un-opcw-syria-suspected-chemical-bombs-security-council-2026",
+      "translationKey": "un-opcw-syria-suspected-chemical-bombs-security-council-2026",
+      "category": "current-affairs",
+      "fileName": "un-opcw-syria-suspected-chemical-bombs-security-council-2026-editorial.webp",
+      "filename": "un-opcw-syria-suspected-chemical-bombs-security-council-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-15/un-opcw-syria-suspected-chemical-bombs-security-council-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-15/un-opcw-syria-suspected-chemical-bombs-security-council-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist studio editorial conceptual illustration representing international chemical weapons verification, sealed archival containment, and United Nations Security Council reporting.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 73438,
+      "byteSize": 73438,
+      "sha256": "3b0697975b96400d618cf757fc532fd474a4afb594dd0fd2ba510b9cccf6d092",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明禁止化学武器组织向联合国安理会通报叙利亚化武核查进展主题，并非现场新闻照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明禁止化学武器组织向联合国安理会通报叙利亚化武核查进展主题，并非现场新闻照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明禁止化學武器組織向聯合國安理會通報敘利亞化武核查進展主題，並非現場新聞照片。",
+        "en": "AI-generated conceptual illustration: visualising the OPCW's 14 December 2026 briefing to the UN Security Council on Syria's chemical weapons file; not a field photograph.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: отражает брифинг ОЗХО в Совете Безопасности ООН от 14 декабря 2026 года по сирийскому досье и не является фотографией.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre l’exposé de l’OIAC devant le Conseil de sécurité de l’ONU le 14 décembre 2026 sur la Syrie et non une photographie de terrain."
+      },
+      "coverAlt": {
+        "zh-CN": "反映联合国安理会叙利亚化武核查通报与多边军控档案机制主题的概念示意图",
+        "zh-TW": "反映聯合國安理會敘利亞化武核查通報與多邊軍控檔案機制主題的概念示意圖",
+        "en": "Conceptual editorial illustration representing UN Security Council reporting and international chemical weapons verification",
+        "ru": "Концептуальная редакционная иллюстрация, символизирующая международную верификацию химического оружия и доклад в Совете Безопасности ООН",
+        "fr": "Illustration conceptuelle éditoriale représentant la vérification internationale des armes chimiques et les travaux du Conseil de sécurité de l’ONU"
+      },
+      "sourceURLs": [
+        "https://news.un.org/en/story/2026/12/1169002",
+        "https://press.un.org/en/blog/sc16540"
+      ]
+    },
+    {
+      "slug": "iaea-fukushima-alps-water-discharge-safety-review-2026",
+      "translationKey": "iaea-fukushima-alps-water-discharge-safety-review-2026",
+      "category": "energy",
+      "fileName": "iaea-fukushima-alps-water-discharge-safety-review-2026-editorial.webp",
+      "filename": "iaea-fukushima-alps-water-discharge-safety-review-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-15/iaea-fukushima-alps-water-discharge-safety-review-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-15/iaea-fukushima-alps-water-discharge-safety-review-2026-editorial.webp",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist studio editorial conceptual illustration representing international nuclear safety standards, independent environmental water sampling, and coastal energy monitoring.",
+      "rightsBasis": "AI-generated editorial conceptual illustration created for Globalbole under Rule 5 studio still-life standard with explicit 5-locale disclosure.",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 84346,
+      "byteSize": 84346,
+      "sha256": "d52a709c411e7d74ab11c0ac3ee07906390c1381df42141447eebd580243c5bf",
+      "pixelsInspected": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际原子能机构工作组2026年12月福岛ALPS处理水安全审查结论主题，并非现场监测照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际原子能机构工作组2026年12月福岛ALPS处理水安全审查结论主题，并非现场监测照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際原子能總署工作組2026年12月福島ALPS處理水安全審查結論主題，並非現場監測照片。",
+        "en": "AI-generated conceptual illustration: visualising the IAEA Task Force's December 2026 safety review of Japan's ALPS-treated water discharge; not a site photograph.",
+        "ru": "Концептуальная иллюстрация, созданная с помощью ИИ: отражает декабрьскую проверку МАГАТЭ по сбросу воды ALPS в Японии и не является фотографией с объекта.",
+        "fr": "Illustration conceptuelle générée par l’IA : illustre la mission d’évaluation de décembre 2026 de l’AIEA sur les eaux traitées par ALPS au Japon et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "反映国际原子能机构独立水质监测与核设施退役安全审查机制主题的概念示意图",
+        "zh-TW": "反映國際原子能總署獨立水質監測與核設施除役安全審查機制主題的概念示意圖",
+        "en": "Conceptual editorial illustration representing international nuclear safety standards and independent environmental water monitoring",
+        "ru": "Концептуальная редакционная иллюстрация, символизирующая международные стандарты ядерной безопасности и независимый мониторинг воды",
+        "fr": "Illustration conceptuelle éditoriale représentant les normes internationales de sûreté nucléaire et la surveillance indépendante de l’eau"
+      },
+      "sourceURLs": [
+        "https://www.iaea.org/newscenter/pressreleases/japans-alps-treated-water-discharge-continues-to-comply-with-international-safety-standards-iaea-task-force-mission-confirms",
+        "https://www.iaea.org/topics/response/fukushima-daiichi-nuclear-accident/fukushima-daiichi-alps-treated-water-discharge/press"
+      ]
+    }
+  ],
+  "retiredAssets": []
+}
