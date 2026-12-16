@@ -1,0 +1,194 @@
+{
+  "issue": "2026-12-16",
+  "generatedAt": "2026-12-16T04:13:59.272Z",
+  "policy": "Primary-source news photo priority audited across all 6 stories; canonical Rule 5 editorial still-life illustrations (1376x768, metadata-stripped WebP) generated where unattended scheduled execution cannot fetch binary photos or primary releases rely on paid stock/text-only releases.",
+  "assets": [
+    {
+      "slug": "eu-igf-2026-open-free-internet-commitment",
+      "category": "technology",
+      "fileName": "eu-igf-2026-open-free-internet-commitment-editorial.webp",
+      "filename": "eu-igf-2026-open-free-internet-commitment-editorial.webp",
+      "localPath": "/news-media/2026-12-16/eu-igf-2026-open-free-internet-commitment-editorial.webp",
+      "publicPath": "/news-media/2026-12-16/eu-igf-2026-open-free-internet-commitment-editorial.webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 91140,
+      "sha256": "64052d89de01dcb110d1701ab990171f1e93d0863dd3ab2ef5b4a4418867d14d",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist editorial studio still-life photograph on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, sage green, warm ivory, and a subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three concrete miniature objects: two smooth matte ceramic cable-arch connectors linked by a slender woven copper-tinted fibre loop and a small solid frosted glass optical lens disc. Soft diffused daylight from the upper left, crisp architectural shadows, ultra-clean editorial photography style. Strictly zero text, letters, numbers, ticks, gauges, crests, logos, watermarks, faces, flags, maps, globes, charts, curves, screens, or arrows anywhere in the scene.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit in unattended scheduled execution mode.",
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征全球开放互联网络治理、开源协作与跨国数字互操作标准的静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征全球开放互联网络治理、开源协作与跨国数字互操作标准的静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵全球開放互聯網路治理、開源協作與跨國數位互操作標準的靜物構圖。",
+        "en": "AI-generated editorial illustration: Conceptual still life symbolizing open, interoperable global internet governance and open-source digital cooperation.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальная композиция, символизирующая открытое и совместимое глобальное управление интернетом и сотрудничество в сфере открытого ПО.",
+        "fr": "Illustration conceptuelle générée par l'IA : nature morte évoquant une gouvernance mondiale d'internet ouverte et interopérable ainsi que la coopération autour des logiciels libres."
+      },
+      "sourceAuditUrls": [
+        "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026",
+        "https://digital-strategy.ec.europa.eu/en/policies/international-digital-cooperation"
+      ]
+    },
+    {
+      "slug": "who-launches-horizonx-health-emergency-simulation",
+      "category": "innovation",
+      "fileName": "who-launches-horizonx-health-emergency-simulation-editorial.webp",
+      "filename": "who-launches-horizonx-health-emergency-simulation-editorial.webp",
+      "localPath": "/news-media/2026-12-16/who-launches-horizonx-health-emergency-simulation-editorial.webp",
+      "publicPath": "/news-media/2026-12-16/who-launches-horizonx-health-emergency-simulation-editorial.webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 103030,
+      "sha256": "609d6a9ef82b62c43bff87fa615ac612921ba4f76e3da2f1508ce936a69fd9d8",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist editorial studio still-life photograph on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in sage green, muted slate-blue, warm ivory, warm stone, and a subtle muted burgundy accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three concrete miniature objects: a minimalist matte white ceramic sealed laboratory vial, three interlocking smooth pale maple wood geometric coordination blocks arranged in a calm arc, and a clean frosted glass specimen dish. Soft diffused daylight from the upper left, crisp architectural shadows, ultra-clean editorial photography style. Strictly zero text, letters, numbers, medical cross symbols, ticks, gauges, crests, logos, watermarks, faces, flags, maps, globes, charts, curves, or arrows anywhere in the scene.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit in unattended scheduled execution mode.",
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征世界卫生组织HorizonX全球卫生应急模拟演练与跨国协同响应机制的静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征世界卫生组织HorizonX全球卫生应急模拟演练与跨国协同响应机制的静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵世界衛生組織HorizonX全球衛生應急模擬演練與跨國協同響應機制的靜物構圖。",
+        "en": "AI-generated editorial illustration: Conceptual still life symbolizing the WHO HorizonX global health emergency simulation and cross-border preparedness framework.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальная композиция, символизирующая программу ВОЗ HorizonX для глобальных учений по готовности к чрезвычайным ситуациям в здравоохранении.",
+        "fr": "Illustration conceptuelle générée par l'IA : nature morte évoquant le programme HorizonX de l'OMS dédié aux exercices mondiaux de simulation et de préparation aux urgences sanitaires."
+      },
+      "sourceAuditUrls": [
+        "https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes",
+        "https://www.who.int/emergencies/operations/simulation-exercises"
+      ]
+    },
+    {
+      "slug": "eurostat-october-2026-industrial-production-divergence",
+      "category": "business",
+      "fileName": "eurostat-october-2026-industrial-production-divergence-editorial.webp",
+      "filename": "eurostat-october-2026-industrial-production-divergence-editorial.webp",
+      "localPath": "/news-media/2026-12-16/eurostat-october-2026-industrial-production-divergence-editorial.webp",
+      "publicPath": "/news-media/2026-12-16/eurostat-october-2026-industrial-production-divergence-editorial.webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 96666,
+      "sha256": "082a0d091d5b8863f6aca5c1ae936a0bca4536fad133ad2cfdbb07083a6e1a5c",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist editorial studio still-life photograph on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, warm stone, muted grey-blue, warm ivory, and a subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three concrete miniature objects: a precision-machined matte brushed-steel mechanical gear wheel resting beside two stepped anodized-aluminium industrial cylinder blocks and a smooth matte ceramic modular pallet tile. Soft diffused daylight from the upper left, crisp architectural shadows, ultra-clean editorial photography style. Strictly zero text, letters, numbers, ruler ticks, gauges, crests, logos, watermarks, faces, flags, maps, globes, charts, curves, or arrows anywhere in the scene.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit in unattended scheduled execution mode.",
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征欧元区与欧盟制造业工业产出结构分化与资本品韧性的静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征欧元区与欧盟制造业工业产出结构分化与资本品韧性的静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵歐元區與歐盟製造業工業產出結構分化與資本品韌性的靜物構圖。",
+        "en": "AI-generated editorial illustration: Conceptual still life symbolizing industrial production divergence and capital goods resilience across the euro area and EU.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальная композиция, символизирующая расхождение динамики промышленного производства и устойчивость выпуска инвестиционных товаров в еврозоне и ЕС.",
+        "fr": "Illustration conceptuelle générée par l'IA : nature morte évoquant les divergences de production industrielle et la résilience des biens d'équipement dans la zone euro et l'UE."
+      },
+      "sourceAuditUrls": [
+        "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-15122026-ap",
+        "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-16112026-ap"
+      ]
+    },
+    {
+      "slug": "uk-ons-december-2026-labour-market-cooling-wages",
+      "category": "work-life",
+      "fileName": "uk-ons-december-2026-labour-market-cooling-wages-editorial.webp",
+      "filename": "uk-ons-december-2026-labour-market-cooling-wages-editorial.webp",
+      "localPath": "/news-media/2026-12-16/uk-ons-december-2026-labour-market-cooling-wages-editorial.webp",
+      "publicPath": "/news-media/2026-12-16/uk-ons-december-2026-labour-market-cooling-wages-editorial.webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 73282,
+      "sha256": "7188e9e245fb14ca1a889d241e348ef85a5279ff11164e8ad529744270cdeecf",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist editorial studio still-life photograph on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in muted grey-blue, warm ivory, soft sage green, warm stone, and a subtle muted burgundy accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three concrete miniature objects: a sleek minimalist matte ceramic desk clock housing with a completely blank unmarked face, a neatly closed pale linen notebook with blank covers, and a smooth turned-oak pen rest holding a minimalist matte slate pen. Soft diffused daylight from the upper left, crisp architectural shadows, ultra-clean editorial photography style. Strictly zero text, letters, numbers, clock hands, ticks, gauges, crests, logos, watermarks, faces, flags, maps, globes, charts, curves, or arrows anywhere in the scene.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit in unattended scheduled execution mode.",
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征英国劳动力市场薪资增速放缓、就业稳健与自雇岗位扩张的静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征英国劳动力市场薪资增速放缓、就业稳健与自雇岗位扩张的静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵英國勞動力市場薪資增速放緩、就業穩健與自僱崗位擴張的靜物構圖。",
+        "en": "AI-generated editorial illustration: Conceptual still life symbolizing moderating UK wage growth, steady employment, and expanding self-employment.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальная композиция, символизирующая замедление роста зарплат, стабильную занятость и расширение самозанятости в Великобритании.",
+        "fr": "Illustration conceptuelle générée par l'IA : nature morte évoquant le ralentissement des salaires, la stabilité de l'emploi et l'essor du travail indépendant au Royaume-Uni."
+      },
+      "sourceAuditUrls": [
+        "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+        "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026/relateddata"
+      ]
+    },
+    {
+      "slug": "european-council-december-2026-summit-agenda-costa",
+      "category": "current-affairs",
+      "fileName": "european-council-december-2026-summit-agenda-costa-editorial.webp",
+      "filename": "european-council-december-2026-summit-agenda-costa-editorial.webp",
+      "localPath": "/news-media/2026-12-16/european-council-december-2026-summit-agenda-costa-editorial.webp",
+      "publicPath": "/news-media/2026-12-16/european-council-december-2026-summit-agenda-costa-editorial.webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 100656,
+      "sha256": "1f686071a079b8e094dfa919b0fc60303bde80d8cb38a44461d7a55f60a4f22f",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist editorial studio still-life photograph on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep navy, muted grey-blue, warm ivory, warm stone, and a subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three concrete miniature objects: a clean matte architectural circular council pavilion ring model, a closed blank warm-ivory linen diplomatic folio tied with a thin muted navy ribbon, and a smooth pale ceramic cylindrical baton. Soft diffused daylight from the upper left, crisp architectural shadows, ultra-clean editorial photography style. Strictly zero text, letters, numbers, stars, flags, ticks, gauges, crests, logos, watermarks, faces, maps, globes, charts, curves, or arrows anywhere in the scene.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit in unattended scheduled execution mode.",
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征布鲁塞尔2026年12月欧洲理事会峰会、单一市场竞争力议程与欧印高层对话的静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征布鲁塞尔2026年12月欧洲理事会峰会、单一市场竞争力议程与欧印高层对话的静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵布魯塞爾2026年12月歐洲理事會峰會、單一市場競爭力議程與歐印高層對話的靜物構圖。",
+        "en": "AI-generated editorial illustration: Conceptual still life symbolizing the December 16, 2026 European Council summit in Brussels, EU competitiveness priorities, and EU-India leadership talks.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальная композиция, символизирующая саммит Европейского совета 16 декабря 2026 года в Брюсселе, повестку конкурентоспособности и диалог ЕС–Индия.",
+        "fr": "Illustration conceptuelle générée par l'IA : nature morte évoquant le sommet du Conseil européen du 16 décembre 2026 à Bruxelles, l'agenda de compétitivité et la rencontre UE-Inde."
+      },
+      "sourceAuditUrls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
+        "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+      ]
+    },
+    {
+      "slug": "eu-gas-coordination-group-winter-2026-preparedness",
+      "category": "energy",
+      "fileName": "eu-gas-coordination-group-winter-2026-preparedness-editorial.webp",
+      "filename": "eu-gas-coordination-group-winter-2026-preparedness-editorial.webp",
+      "localPath": "/news-media/2026-12-16/eu-gas-coordination-group-winter-2026-preparedness-editorial.webp",
+      "publicPath": "/news-media/2026-12-16/eu-gas-coordination-group-winter-2026-preparedness-editorial.webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 78438,
+      "sha256": "d4699585ae34c3b615440c27cae3b29f97d10903ca9749925e2c95e6a0e55407",
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Minimalist editorial studio still-life photograph on a quiet, bright studio workbench with softly overlapping large geometric matte cardstock color-block planes in deep slate-blue, sage green, warm ivory, warm stone, and a subtle muted amber accent. Centered in the middle 55 percent of the 16:9 frame rests a single low flat pale natural stone slab holding three concrete miniature objects: a matte brushed-steel twin pipeline manifold section, a smooth cylindrical frosted-glass and matte-ceramic thermal storage vessel, and a solid matte stoneware circular valve wheel. Soft diffused daylight from the upper left, crisp architectural shadows, ultra-clean editorial photography style. Strictly zero text, letters, numbers, pressure gauges, ticks, crests, logos, watermarks, faces, flags, maps, globes, charts, curves, flames, or arrows anywhere in the scene.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit in unattended scheduled execution mode.",
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：象征欧盟天然气协调小组确认冬季供气准备、地下储气库缓冲与跨国管网协同的静物构图。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：象征欧盟天然气协调小组确认冬季供气准备、地下储气库缓冲与跨国管网协同的静物构图。",
+        "zh-TW": "AI生成概念示意圖：象徵歐盟天然氣協調小組確認冬季供氣準備、地下儲氣庫緩衝與跨國管網協同的靜物構圖。",
+        "en": "AI-generated editorial illustration: Conceptual still life symbolizing EU Gas Coordination Group winter preparedness, underground gas storage buffers, and supply coordination.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальная композиция, символизирующая готовность Газовой координационной группы ЕС к зиме, подземные хранилища газа и координацию поставок.",
+        "fr": "Illustration conceptuelle générée par l'IA : nature morte évoquant la préparation hivernale du groupe de coordination du gaz de l'UE, le stockage souterrain et la sécurité d'approvisionnement."
+      },
+      "sourceAuditUrls": [
+        "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en",
+        "https://energy.ec.europa.eu/topics/energy-security/gas-storage_en"
+      ]
+    }
+  ],
+  "retiredAssets": []
+}

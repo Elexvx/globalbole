@@ -11711,6 +11711,85 @@
           "cover": "/news-media/2026-12-15/iaea-fukushima-alps-water-discharge-safety-review-2026-editorial.webp"
         }
       ]
+    },
+    {
+      "issue": "2026-12-16",
+      "publishedAt": "2026-12-16T04:13:59.276Z",
+      "languages": [
+        "zh-CN",
+        "zh-TW",
+        "en",
+        "ru",
+        "fr"
+      ],
+      "articles": [
+        {
+          "slug": "eu-igf-2026-open-free-internet-commitment",
+          "category": "technology",
+          "title": "欧盟在2026互联网治理论坛重申开放互联与开源生态承诺",
+          "status": "published",
+          "cover": "/news-media/2026-12-16/eu-igf-2026-open-free-internet-commitment-editorial.webp",
+          "sources": [
+            "https://digital-strategy.ec.europa.eu/en/news/executive-vice-president-virkkunen-and-meps-reaffirm-commitment-open-free-internet-igf-2026",
+            "https://digital-strategy.ec.europa.eu/en/policies/international-digital-cooperation"
+          ]
+        },
+        {
+          "slug": "who-launches-horizonx-health-emergency-simulation",
+          "category": "innovation",
+          "title": "世卫组织启动HorizonX全球卫生应急演练计划，2028年将举行跨国大演习",
+          "status": "published",
+          "cover": "/news-media/2026-12-16/who-launches-horizonx-health-emergency-simulation-editorial.webp",
+          "sources": [
+            "https://www.who.int/news/item/15-12-2026-who-launches-horizonx-to-test-health-emergency-preparedness-before-the-next-crisis-strikes",
+            "https://www.who.int/emergencies/operations/simulation-exercises"
+          ]
+        },
+        {
+          "slug": "eurostat-october-2026-industrial-production-divergence",
+          "category": "business",
+          "title": "欧元区10月工业产出环比微增0.2%，资本品走强难掩成员国分化",
+          "status": "published",
+          "cover": "/news-media/2026-12-16/eurostat-october-2026-industrial-production-divergence-editorial.webp",
+          "sources": [
+            "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-15122026-ap",
+            "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-16112026-ap"
+          ]
+        },
+        {
+          "slug": "uk-ons-december-2026-labour-market-cooling-wages",
+          "category": "work-life",
+          "title": "英国常规薪资同比增速放缓至3.4%创近五年新低，自雇岗位带动就业扩容",
+          "status": "published",
+          "cover": "/news-media/2026-12-16/uk-ons-december-2026-labour-market-cooling-wages-editorial.webp",
+          "sources": [
+            "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026",
+            "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/uklabourmarket/december2026/relateddata"
+          ]
+        },
+        {
+          "slug": "european-council-december-2026-summit-agenda-costa",
+          "category": "current-affairs",
+          "title": "欧洲理事会12月16日布鲁塞尔峰会召开，聚焦乌克兰、单一市场与欧印对话",
+          "status": "published",
+          "cover": "/news-media/2026-12-16/european-council-december-2026-summit-agenda-costa-editorial.webp",
+          "sources": [
+            "https://www.consilium.europa.eu/en/press/press-releases/2026/12/14/european-council-of-16-december-2026-invitation-letter-by-president-antonio-costa-to-the-members-of-the-european-council/",
+            "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+          ]
+        },
+        {
+          "slug": "eu-gas-coordination-group-winter-2026-preparedness",
+          "category": "energy",
+          "title": "欧盟天然气协调小组确认冬季保供就绪，2027年1月中旬将复核评估",
+          "status": "published",
+          "cover": "/news-media/2026-12-16/eu-gas-coordination-group-winter-2026-preparedness-editorial.webp",
+          "sources": [
+            "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en",
+            "https://energy.ec.europa.eu/topics/energy-security/gas-storage_en"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
@@ -11804,5 +11883,5 @@
   ],
   "lastUpdated": "2026-12-08T04:30:00Z",
   "latestIssue": "2026-12-08",
-  "updatedAt": "2026-12-12T05:18:00Z"
+  "updatedAt": "2026-12-16T04:13:59.276Z"
 }
