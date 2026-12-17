@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "News Desk"
 date: "2026-12-17"
 description: "Addressing 600 mostly employer participants in Jakarta, Minister Yassierli and ILO Country Director Simrin Singh highlighted certification of 48 disability management officers and training for 2,000 placement officers."
-cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp"
-coverAlt: "AI-generated editorial illustration depicting workplace disability inclusion and career support initiatives by the ILO and Indonesia"
+cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg"
+coverAlt: "Indonesia's Minister of Manpower Yassierli interacting with workers with disabilities during the International Day of Persons with Disabilities commemoration in Jakarta"
 tags: ["Employment","Workforce Trends"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Indonesia's Ministry of Manpower and the International Labour Organization (ILO) used a Jakarta forum commemorating the International Day of Persons with Disabilities to urge companies to move disability inclusion beyond statutory recruitment quotas, according to an [ILO release published on December 16, 2026](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond)[^1]. The gathering convened 600 participants—the majority of them employers—to examine how organizations can build supportive workplace policies, practical accommodations, and long-term career pathways[^1].
 
-![AI-generated editorial illustration depicting workplace disability inclusion and career support initiatives by the ILO and Indonesia](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp)
+![Indonesia's Minister of Manpower Yassierli interacting with workers with disabilities during the International Day of Persons with Disabilities commemoration in Jakarta](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg)
 
-*AI-generated editorial illustration: Conceptual visual illustrating workplace disability inclusion and long-term career support initiatives by the ILO and Indonesia's Ministry of Manpower, not an on-site photograph.*
+*Indonesia's Minister of Manpower Yassierli interacts with workers with disabilities during the commemoration of the International Day of Persons with Disabilities in Jakarta (Credit: © Yoel Abednego/ILO), used under [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), sourced from [ILO News](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond).*
 
 ## Constitutional Employment Rights and Retention Beyond Hiring
 

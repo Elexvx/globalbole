@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "News Desk"
 date: "2026-12-17"
 description: "The World Health Organization certified Bhutan malaria-free on December 16 after six decades of public health measures and five years without an indigenous case since November 2021."
-cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp"
-coverAlt: "AI-generated editorial illustration depicting the WHO certification of Bhutan as malaria-free and public health surveillance"
+cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg"
+coverAlt: "Bhutanese community health workers inspecting a water storage container during malaria vector control surveillance"
 tags: ["World Health Organization","Public health","Industrial innovation"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 The World Health Organization (WHO) officially [certified Bhutan as malaria-free](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who) on December 16, 2026, in a joint announcement from Thimphu, New Delhi, and Geneva[^1]. The milestone marks the culmination of six decades of sustained political commitment and targeted public health interventions, bringing the global tally of WHO-certified malaria-free jurisdictions to 48 countries and one territory[^1].
 
-![AI-generated editorial illustration depicting the WHO certification of Bhutan as malaria-free and public health surveillance](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp)
+![Bhutanese community health workers inspecting a water storage container during malaria vector control surveillance](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg)
 
-*AI-generated editorial illustration: Conceptual visual illustrating the World Health Organization's certification of Bhutan as malaria-free, not an on-site photograph.*
+*Official World Health Organization photograph showing Bhutanese community health workers inspecting a water storage drum for malaria vector control (Credit: © WHO), used under [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright), sourced from [WHO News](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who).*
 
 ## Five Years Since the Last Indigenous Case
 

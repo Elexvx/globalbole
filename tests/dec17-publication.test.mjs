@@ -7,29 +7,50 @@ import crypto from "node:crypto";
 const ROOT = process.cwd();
 const ISSUE = "2026-12-17";
 const LANGS = ["zh-CN", "zh-TW", "en", "ru", "fr"];
-const EXPECTED_SLUGS = [
-  "ec-dsa-trusted-flaggers-guidelines-2026",
-  "who-certifies-bhutan-malaria-free-2026",
-  "uk-ons-november-2026-cpi-inflation-steady-3-6",
-  "ilo-indonesia-workplace-disability-inclusion-2026",
-  "european-council-conclusions-ukraine-moldova-enlargement-2026",
-  "eurostat-eu-2025-primary-energy-consumption-1213-mtoe"
-];
+const EXPECTED_MEDIA = {
+  "ec-dsa-trusted-flaggers-guidelines-2026": {
+    file: "ec-dsa-trusted-flaggers-guidelines-2026-editorial.webp",
+    kind: "ai_generated_editorial_illustration",
+  },
+  "who-certifies-bhutan-malaria-free-2026": {
+    file: "who-certifies-bhutan-malaria-free-2026.jpg",
+    kind: "official_editorial_photo",
+    licenseURL: "https://www.who.int/about/policies/publishing/copyright",
+  },
+  "uk-ons-november-2026-cpi-inflation-steady-3-6": {
+    file: "uk-ons-november-2026-cpi-inflation-steady-3-6-editorial.webp",
+    kind: "ai_generated_editorial_illustration",
+  },
+  "ilo-indonesia-workplace-disability-inclusion-2026": {
+    file: "ilo-indonesia-workplace-disability-inclusion-2026.jpg",
+    kind: "official_editorial_photo",
+    licenseURL: "https://www.ilo.org/rights-and-permissions",
+  },
+  "european-council-conclusions-ukraine-moldova-enlargement-2026": {
+    file: "european-council-conclusions-ukraine-moldova-enlargement-2026-editorial.webp",
+    kind: "ai_generated_editorial_illustration",
+  },
+  "eurostat-eu-2025-primary-energy-consumption-1213-mtoe": {
+    file: "eurostat-eu-2025-primary-energy-consumption-1213-mtoe-editorial.webp",
+    kind: "ai_generated_editorial_illustration",
+  },
+};
 const FORBIDDEN_RE = /玄武岩|洞石|石灰岩|大理石|黄铜|青铜|棱镜|卡纸|底座|石板|砝码|basalt|travertine|limestone|marble|brass|bronze|prism|cardstock|plinth|paperweight/iu;
 const AI_CAPTION_RE = /AI生成(?:概念)?示意(?:图|圖)|AI.generated (?:conceptual |editorial )?illustration|(?:illustration|image)(?: conceptuelle)? générée par (?:l['’])?IA|(?:иллюстрация.{0,40}ИИ|ИИ.{0,40}иллюстрация)/iu;
 
-test("2026-12-17 issue has 30 localized markdown articles, 6 covers, valid hashes, and full depth", () => {
+test("2026-12-17 issue verifies 2 real official photos, 4 Rule 5 WebP illustrations, 30 localized articles, hashes, and full depth", () => {
   const provenancePath = path.join(ROOT, "docs/news-media", ISSUE, "provenance.json");
   assert.ok(fs.existsSync(provenancePath), "provenance.json exists");
   const provenance = JSON.parse(fs.readFileSync(provenancePath, "utf8"));
   assert.equal(provenance.issue, ISSUE);
   assert.equal(provenance.assets.length, 6);
 
-  for (const slug of EXPECTED_SLUGS) {
-    const coverPath = path.join(ROOT, "public/news-media", ISSUE, `${slug}-editorial.webp`);
-    assert.ok(fs.existsSync(coverPath), `cover exists for ${slug}`);
+  for (const [slug, spec] of Object.entries(EXPECTED_MEDIA)) {
+    const coverPath = path.join(ROOT, "public/news-media", ISSUE, spec.file);
+    assert.ok(fs.existsSync(coverPath), `cover exists for ${slug}: ${spec.file}`);
     const asset = provenance.assets.find((a) => a.slug === slug);
     assert.ok(asset, `provenance entry exists for ${slug}`);
+    assert.equal(asset.kind, spec.kind);
     assert.equal(asset.pixelsInspected, true);
     const actualSha = crypto.createHash("sha256").update(fs.readFileSync(coverPath)).digest("hex");
     assert.equal(asset.sha256, actualSha, `sha256 matches for ${slug}`);
@@ -41,7 +62,11 @@ test("2026-12-17 issue has 30 localized markdown articles, 6 covers, valid hashe
       assert.ok(fs.existsSync(mdPath), `markdown exists: ${lang}/${slug}.md`);
       const text = fs.readFileSync(mdPath, "utf8");
       assert.doesNotMatch(text, FORBIDDEN_RE, `no forbidden prop words in ${lang}/${slug}.md`);
-      assert.match(text, AI_CAPTION_RE, `AI disclosure caption present in ${lang}/${slug}.md`);
+      if (spec.kind === "ai_generated_editorial_illustration") {
+        assert.match(text, AI_CAPTION_RE, `AI disclosure caption present in ${lang}/${slug}.md`);
+      } else {
+        assert.ok(text.includes(spec.licenseURL), `official photo license URL present in ${lang}/${slug}.md`);
+      }
       assert.match(text, /\[\^1\]/, `inline footnote marker present in ${lang}/${slug}.md`);
 
       const body = text.split(/^---\s*$/m).slice(2).join("---").trim();

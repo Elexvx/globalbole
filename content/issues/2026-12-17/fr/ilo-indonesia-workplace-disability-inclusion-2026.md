@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Rédaction"
 date: "2026-12-17"
 description: "Devant 600 participants majoritairement employeurs à Jakarta, le ministre Yassierli et l'OIT ont mis en avant la certification de 48 responsables et la formation de 2 000 agents de placement."
-cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp"
-coverAlt: "Illustration conceptuelle générée par l'IA évoquant l'inclusion professionnelle des personnes handicapées portée par l'OIT et l'Indonésie"
+cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg"
+coverAlt: "Le ministre indonésien de la Main-d'œuvre Yassierli échangeant avec des travailleurs en situation de handicap lors d'un événement à Jakarta"
 tags: ["Emploi","Tendances de l'emploi"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 Le ministère indonésien de la Main-d'œuvre et l'Organisation internationale du travail (OIT) ont appelé les entreprises à inscrire l'inclusion des travailleurs en situation de handicap bien au-delà de la simple conformité aux quotas d'embauche, selon un [communiqué publié par l'OIT le 16 décembre 2026](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond)[^1]. Réuni à Jakarta à l'occasion de la Journée internationale des personnes handicapées, le forum a rassemblé 600 participants, pour la plupart des employeurs[^1].
 
-![Illustration conceptuelle générée par l'IA évoquant l'inclusion professionnelle des personnes handicapées portée par l'OIT et l'Indonésie](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp)
+![Le ministre indonésien de la Main-d'œuvre Yassierli échangeant avec des travailleurs en situation de handicap lors d'un événement à Jakarta](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg)
 
-*Illustration conceptuelle générée par l'IA : visuel éditorial illustrant les initiatives d'inclusion professionnelle des personnes handicapées portées par l'OIT et l'Indonésie, et non une photographie sur site.*
+*Le ministre indonésien de la Main-d'œuvre Yassierli échange avec des travailleurs en situation de handicap lors de la Journée internationale des personnes handicapées à Jakarta (crédit : © Yoel Abednego/ILO), utilisée conformément aux [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), source : [ILO News](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond).*
 
 ## Droit constitutionnel à l'emploi et évolution de carrière durable
 

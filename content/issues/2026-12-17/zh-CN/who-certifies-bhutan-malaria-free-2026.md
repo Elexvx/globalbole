@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "编辑部"
 date: "2026-12-17"
 description: "世界卫生组织于12月16日宣布认证不丹实现无疟疾状态，自2021年11月报告最后一例本土病例以来持续零新增，全球获世卫认证无疟疾的国家达到48个及1个地区。"
-cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp"
-coverAlt: "AI生成概念示意图：说明世界卫生组织认证不丹消除疟疾与公共卫生监测体系成就主题"
+cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg"
+coverAlt: "不丹社区基层卫生工作者检查储水容器开展疟疾病媒防控监测官方照片"
 tags: ["世界卫生组织","公共卫生","产业创新"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 世界卫生组织（WHO）于2026年12月16日在廷布、新德里和日内瓦三地同步发布[官方新闻公报](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who)，正式认证不丹实现无疟疾状态[^1]。这一认证标志着不丹历经长达六十年的持续政治承诺与基层公共卫生防控投入迎来历史性成果，也使全球经世卫组织认证消除疟疾的国家增至48个（另有1个地区）[^1]。
 
-![AI生成概念示意图：说明世界卫生组织认证不丹消除疟疾与公共卫生监测体系成就主题](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp)
+![不丹社区基层卫生工作者检查储水容器开展疟疾病媒防控监测官方照片](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg)
 
-*AI生成概念示意图：用于说明世界卫生组织正式认证不丹消除疟疾这一公共卫生里程碑主题，并非现场照片。*
+*不丹基层公共卫生工作人员与社区志愿者检查储水设施开展疟疾病媒防控监测（摄影：© WHO），依据 [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright) 条款使用，原图载于 [WHO News](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who)。*
 
 ## 六十年接力防控，本土病例清零已满五年
 

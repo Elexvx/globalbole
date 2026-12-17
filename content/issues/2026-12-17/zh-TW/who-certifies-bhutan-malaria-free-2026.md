@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "編輯部"
 date: "2026-12-17"
 description: "世界衛生組織於12月16日宣布認證不丹達成無瘧疾狀態，自2021年11月紀錄最後一例本土病例以來持續零新增，全球獲世衛認證無瘧疾的國家累計達48個及1個地區。"
-cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp"
-coverAlt: "AI生成概念示意圖：說明世界衛生組織認證不丹消除瘧疾與公共衛生監測體系成就主題"
+cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg"
+coverAlt: "不丹社區基層衛生工作者檢查儲水容器開展瘧疾病媒防控監測官方照片"
 tags: ["世界衛生組織","公共衛生","產業創新"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 世界衛生組織（WHO）於2026年12月16日在廷布、新德里與日內瓦同步發布[官方新聞稿](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who)，正式認證不丹達成無瘧疾狀態[^1]。這項認證代表不丹歷經六十年持續的政治承諾與公共衛生防控努力修成正果，也讓全球獲世衛組織認證消除瘧疾的國家增至48個，另含1個地區[^1]。
 
-![AI生成概念示意圖：說明世界衛生組織認證不丹消除瘧疾與公共衛生監測體系成就主題](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp)
+![不丹社區基層衛生工作者檢查儲水容器開展瘧疾病媒防控監測官方照片](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg)
 
-*AI生成概念示意圖：用於說明世界衛生組織正式認證不丹消除瘧疾這一公共衛生里程碑主題，並非現場照片。*
+*不丹基層公共衛生工作人員與社區志工檢查儲水設施開展瘧疾病媒防控監測（攝影：© WHO），依據 [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright) 條款使用，原圖載於 [WHO News](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who)。*
 
 ## 六十年持續防控，本土病例清零已滿五年
 

@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "编辑部"
 date: "2026-12-17"
 description: "12月16日国际劳工组织通报，印尼人力部与ILO在雅加达面向600名以雇主为主的与会者强调，残障就业不应止步于招聘配额，双方已联合认证48名残障管理专员并培训2000名就业安置官。"
-cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp"
-coverAlt: "AI生成概念示意图：说明国际劳工组织与印尼人力部推动残障人士职场包容与职业发展主题"
+cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg"
+coverAlt: "印尼人力部长亚西尔利在雅加达国际残疾人日纪念活动现场与残障劳动者交流"
 tags: ["就业","职场趋势"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 国际劳工组织（ILO）于2026年12月16日发布[官方消息](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond)称，印尼人力部与国际劳工组织近日在雅加达联合举行国际残疾人日纪念论坛，吸引约600名与会者参加，其中绝大多数为企业雇主代表[^1]。论坛的核心倡议非常明确：企业推进残障人士就业不能停留在满足法定招聘配额的合规层面，而应建立覆盖入职支持、岗位适配与长期晋升的包容性职场体系[^1]。
 
-![AI生成概念示意图：说明国际劳工组织与印尼人力部推动残障人士职场包容与职业发展主题](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp)
+![印尼人力部长亚西尔利在雅加达国际残疾人日纪念活动现场与残障劳动者交流](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg)
 
-*AI生成概念示意图：用于说明国际劳工组织与印尼人力部推动残障人士包容性职场与长期职业发展主题，并非活动现场照片。*
+*印尼人力部长亚西尔利在雅加达国际残疾人日纪念活动现场与残障员工交流（摄影：© Yoel Abednego/ILO），依据 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 条款使用，原图载于 [ILO News](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond)。*
 
 ## 从招聘配额转向职业留任与长期发展
 

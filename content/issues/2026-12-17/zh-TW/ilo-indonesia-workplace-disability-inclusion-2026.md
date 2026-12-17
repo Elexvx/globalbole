@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "編輯部"
 date: "2026-12-17"
 description: "12月16日國際勞工組織通報，印尼人力部與ILO在雅加達向600名以雇主為主的與會者強調，身心障礙就業不應止步於進用配額，雙方已聯合認證48名專員並培訓2,000名就業安置官。"
-cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp"
-coverAlt: "AI生成概念示意圖：說明國際勞工組織與印尼人力部推動身心障礙者職場包容與職涯發展主題"
+cover: "/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg"
+coverAlt: "印尼人力部長亞西爾利在雅加達國際身心障礙者日紀念活動現場與身心障礙勞動者交流"
 tags: ["就業","職場趨勢"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 國際勞工組織（ILO）於2026年12月16日發布[官方消息](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond)指出，印尼人力部與ILO近期在雅加達共同舉辦國際身心障礙者日紀念論壇，匯聚約600名與會者，其中多數為企業雇主代表[^1]。論壇聚焦的核心訴求在於推動企業超越單純滿足法定進用比例的合規思維，轉而建立涵蓋日常支持、職務再設計與長期職涯成長的包容性職場制度[^1]。
 
-![AI生成概念示意圖：說明國際勞工組織與印尼人力部推動身心障礙者職場包容與職涯發展主題](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026-editorial.webp)
+![印尼人力部長亞西爾利在雅加達國際身心障礙者日紀念活動現場與身心障礙勞動者交流](/news-media/2026-12-17/ilo-indonesia-workplace-disability-inclusion-2026.jpg)
 
-*AI生成概念示意圖：用於說明國際勞工組織與印尼人力部推動身心障礙者包容性職場與長期職涯發展主題，並非活動現場照片。*
+*印尼人力部長亞西爾利在雅加達國際身心障礙者日紀念活動現場與身心障礙員工交流（攝影：© Yoel Abednego/ILO），依據 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 條款使用，原圖載於 [ILO News](https://www.ilo.org/resource/news/indonesia%E2%80%99s-ministry-manpower-and-ilo-call-disability-inclusion-beyond)。*
 
 ## 從進用配額邁向穩定留任與職涯進階
 

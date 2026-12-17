@@ -9,8 +9,8 @@ author: "全球伯乐 News"
 authorRole: "Rédaction"
 date: "2026-12-17"
 description: "Le 16 décembre, l'Organisation mondiale de la santé a certifié l'élimination du paludisme au Bhoutan au terme de six décennies d'efforts et sans aucun cas autochtone depuis novembre 2021."
-cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp"
-coverAlt: "Illustration conceptuelle générée par l'IA évoquant la certification du Bhoutan comme pays exempt de paludisme par l'OMS"
+cover: "/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg"
+coverAlt: "Agents de santé communautaires au Bhoutan inspectant un réservoir d'eau dans le cadre de la surveillance antivectorielle contre le paludisme"
 tags: ["Organisation mondiale de la santé","Santé publique","Innovation industrielle"]
 readTime: 5
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 L'Organisation mondiale de la santé (OMS) a officiellement [certifié le Bhoutan exempt de paludisme](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who) le 16 décembre 2026, dans un communiqué conjoint publié depuis Thimphou, New Delhi et Genève[^1]. Cette reconnaissance couronne six décennies d'engagement politique constant et de mesures de santé publique efficaces, portant à 48 pays et un territoire le nombre de juridictions certifiées par l'OMS dans le monde[^1].
 
-![Illustration conceptuelle générée par l'IA évoquant la certification du Bhoutan comme pays exempt de paludisme par l'OMS](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026-editorial.webp)
+![Agents de santé communautaires au Bhoutan inspectant un réservoir d'eau dans le cadre de la surveillance antivectorielle contre le paludisme](/news-media/2026-12-17/who-certifies-bhutan-malaria-free-2026.jpg)
 
-*Illustration conceptuelle générée par l'IA : visuel éditorial illustrant la certification du Bhoutan comme pays exempt de paludisme par l'OMS, et non une photographie sur site.*
+*Photographie officielle de l'OMS montrant des agents de santé communautaires au Bhoutan lors d'un contrôle antivectoriel contre le paludisme (crédit : © WHO), utilisée conformément aux [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright), source : [WHO News](https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who).*
 
 ## Cinq années sans aucun cas autochtone
 
