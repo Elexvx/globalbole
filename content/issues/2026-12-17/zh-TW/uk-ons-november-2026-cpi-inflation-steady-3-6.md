@@ -11,7 +11,7 @@ date: "2026-12-17"
 description: "英國國家統計局12月16日公報顯示，2026年11月英國CPI年增3.6%與上月持平、CPIH微降至3.6%，核心CPI維持2.8%，服務業物價黏性仍待消化。"
 cover: "/news-media/2026-12-17/uk-ons-november-2026-cpi-inflation-steady-3-6-editorial.webp"
 coverAlt: "AI生成概念示意圖：說明英國2026年11月消費者物價指數與核心通膨結構分化主題"
-tags: ["通膨","消費者物價指數","宏觀數據","消費"]
+tags: ["通貨膨脹","消費者物價指數","宏觀數據","消費"]
 readTime: 5
 draft: false
 ---

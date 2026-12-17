@@ -13,7 +13,7 @@ cover: "/news-media/2026-12-15/g7-cybersecurity-working-group-paris-2026-editori
 coverAlt: "反映七大工業國集團網路安全多邊協作、後量子密碼韌性與關鍵通訊防護主題的概念示意圖"
 tags:
   - "網路安全"
-  - "七大工業國集團"
+  - "G7"
   - "後量子密碼"
   - "人工智慧"
 readTime: 5

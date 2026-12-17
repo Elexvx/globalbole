@@ -13,7 +13,7 @@ cover: "/news-media/2026-12-15/g7-cybersecurity-working-group-paris-2026-editori
 coverAlt: "反映七国集团网络安全多边协作、后量子密码韧性与关键通信防护主题的概念示意图"
 tags:
   - "网络安全"
-  - "七国集团"
+  - "G7"
   - "后量子密码"
   - "人工智能"
 readTime: 5

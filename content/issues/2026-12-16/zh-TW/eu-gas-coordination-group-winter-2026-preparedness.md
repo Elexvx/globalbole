@@ -11,7 +11,7 @@ date: "2026-12-16"
 description: "歐盟執委會能源總司12月15日通報，成員國專家於天然氣協調小組會議確認歐盟冬季供氣準備就緒，並將依最新數據於1月中旬再次開會更新評估。"
 cover: "/news-media/2026-12-16/eu-gas-coordination-group-winter-2026-preparedness-editorial.webp"
 coverAlt: "AI生成概念示意圖：表現歐盟冬季天然氣保供準備與地下儲氣庫協同機制的靜物場景"
-tags: ["能源安全","天然氣儲備","歐盟能源","冬季保供"]
+tags: ["能源安全","天然氣儲備","能源供應","歐盟"]
 readTime: 5
 draft: false
 ---

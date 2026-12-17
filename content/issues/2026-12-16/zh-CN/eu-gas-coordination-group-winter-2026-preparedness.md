@@ -11,7 +11,7 @@ date: "2026-12-16"
 description: "欧盟委员会能源总司12月15日通报，来自各成员国的专家在天然气协调小组会议上确认欧盟冬季供气准备充分，并将基于最新汇总数据于1月中旬复会更新评估。"
 cover: "/news-media/2026-12-16/eu-gas-coordination-group-winter-2026-preparedness-editorial.webp"
 coverAlt: "AI生成概念示意图：表现欧盟冬季天然气保供准备与地下储气库协同机制的静物场景"
-tags: ["能源安全","天然气储备","欧盟能源","冬季保供"]
+tags: ["能源安全","天然气储备","能源供应","欧盟"]
 readTime: 5
 draft: false
 ---

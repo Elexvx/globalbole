@@ -11,7 +11,7 @@ date: "2026-12-16"
 description: "欧盟统计局12月15日数据显示，2026年10月欧元区工业产出环比增长0.2%、同比下降0.2%，欧盟整体环比持平、同比增长0.5%，德国环比回落3.2%而爱尔兰跃升11.5%。"
 cover: "/news-media/2026-12-16/eurostat-october-2026-industrial-production-divergence-editorial.webp"
 coverAlt: "AI生成概念示意图：表现欧元区与欧盟制造业工业产出分化格局的静物场景"
-tags: ["工业产出","欧元区","制造业","欧盟统计局"]
+tags: ["工业生产","欧元区","制造业","欧盟统计局"]
 readTime: 5
 draft: false
 ---

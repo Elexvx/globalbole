@@ -11,7 +11,7 @@ date: "2026-12-16"
 description: "歐盟統計局12月15日數據顯示，2026年10月歐元區工業產出月增0.2%、年減0.2%，歐盟整體月率持平、年增0.5%，德國月減3.2%而愛爾蘭躍升11.5%。"
 cover: "/news-media/2026-12-16/eurostat-october-2026-industrial-production-divergence-editorial.webp"
 coverAlt: "AI生成概念示意圖：表現歐元區與歐盟製造業工業產出分化格局的靜物場景"
-tags: ["工業產出","歐元區","製造業","歐盟統計局"]
+tags: ["工業生產","歐元區","製造業","歐盟統計局"]
 readTime: 5
 draft: false
 ---

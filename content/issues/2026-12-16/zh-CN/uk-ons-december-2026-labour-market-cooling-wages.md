@@ -11,7 +11,7 @@ date: "2026-12-16"
 description: "英国国家统计局12月15日公报显示，2026年8至10月英国就业率升至75.3%、失业率降至4.7%，常规薪资年增速回落至3.4%，9月总工作岗位达3670万个。"
 cover: "/news-media/2026-12-16/uk-ons-december-2026-labour-market-cooling-wages-editorial.webp"
 coverAlt: "AI生成概念示意图：表现英国劳动力市场薪资增速放缓与就业结构变化的静物场景"
-tags: ["劳动力市场","薪资增长","英国就业","职场趋势"]
+tags: ["劳动力市场","工资","英国就业","职场趋势"]
 readTime: 5
 draft: false
 ---

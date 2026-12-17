@@ -11,7 +11,7 @@ date: "2026-12-16"
 description: "英國國家統計局12月15日公報顯示，2026年8至10月英國就業率升至75.3%、失業率降至4.7%，常規薪資年增率回落至3.4%，9月總工作崗位達3,670萬個。"
 cover: "/news-media/2026-12-16/uk-ons-december-2026-labour-market-cooling-wages-editorial.webp"
 coverAlt: "AI生成概念示意圖：表現英國勞動力市場薪資增速放緩與就業結構變化的靜物場景"
-tags: ["勞動力市場","薪資增長","英國就業","職場趨勢"]
+tags: ["勞動力市場","薪資","英國就業","職場趨勢"]
 readTime: 5
 draft: false
 ---

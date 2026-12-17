@@ -11,7 +11,7 @@ date: "2026-12-17"
 description: "英国国家统计局12月16日公报显示，2026年11月英国CPI同比上涨3.6%与上月持平、CPIH小幅回落至3.6%，核心CPI维持2.8%，服务业通胀韧性仍存。"
 cover: "/news-media/2026-12-17/uk-ons-november-2026-cpi-inflation-steady-3-6-editorial.webp"
 coverAlt: "AI生成概念示意图：说明英国2026年11月消费者价格指数与核心通胀结构分化主题"
-tags: ["通胀","消费者价格指数","宏观数据","消费"]
+tags: ["通货膨胀","消费者价格指数","宏观数据","消费"]
 readTime: 5
 draft: false
 ---
