@@ -1,0 +1,78 @@
+{
+  "issue": "2026-12-18",
+  "reviewedAt": "2026-12-18T04:24:45.055Z",
+  "published": [
+    {
+      "slug": "eu-fines-tiktok-dsa-addictive-design-2026",
+      "category": "technology",
+      "title": "欧盟委员会以“成瘾性设计”违反《数字服务法》为由对TikTok处以19.1亿欧元罚款",
+      "sources": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+        "https://digital-strategy.ec.europa.eu/en/policies/digital-services-act"
+      ]
+    },
+    {
+      "slug": "who-drc-ebola-visit-clinical-trials-2026",
+      "category": "innovation",
+      "title": "世卫组织总干事重返刚果（金）推进埃博拉防控，三项疫苗与疗法临床试验累计入组超2800人",
+      "sources": [
+        "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+        "https://www.who.int/about/policies/publishing/copyright"
+      ]
+    },
+    {
+      "slug": "boe-holds-bank-rate-four-percent-december-2026",
+      "category": "business",
+      "title": "英国央行货币政策委员会以5比4投票维持基准利率4%不变，预计明年中通胀升至约4%",
+      "sources": [
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      ]
+    },
+    {
+      "slug": "palestine-ilo-unrwa-wfp-social-protection-protocol-2026",
+      "category": "work-life",
+      "title": "巴勒斯坦社会发展部与ILO、近东救济工程处及粮食计划署签署社会保护协同协议",
+      "sources": [
+        "https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol",
+        "https://www.ilo.org/rights-and-permissions"
+      ]
+    },
+    {
+      "slug": "eu-22nd-sanctions-package-russia-2026",
+      "category": "current-affairs",
+      "title": "欧盟通过第22轮对俄制裁方案，经济制裁有效期延长三年至2029年底",
+      "sources": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+        "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/"
+      ]
+    },
+    {
+      "slug": "eia-global-seaborne-diesel-exports-recovery-2026",
+      "category": "energy",
+      "title": "美国能源信息署：全球海运柴油出口于10月和11月回升，霍尔木兹海峡流量恢复至45万桶/日",
+      "sources": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+        "https://www.eia.gov/todayinenergy/"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "title": "EU AI Scientific Panel publishes opinion on AI R&D Automation and Recursive Self-Improvement",
+      "publisher": "European Commission (AI Office / Scientific Panel)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement",
+      "publishedAt": "2026-12-17",
+      "category": "technology",
+      "reason": "Advisory scientific panel opinion without binding enforcement action; deferred in favour of the binding €1.91B EC Digital Services Act enforcement decision against TikTok."
+    },
+    {
+      "title": "Nearly half of the people in the EU use generative AI",
+      "publisher": "Eurostat",
+      "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261217-3",
+      "publishedAt": "2026-12-17",
+      "category": "business",
+      "reason": "Household digital-adoption release (featuring paid Adobe Stock image) deferred in favour of the Bank of England's 5–4 December MPC interest rate decision."
+    }
+  ]
+}

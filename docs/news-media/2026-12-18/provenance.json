@@ -1,0 +1,256 @@
+{
+  "issue": "2026-12-18",
+  "generatedAt": "2026-12-18T04:24:45.049Z",
+  "policy": "Primary-source news photos directly adopted and EXIF/IPTC/XMP-stripped for innovation (WHO DRC, 1920x1281 JPEG) and work-life (ILO Ramallah, 1600x1066 JPEG); canonical Rule 5 editorial still-life illustrations (1376x768 WebP) used for the 4 remaining text/chart/graphic-banner releases.",
+  "assets": [
+    {
+      "slug": "eu-fines-tiktok-dsa-addictive-design-2026",
+      "category": "technology",
+      "fileName": "eu-fines-tiktok-dsa-addictive-design-2026-editorial.webp",
+      "filename": "eu-fines-tiktok-dsa-addictive-design-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-18/eu-fines-tiktok-dsa-addictive-design-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-18/eu-fines-tiktok-dsa-addictive-design-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 91060,
+      "byteSize": 91060,
+      "sha256": "8a9cccefe4410d400d79667dd52ce153f4a522461f1d4f08a791455c47c6290c",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟委员会依据《数字服务法》对短视频平台成瘾性设计开出19.1亿欧元罚单的主题，并非监管现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟委员会依据《数字服务法》对短视频平台成瘾性设计开出19.1亿欧元罚单的主题，并非监管现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟委員會依據《數位服務法》對短影音平台成癮性設計開出19.1億歐元罰單的主題，並非監管現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating the European Commission's €1.91 billion Digital Services Act fine over addictive platform design, not an on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий решение Еврокомиссии о штрафе в €1,91 млрд в рамках Закона о цифровых услугах, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant l’amende de 1,91 milliard d’euros infligée à TikTok au titre du DSA, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征数字平台合规边界与使用时长保护机制的简约社论概念静物插画",
+        "zh-TW": "象徵數位平台合規邊界與使用時間保護機制的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life representing digital platform guardrails and healthy screen-time boundaries",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая границы регулирования цифровых платформ",
+        "fr": "Illustration éditoriale minimaliste évoquant les garde-fous réglementaires et les limites d’usage des plateformes numériques"
+      },
+      "sourceAuditUrls": [
+        "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act",
+        "https://digital-strategy.ec.europa.eu/en/policies/digital-services-act"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing European Union Digital Services Act enforcement, TikTok addictive design fine of EUR 1.91 billion, and online platform safeguards for minors.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed no reusable editorial news photograph on the cited official pages."
+    },
+    {
+      "slug": "who-drc-ebola-visit-clinical-trials-2026",
+      "category": "innovation",
+      "fileName": "who-drc-ebola-visit-clinical-trials-2026.jpg",
+      "filename": "who-drc-ebola-visit-clinical-trials-2026.jpg",
+      "localPath": "/news-media/2026-12-18/who-drc-ebola-visit-clinical-trials-2026.jpg",
+      "publicPath": "/news-media/2026-12-18/who-drc-ebola-visit-clinical-trials-2026.jpg",
+      "format": "jpeg",
+      "width": 1920,
+      "height": 1281,
+      "bytes": 489890,
+      "byteSize": 489890,
+      "sha256": "8e949193e6c446f56bcd763136b8fe278d2d0a28da4b8ca7912025178d7ba83d",
+      "pixelsInspected": true,
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "世卫组织总干事谭德塞抵达刚果（金）时在入口接受手部消毒（摄影：© WHO），依据 [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright) 条款使用，原图载于 [WHO News](https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola)。",
+      "captions": {
+        "zh-CN": "世卫组织总干事谭德塞抵达刚果（金）时在入口接受手部消毒（摄影：© WHO），依据 [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright) 条款使用，原图载于 [WHO News](https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola)。",
+        "zh-TW": "世衛組織總幹事譚德塞抵達剛果（金）時於入口接受手部消毒（攝影：© WHO），依據 [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright) 條款使用，原圖載於 [WHO News](https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola)。",
+        "en": "WHO Director-General Dr Tedros Adhanom Ghebreyesus sanitizes his hands upon arriving in the Democratic Republic of the Congo (Credit: © WHO), used under [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright), sourced from [WHO News](https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola).",
+        "ru": "Генеральный директор ВОЗ Тедрос Адханом Гебрейесус проходит санитарную обработку рук по прибытии в ДРК (фото: © WHO), условия использования: [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright), источник: [WHO News](https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola).",
+        "fr": "Le directeur général de l’OMS Tedros Adhanom Ghebreyesus lors de son arrivée en RDC (crédit : © WHO), utilisée conformément aux [WHO Copyright and Permissions](https://www.who.int/about/policies/publishing/copyright), source : [WHO News](https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola)."
+      },
+      "coverAlt": {
+        "zh-CN": "世卫组织总干事谭德塞抵达刚果（金）时接受入口手部消毒与筛查官方照片",
+        "zh-TW": "世衛組織總幹事譚德塞抵達剛果（金）時接受入口手部消毒與篩檢官方照片",
+        "en": "WHO Director-General Dr Tedros Adhanom Ghebreyesus receiving hand sanitizer during arrival screening in the Democratic Republic of the Congo",
+        "ru": "Генеральный директор ВОЗ Тедрос Адханом Гебрейесус проходит обработку рук по прибытии в Демократическую Республику Конго",
+        "fr": "Le directeur général de l’OMS Tedros Adhanom Ghebreyesus se désinfectant les mains à son arrivée en République démocratique du Congo"
+      },
+      "sourceAuditUrls": [
+        "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+        "https://www.who.int/about/policies/publishing/copyright"
+      ],
+      "sourceURL": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+      "rightsEvidenceURL": "https://www.who.int/about/policies/publishing/copyright",
+      "license": "World Health Organization Copyright and Permissions (© WHO)",
+      "licenseURL": "https://www.who.int/about/policies/publishing/copyright"
+    },
+    {
+      "slug": "boe-holds-bank-rate-four-percent-december-2026",
+      "category": "business",
+      "fileName": "boe-holds-bank-rate-four-percent-december-2026-editorial.webp",
+      "filename": "boe-holds-bank-rate-four-percent-december-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-18/boe-holds-bank-rate-four-percent-december-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-18/boe-holds-bank-rate-four-percent-december-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 69806,
+      "byteSize": 69806,
+      "sha256": "6bdac8429e8d07dade3b54062c63e995108044a5b9c649951092b02b8a22de3e",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明英国央行货币政策委员会以5比4维持基准利率在4%并权衡能源与通胀风险的主题，并非会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明英国央行货币政策委员会以5比4维持基准利率在4%并权衡能源与通胀风险的主题，并非会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明英國央行貨幣政策委員會以5比4維持基準利率在4%並權衡能源與通膨風險的主題，並非會議現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating the Bank of England MPC's 5–4 vote to hold Bank Rate at 4% amid energy and inflation risks, not an on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий решение Банка Англии сохранить ставку на уровне 4% при сбалансированных рисках инфляции, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant le vote à 5 contre 4 de la Banque d’Angleterre maintenant son taux à 4 %, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征货币政策委员会五比四投票分歧与利率按兵不动的简约社论概念静物插画",
+        "zh-TW": "象徵貨幣政策委員會五比四投票分歧與利率按兵不動的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life representing the five-to-four Monetary Policy Committee rate decision",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая разделенное голосование 5 против 4 по ставке Банка Англии",
+        "fr": "Illustration éditoriale minimaliste représentant la décision partagée à cinq voix contre quatre de la Banque d’Angleterre"
+      },
+      "sourceAuditUrls": [
+        "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+        "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing the Bank of England December 2026 MPC 5-4 vote holding Bank Rate at 4 percent amid energy-driven inflation risks.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed no reusable editorial news photograph on the cited official pages."
+    },
+    {
+      "slug": "palestine-ilo-unrwa-wfp-social-protection-protocol-2026",
+      "category": "work-life",
+      "fileName": "palestine-ilo-unrwa-wfp-social-protection-protocol-2026.jpg",
+      "filename": "palestine-ilo-unrwa-wfp-social-protection-protocol-2026.jpg",
+      "localPath": "/news-media/2026-12-18/palestine-ilo-unrwa-wfp-social-protection-protocol-2026.jpg",
+      "publicPath": "/news-media/2026-12-18/palestine-ilo-unrwa-wfp-social-protection-protocol-2026.jpg",
+      "format": "jpeg",
+      "width": 1600,
+      "height": 1066,
+      "bytes": 358890,
+      "byteSize": 358890,
+      "sha256": "5727cb162abffea01235d18d29203158c5693ddacf8f0227a72ea19187ad16b6",
+      "pixelsInspected": true,
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "巴勒斯坦社会发展部与ILO、UNRWA及WFP代表在拉姆安拉签署协议后合影（摄影：© Palestinian Ministry of Social Development），依据 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 条款使用，原图载于 [ILO News](https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol)。",
+      "captions": {
+        "zh-CN": "巴勒斯坦社会发展部与ILO、UNRWA及WFP代表在拉姆安拉签署协议后合影（摄影：© Palestinian Ministry of Social Development），依据 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 条款使用，原图载于 [ILO News](https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol)。",
+        "zh-TW": "巴勒斯坦社會發展部與ILO、UNRWA及WFP代表在拉姆安拉簽署協議後合影（攝影：© Palestinian Ministry of Social Development），依據 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 條款使用，原圖載於 [ILO News](https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol)。",
+        "en": "Representatives and technical teams after signing the 3SSN protocol in Ramallah on 17 December 2026 (Credit: © Palestinian Ministry of Social Development), used under [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), sourced from [ILO News](https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol).",
+        "ru": "Участники церемонии подписания протокола 3SSN в Рамалле, 17 декабря 2026 года (фото: © Palestinian Ministry of Social Development), условия использования: [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), источник: [ILO News](https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol).",
+        "fr": "Représentants et équipes techniques après la signature du protocole 3SSN à Ramallah le 17 décembre 2026 (crédit : © Palestinian Ministry of Social Development), utilisée conformément aux [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), source : [ILO News](https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol)."
+      },
+      "coverAlt": {
+        "zh-CN": "巴勒斯坦社会发展部与国际劳工组织、近东救济工程处及世界粮食计划署代表在拉姆安拉签约仪式上合影官方照片",
+        "zh-TW": "巴勒斯坦社會發展部與國際勞工組織、近東救濟工程處及世界糧食計畫署代表在拉姆安拉簽約儀式上合影官方照片",
+        "en": "Representatives of the Palestinian Ministry of Social Development, ILO, UNRWA and WFP following the protocol signing in Ramallah",
+        "ru": "Представители Министерства социального развития Палестины, МОТ, БАПОР и ВПП после подписания протокола в Рамалле",
+        "fr": "Représentants du ministère palestinien du Développement social, de l’OIT, de l’UNRWA et du PAM après la signature à Ramallah"
+      },
+      "sourceAuditUrls": [
+        "https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol",
+        "https://www.ilo.org/rights-and-permissions"
+      ],
+      "sourceURL": "https://www.ilo.org/resource/news/palestinian-ministry-social-development-ilo-unrwa-and-wfp-sign-protocol",
+      "rightsEvidenceURL": "https://www.ilo.org/rights-and-permissions",
+      "license": "International Labour Organization Rights and Permissions (© Palestinian Ministry of Social Development / ILO)",
+      "licenseURL": "https://www.ilo.org/rights-and-permissions"
+    },
+    {
+      "slug": "eu-22nd-sanctions-package-russia-2026",
+      "category": "current-affairs",
+      "fileName": "eu-22nd-sanctions-package-russia-2026-editorial.webp",
+      "filename": "eu-22nd-sanctions-package-russia-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-18/eu-22nd-sanctions-package-russia-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-18/eu-22nd-sanctions-package-russia-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 89800,
+      "byteSize": 89800,
+      "sha256": "1de58a4bff1dd7dda8e4581d490860a06bab493d41dba2383a4642a66b55fbdc",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟理事会通过第22轮对俄制裁并将经济制裁延长三年的主题，并非外交会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟理事会通过第22轮对俄制裁并将经济制裁延长三年的主题，并非外交会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟理事會通過第22輪對俄制裁並將經濟制裁延長三年的主題，並非外交會議現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating the Council of the EU's 22nd sanctions package and three-year extension through December 2029, not an on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий принятие 22-го пакета санкций ЕС и его продление на три года, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant le 22e paquet de sanctions de l’UE et sa prolongation jusqu’en décembre 2029, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征国际航运合规审查与多边限制性措施走廊的简约社论概念静物插画",
+        "zh-TW": "象徵國際航運合規審查與多邊限制性措施走廊的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life symbolizing multilateral sanctions compliance and maritime corridor oversight",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая многосторонние санкционные ограничения и контроль морских коридоров",
+        "fr": "Illustration éditoriale minimaliste évoquant les mesures restrictives multilatérales et la surveillance maritime"
+      },
+      "sourceAuditUrls": [
+        "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+        "https://www.consilium.europa.eu/en/policies/sanctions-against-russia/timeline-sanctions-against-russia/"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing the Council of the EU 22nd sanctions package against Russia, three-year extension through 2029, maritime shadow fleet listings, and financial corridor compliance.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed no reusable editorial news photograph on the cited official pages."
+    },
+    {
+      "slug": "eia-global-seaborne-diesel-exports-recovery-2026",
+      "category": "energy",
+      "fileName": "eia-global-seaborne-diesel-exports-recovery-2026-editorial.webp",
+      "filename": "eia-global-seaborne-diesel-exports-recovery-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-18/eia-global-seaborne-diesel-exports-recovery-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-18/eia-global-seaborne-diesel-exports-recovery-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 78936,
+      "byteSize": 78936,
+      "sha256": "4bd900581e99d352df627bed7c5087aaa618a1e32329157a223f90b86d23cde8",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明美国能源信息署关于2026年10月至11月全球海运柴油出口复苏的分析主题，并非港口现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明美国能源信息署关于2026年10月至11月全球海运柴油出口复苏的分析主题，并非港口现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明美國能源資訊署關於2026年10月至11月全球海運柴油出口復甦的分析主題，並非港口現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating the U.S. EIA analysis of recovering global seaborne diesel exports in October and November 2026, not an on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий анализ EIA о восстановлении мирового морского экспорта дизеля в октябре и ноябре 2026 года, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant l’analyse de l’EIA sur la reprise des exportations maritimes de gazole en octobre et novembre 2026, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征全球海运柴油出口复苏与炼化贸易航道的简约社论概念静物插画",
+        "zh-TW": "象徵全球海運柴油出口復甦與煉化貿易航道的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life representing recovering global seaborne diesel shipping corridors",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая восстановление морского экспорта дизельного топлива",
+        "fr": "Illustration éditoriale minimaliste évoquant la reprise des exportations maritimes de gazole"
+      },
+      "sourceAuditUrls": [
+        "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+        "https://www.eia.gov/todayinenergy/"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing recovering global seaborne diesel exports in October and November 2026, maritime refining trade flows, and energy supply balance.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed only statistical charts were present on the cited official page."
+    }
+  ],
+  "retiredAssets": []
+}
