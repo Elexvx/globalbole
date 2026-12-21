@@ -1,0 +1,59 @@
+{
+  "issue": "2026-12-21",
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "unesco-lg-ai-ethics-workshops-london-ljubljana-2026",
+      "category": "technology",
+      "sourceURL": "https://www.unesco.org/en/articles/principles-practice-putting-ai-ethics-work-london-and-ljubljana",
+      "mediaKind": "ai"
+    },
+    {
+      "slug": "who-mers-cov-urumqi-china-outbreak-assessment-2026",
+      "category": "innovation",
+      "sourceURL": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638",
+      "mediaKind": "ai"
+    },
+    {
+      "slug": "imf-honduras-2026-article-iv-final-eff-ecf-review-2026",
+      "category": "business",
+      "sourceURL": "https://www.imf.org/en/news/articles/2026/12/18/pr26421-honduras-imf-board-concludes-2026-aiv-and-completes-6th-review-eff-and-ecf-arrangements",
+      "mediaKind": "ai"
+    },
+    {
+      "slug": "ilo-western-balkans-work-wise-youth-rights-2026",
+      "category": "work-life",
+      "sourceURL": "https://www.ilo.org/resource/news/equipping-young-people-western-balkans-understand-and-exercise-their-rights",
+      "mediaKind": "photo"
+    },
+    {
+      "slug": "un-who-drc-ebola-humanitarian-truce-appeal-2026",
+      "category": "current-affairs",
+      "sourceURL": "https://news.un.org/en/story/2026/12/1169037",
+      "mediaKind": "photo"
+    },
+    {
+      "slug": "us-doe-minnesota-sherco-grid-reliability-order-2026",
+      "category": "energy",
+      "sourceURL": "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts",
+      "mediaKind": "ai"
+    }
+  ],
+  "deferred": [
+    {
+      "title": "IMF Staff Completes 2026 Article IV Consultation Mission with Djibouti",
+      "publisher": "International Monetary Fund",
+      "date": "2026-12-18",
+      "sourceURL": "https://www.imf.org/en/news/articles/2026/12/18/pr26418-djibouti-imf-staff-completes-2026-aiv-consultation-mission",
+      "reason": "Preliminary end-of-mission staff statement pending Executive Board decision; prioritized Board-approved Honduras final EFF/ECF review for business."
+    },
+    {
+      "title": "Trump Administration Keeps Colorado Coal-Fired Electric Generating Unit Available to Mitigate Blackout Risks",
+      "publisher": "U.S. Department of Energy",
+      "date": "2026-12-19",
+      "sourceURL": "https://www.energy.gov/articles/trump-administration-keeps-colorado-coal-fired-electric-generating-unit-available-mitigate",
+      "reason": "Parallel same-day DOE emergency coal-unit reliability order; covered in context within the Minnesota Sherco 1,703 MW grid reliability article."
+    }
+  ]
+}

@@ -11,7 +11,7 @@ date: "2026-12-18"
 description: "英國央行於2026年12月17日公布12月貨幣政策摘要與會議紀要，委員會以5比4維持基準利率於4%，但明確提示若通膨壓力持續，最早可能在2027年2月再次升息。"
 cover: "/news-media/2026-12-18/boe-holds-bank-rate-four-percent-december-2026-editorial.webp"
 coverAlt: "象徵貨幣政策委員會五比四投票分歧與利率按兵不動的簡約社論概念靜物插畫"
-tags: ["貨幣政策", "利率", "通膨"]
+tags: ["貨幣政策", "利率", "通貨膨脹"]
 readTime: 5
 draft: false
 ---

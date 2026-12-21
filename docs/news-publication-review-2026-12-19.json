@@ -1,0 +1,74 @@
+{
+  "issue": "2026-12-19",
+  "reviewedAt": "2026-12-19T04:10:00.000Z",
+  "published": [
+    {
+      "slug": "eu-horizon-europe-security-research-funding-2026",
+      "category": "technology",
+      "title": "欧盟投入逾1.56亿欧元资助45项安全研究项目，覆盖深度伪造取证与水下基础设施防护",
+      "sources": [
+        "https://home-affairs.ec.europa.eu/news/over-eur-156-million-eu-funding-innovative-solutions-strengthen-european-security-2026-12-18_en"
+      ]
+    },
+    {
+      "slug": "who-integrated-respiratory-virus-guidance-2026",
+      "category": "innovation",
+      "title": "世卫组织推出首份全球综合指南，协同防控流感、新冠与呼吸道合胞病毒",
+      "sources": [
+        "https://www.who.int/news-room/feature-stories/detail/new-who-guidance-to-support-integrated-prevention-and-control-of-respiratory-viruses"
+      ]
+    },
+    {
+      "slug": "bls-us-real-average-hourly-earnings-november-2026",
+      "category": "business",
+      "title": "美国劳工统计局：2026年11月美国实际平均时薪同比下降0.7%，实际周薪降0.4%",
+      "sources": [
+        "https://www.bls.gov/opub/ted/2026/real-average-hourly-earnings-decreased-0-7-percent-from-november-2025-to-november-2026.htm"
+      ]
+    },
+    {
+      "slug": "ilo-migrant-workers-social-protection-progress-2026",
+      "category": "work-life",
+      "title": "国际移民日：国际劳工组织汇总2026年多国推进移徙工人社会保障进展",
+      "sources": [
+        "https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026",
+        "https://www.ilo.org/rights-and-permissions"
+      ]
+    },
+    {
+      "slug": "eu-opens-final-accession-clusters-ukraine-moldova-2026",
+      "category": "current-affairs",
+      "title": "欧盟分别与乌克兰和摩尔多瓦开启最后两个入盟谈判章簇，全部六大章簇已开放",
+      "sources": [
+        "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+      ]
+    },
+    {
+      "slug": "iea-cop28-tripling-renewable-capacity-2026-update",
+      "category": "energy",
+      "title": "国际能源署：2030年全球可再生能源装机预计近9,700吉瓦，三倍承诺或延至2032年达成",
+      "sources": [
+        "https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update",
+        "https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update/key-points"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "title": "Stockholm to get energy upgrade with EIB loan of €195 million to Swedish electricity network operator Ellevio",
+      "publisher": "European Investment Bank (EIB)",
+      "url": "https://www.eib.org/en/press/all/2026-524-stockholm-to-get-energy-upgrade-with-eib-loan-of-eur195-million-to-swedish-electricity-network-operator-ellevio",
+      "publishedAt": "2026-12-18",
+      "category": "energy",
+      "reason": "Single-city utility grid loan deferred in favour of the IEA's global COP28 Tripling Renewable Capacity Pledge 2026 Update."
+    },
+    {
+      "title": "Guterres urges continued UN reform as he presents final UN80 progress report",
+      "publisher": "United Nations",
+      "url": "https://www.un.org/en/guterres-urges-continued-un-reform-he-presents-final-un80-progress-report",
+      "publishedAt": "2026-12-18",
+      "category": "current-affairs",
+      "reason": "Internal institutional reform speech deferred in favour of the Council of the EU formally opening the final two accession clusters with Ukraine and Moldova."
+    }
+  ]
+}

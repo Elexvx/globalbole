@@ -11,7 +11,7 @@ date: "2026-12-18"
 description: "英国央行于2026年12月17日公布12月货币政策摘要与会议纪要，委员会以5比4维持基准利率于4%，但明确提示若通胀压力持续，最早可能在2027年2月再次加息。"
 cover: "/news-media/2026-12-18/boe-holds-bank-rate-four-percent-december-2026-editorial.webp"
 coverAlt: "象征货币政策委员会五比四投票分歧与利率按兵不动的简约社论概念静物插画"
-tags: ["货币政策", "利率", "通胀"]
+tags: ["货币政策", "利率", "通货膨胀"]
 readTime: 5
 draft: false
 ---

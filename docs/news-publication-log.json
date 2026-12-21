@@ -11984,6 +11984,357 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-19",
+      "publishedAt": "2026-12-19T05:00:00.000Z",
+      "status": "published",
+      "sourceCount": 6,
+      "articleCount": 30,
+      "mediaSummary": {
+        "officialPhotos": 1,
+        "editorialIllustrations": 5
+      },
+      "articles": [
+        {
+          "slug": "eu-horizon-europe-security-research-funding-2026",
+          "translationKey": "eu-horizon-europe-security-research-funding-2026",
+          "category": "technology",
+          "title": "欧盟投入逾1.56亿欧元资助45项安全研究项目，覆盖深度伪造取证与水下基础设施防护",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://home-affairs.ec.europa.eu/news/over-eur-156-million-eu-funding-innovative-solutions-strengthen-european-security-2026-12-18_en"
+          ]
+        },
+        {
+          "slug": "who-integrated-respiratory-virus-guidance-2026",
+          "translationKey": "who-integrated-respiratory-virus-guidance-2026",
+          "category": "innovation",
+          "title": "世卫组织推出首份全球综合指南，协同防控流感、新冠与呼吸道合胞病毒",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.who.int/news-room/feature-stories/detail/new-who-guidance-to-support-integrated-prevention-and-control-of-respiratory-viruses"
+          ]
+        },
+        {
+          "slug": "bls-us-real-average-hourly-earnings-november-2026",
+          "translationKey": "bls-us-real-average-hourly-earnings-november-2026",
+          "category": "business",
+          "title": "美国劳工统计局：2026年11月美国实际平均时薪同比下降0.7%，实际周薪降0.4%",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.bls.gov/opub/ted/2026/real-average-hourly-earnings-decreased-0-7-percent-from-november-2025-to-november-2026.htm"
+          ]
+        },
+        {
+          "slug": "ilo-migrant-workers-social-protection-progress-2026",
+          "translationKey": "ilo-migrant-workers-social-protection-progress-2026",
+          "category": "work-life",
+          "title": "国际移民日：国际劳工组织汇总2026年多国推进移徙工人社会保障进展",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026",
+            "https://www.ilo.org/rights-and-permissions"
+          ]
+        },
+        {
+          "slug": "eu-opens-final-accession-clusters-ukraine-moldova-2026",
+          "translationKey": "eu-opens-final-accession-clusters-ukraine-moldova-2026",
+          "category": "current-affairs",
+          "title": "欧盟分别与乌克兰和摩尔多瓦开启最后两个入盟谈判章簇，全部六大章簇已开放",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+          ]
+        },
+        {
+          "slug": "iea-cop28-tripling-renewable-capacity-2026-update",
+          "translationKey": "iea-cop28-tripling-renewable-capacity-2026-update",
+          "category": "energy",
+          "title": "国际能源署：2030年全球可再生能源装机预计近9,700吉瓦，三倍承诺或延至2032年达成",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update",
+            "https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update/key-points"
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-20",
+      "publishedAt": "2026-12-20T05:00:00.000Z",
+      "status": "published",
+      "sourceCount": 6,
+      "articleCount": 30,
+      "mediaSummary": {
+        "officialPhotos": 2,
+        "editorialIllustrations": 4
+      },
+      "articles": [
+        {
+          "slug": "nist-deepfake-forensic-evaluation-framework-2026",
+          "translationKey": "nist-deepfake-forensic-evaluation-framework-2026",
+          "category": "technology",
+          "title": "NIST 启动取证领域深度伪造检测评估项目并向业界征集信息",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence"
+          ]
+        },
+        {
+          "slug": "who-nipah-virus-telangana-india-outbreak-2026",
+          "translationKey": "who-nipah-virus-telangana-india-outbreak-2026",
+          "category": "innovation",
+          "title": "世卫组织通报印度特伦甘纳邦首次出现尼帕病毒疫情并评估全球风险较低",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634"
+          ]
+        },
+        {
+          "slug": "bis-bank-of-france-monetary-policy-ai-supply-shocks-2026",
+          "translationKey": "bis-bank-of-france-monetary-policy-ai-supply-shocks-2026",
+          "category": "business",
+          "title": "法兰西银行行长在BIS刊发演讲：剖析AI与供给冲击下的货币政策权衡",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks"
+          ]
+        },
+        {
+          "slug": "ilo-myanmar-migrant-workers-rights-protection-2026",
+          "translationKey": "ilo-myanmar-migrant-workers-rights-protection-2026",
+          "category": "work-life",
+          "title": "国际劳工组织在国际移民日呼吁加强缅甸外籍劳工权益保障",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/ilo-calls-stronger-protection-myanmar-migrant-workers%E2%80%99-rights-international",
+            "https://www.ilo.org/rights-and-permissions"
+          ]
+        },
+        {
+          "slug": "un-dppa-week-peacebuilding-diplomacy-december-2026",
+          "translationKey": "un-dppa-week-peacebuilding-diplomacy-december-2026",
+          "category": "current-affairs",
+          "title": "联合国政治与建设和平事务部一周综述：密集推进中东、非洲与欧洲外交斡旋",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://dppa.un.org/en/news/this-week-in-dppa-12-18-december-2026",
+            "https://www.un.org/en/about-us/terms-of-use"
+          ]
+        },
+        {
+          "slug": "ofgem-uk-electricity-grid-connection-delays-inquiry-2026",
+          "translationKey": "ofgem-uk-electricity-grid-connection-delays-inquiry-2026",
+          "category": "energy",
+          "title": "英国能源监管局启动电网并网延误紧急调查并明确阶段性问责范围",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ofgem.gov.uk/transparency-document/electricity-grid-connection-delays-inquiry-terms-reference"
+          ]
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-21",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "status": "published",
+      "sourceCount": 6,
+      "articleCount": 30,
+      "mediaSummary": {
+        "officialPhotos": 2,
+        "editorialIllustrations": 4
+      },
+      "articles": [
+        {
+          "slug": "unesco-lg-ai-ethics-workshops-london-ljubljana-2026",
+          "translationKey": "unesco-lg-ai-ethics-workshops-london-ljubljana-2026",
+          "category": "technology",
+          "title": "联合国教科文组织与LG AI研究院在伦敦和卢布尔雅那推动AI伦理落地实践",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.unesco.org/en/articles/principles-practice-putting-ai-ethics-work-london-and-ljubljana"
+          ]
+        },
+        {
+          "slug": "who-mers-cov-urumqi-china-outbreak-assessment-2026",
+          "translationKey": "who-mers-cov-urumqi-china-outbreak-assessment-2026",
+          "category": "innovation",
+          "title": "世卫组织通报中国乌鲁木齐三例中东呼吸综合征确诊病例并呼吁强化“同一健康”监测",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON638"
+          ]
+        },
+        {
+          "slug": "imf-honduras-2026-article-iv-final-eff-ecf-review-2026",
+          "translationKey": "imf-honduras-2026-article-iv-final-eff-ecf-review-2026",
+          "category": "business",
+          "title": "IMF执董会完成洪都拉斯贷款最终审查并批准拨付约1.2亿美元",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.imf.org/en/news/articles/2026/12/18/pr26421-honduras-imf-board-concludes-2026-aiv-and-completes-6th-review-eff-and-ecf-arrangements"
+          ]
+        },
+        {
+          "slug": "ilo-western-balkans-work-wise-youth-rights-2026",
+          "translationKey": "ilo-western-balkans-work-wise-youth-rights-2026",
+          "category": "work-life",
+          "title": "国际劳工组织在西巴尔干地区推广青年劳动权益培训以支撑“青年保障”计划",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/equipping-young-people-western-balkans-understand-and-exercise-their-rights",
+            "https://www.ilo.org/rights-and-permissions"
+          ]
+        },
+        {
+          "slug": "un-who-drc-ebola-humanitarian-truce-appeal-2026",
+          "translationKey": "un-who-drc-ebola-humanitarian-truce-appeal-2026",
+          "category": "current-affairs",
+          "title": "世卫总干事警告刚果（金）武装冲突阻碍埃博拉防控并呼吁停火六个月",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://news.un.org/en/story/2026/12/1169037",
+            "https://www.un.org/en/about-us/terms-of-use"
+          ]
+        },
+        {
+          "slug": "us-doe-minnesota-sherco-grid-reliability-order-2026",
+          "translationKey": "us-doe-minnesota-sherco-grid-reliability-order-2026",
+          "category": "energy",
+          "title": "美国能源部发布应急令保留明尼苏达州燃煤机组运行以保障冬季电网可靠度",
+          "status": "published",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.energy.gov/articles/energy-department-keeps-minnesota-coal-plant-online-prevent-blackouts"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
@@ -12075,7 +12426,7 @@
       "note": "Clarified Audi factory-plan headlines and Kimi K3.1 Pro cybersecurity-benchmark limits across five languages. Only these ten metadata-revised editions receive updatedAt. The other fifteen editions only receive the verified publication timestamp, which is not a substantive content revision. Slugs, article bodies, source links and media remain unchanged."
     }
   ],
-  "lastUpdated": "2026-12-08T04:30:00Z",
-  "latestIssue": "2026-12-08",
-  "updatedAt": "2026-12-17T06:12:28.396Z"
+  "lastUpdated": "2026-12-21T06:55:00.000Z",
+  "latestIssue": "2026-12-21",
+  "updatedAt": "2026-12-21T06:55:00.000Z"
 }

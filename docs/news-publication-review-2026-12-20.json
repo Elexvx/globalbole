@@ -1,0 +1,59 @@
+{
+  "issue": "2026-12-20",
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "nist-deepfake-forensic-evaluation-framework-2026",
+      "category": "technology",
+      "sourceURL": "https://www.nist.gov/news-events/news/2026/12/nist-initiates-effort-help-distinguish-deepfakes-real-evidence",
+      "mediaKind": "ai"
+    },
+    {
+      "slug": "who-nipah-virus-telangana-india-outbreak-2026",
+      "category": "innovation",
+      "sourceURL": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+      "mediaKind": "ai"
+    },
+    {
+      "slug": "bis-bank-of-france-monetary-policy-ai-supply-shocks-2026",
+      "category": "business",
+      "sourceURL": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
+      "mediaKind": "ai"
+    },
+    {
+      "slug": "ilo-myanmar-migrant-workers-rights-protection-2026",
+      "category": "work-life",
+      "sourceURL": "https://www.ilo.org/resource/news/ilo-calls-stronger-protection-myanmar-migrant-workers%E2%80%99-rights-international",
+      "mediaKind": "photo"
+    },
+    {
+      "slug": "un-dppa-week-peacebuilding-diplomacy-december-2026",
+      "category": "current-affairs",
+      "sourceURL": "https://dppa.un.org/en/news/this-week-in-dppa-12-18-december-2026",
+      "mediaKind": "photo"
+    },
+    {
+      "slug": "ofgem-uk-electricity-grid-connection-delays-inquiry-2026",
+      "category": "energy",
+      "sourceURL": "https://www.ofgem.gov.uk/transparency-document/electricity-grid-connection-delays-inquiry-terms-reference",
+      "mediaKind": "ai"
+    }
+  ],
+  "deferred": [
+    {
+      "title": "Federal Power Act Section 202(c): Culley Order No. 202-26-57",
+      "publisher": "U.S. Department of Energy",
+      "date": "2026-12-18",
+      "sourceURL": "https://www.energy.gov/ceser/federal-power-act-section-202c-culley-order-no-202-26-57",
+      "reason": "Narrow single-plant emergency dispatch order in Indiana; prioritized Ofgem system-wide UK grid connection inquiry for the energy slot."
+    },
+    {
+      "title": "World Arabic Language Day 2026",
+      "publisher": "UNESCO",
+      "date": "2026-12-18",
+      "sourceURL": "https://www.unesco.org/en/articles/world-arabic-language-day-2026",
+      "reason": "Annual commemorative symposium without new multilateral policy mechanism; prioritized UN DPPA weekly diplomatic roundup for current-affairs."
+    }
+  ]
+}

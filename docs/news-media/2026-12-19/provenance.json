@@ -1,0 +1,251 @@
+{
+  "issue": "2026-12-19",
+  "generatedAt": "2026-12-19T04:12:00.000Z",
+  "policy": "Primary-source news photo directly adopted and EXIF/IPTC/XMP-stripped for work-life (ILO International Migrants Day, 1920x1080 JPEG); canonical Rule 5 editorial still-life illustrations (16:9) prepared for the 5 remaining logo/graphic-card/paid-stock releases.",
+  "assets": [
+    {
+      "slug": "eu-horizon-europe-security-research-funding-2026",
+      "category": "technology",
+      "fileName": "eu-horizon-europe-security-research-funding-2026-editorial.webp",
+      "filename": "eu-horizon-europe-security-research-funding-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-19/eu-horizon-europe-security-research-funding-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-19/eu-horizon-europe-security-research-funding-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 90354,
+      "byteSize": 90354,
+      "sha256": "133a36f9d230699e10bf5b1c53f290a3f4a43ce6edf3058a32d6ec4bf7fb8178",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟“地平线欧洲”向45个安全研究项目投入逾1.56亿欧元的主题，并非科研现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟“地平线欧洲”向45个安全研究项目投入逾1.56亿欧元的主题，并非科研现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟「展望歐洲」向45個安全研究計畫投入逾1.56億歐元的主題，並非科研現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating over €156 million in EU Horizon Europe security research funding across 45 projects, not an on-site photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий финансирование 45 проектов ЕС в сфере безопасности на сумму свыше €156 млн, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant plus de 156 millions d’euros de financements européens Horizon Europe pour 45 projets de sécurité, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征欧洲安全科技创新、关键基础设施韧性与跨境协作的简约社论概念静物插画",
+        "zh-TW": "象徵歐洲安全科技創新、關鍵基礎設施韌性與跨境協作的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life representing European civil security research and infrastructure resilience",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая европейские исследования в области безопасности и устойчивости инфраструктуры",
+        "fr": "Illustration éditoriale minimaliste évoquant la recherche européenne en sécurité et la résilience des infrastructures critiques"
+      },
+      "sourceAuditUrls": [
+        "https://home-affairs.ec.europa.eu/news/over-eur-156-million-eu-funding-innovative-solutions-strengthen-european-security-2026-12-18_en"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing EUR 156 million in EU Horizon Europe security research funding across 45 projects including deepfake forensics, underwater infrastructure protection, and border AI.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed only a graphic collage card on the cited official page."
+    },
+    {
+      "slug": "who-integrated-respiratory-virus-guidance-2026",
+      "category": "innovation",
+      "fileName": "who-integrated-respiratory-virus-guidance-2026-editorial.webp",
+      "filename": "who-integrated-respiratory-virus-guidance-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-19/who-integrated-respiratory-virus-guidance-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-19/who-integrated-respiratory-virus-guidance-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 81018,
+      "byteSize": 81018,
+      "sha256": "d0e9b7316f83d64940a0e807dc811442d8d64935396169b4e8ef8ac56eb63391",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明世卫组织推出首份流感、新冠与呼吸道合胞病毒综合防控全球指南的主题，并非临床现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明世卫组织推出首份流感、新冠与呼吸道合胞病毒综合防控全球指南的主题，并非临床现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明世衛組織推出首份流感、新冠與呼吸道融合病毒綜合防控全球指南的主題，並非臨床現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating WHO's first global guidance integrating influenza, COVID-19, and RSV prevention, not an on-site clinical photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий первое глобальное руководство ВОЗ по комплексной профилактике респираторных вирусов, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant le premier guide mondial intégré de l’OMS contre les virus respiratoires, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征流感、新冠与呼吸道合胞病毒综合预防及公共卫生协作的简约社论概念静物插画",
+        "zh-TW": "象徵流感、新冠與呼吸道融合病毒綜合預防及公共衛生協作的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life representing integrated prevention of seasonal respiratory viruses",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая комплексную профилактику сезонных респираторных вирусов",
+        "fr": "Illustration éditoriale minimaliste évoquant la prévention intégrée des virus respiratoires saisonniers"
+      },
+      "sourceAuditUrls": [
+        "https://www.who.int/news-room/feature-stories/detail/new-who-guidance-to-support-integrated-prevention-and-control-of-respiratory-viruses"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing WHO's first global integrated prevention and control guidance for seasonal influenza, COVID-19, and RSV, ahead of 2027 country pilots.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed only the WHO logo on the cited feature page."
+    },
+    {
+      "slug": "bls-us-real-average-hourly-earnings-november-2026",
+      "category": "business",
+      "fileName": "bls-us-real-average-hourly-earnings-november-2026-editorial.webp",
+      "filename": "bls-us-real-average-hourly-earnings-november-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-19/bls-us-real-average-hourly-earnings-november-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-19/bls-us-real-average-hourly-earnings-november-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 95368,
+      "byteSize": 95368,
+      "sha256": "236b7951feaf6f821b32f9344cca2d8073e762b72075423457493472da53bf3a",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明2026年11月美国私营部门实际平均时薪与周薪同比回落的统计主题，并非职场现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明2026年11月美国私营部门实际平均时薪与周薪同比回落的统计主题，并非职场现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明2026年11月美國私營部門實質平均時薪與週薪年減的統計主題，並非職場現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating November 2026 U.S. real average hourly and weekly earnings data from the BLS, not an on-site workplace photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий данные BLS о снижении реальной почасовой и недельной оплаты труда в США в ноябре 2026 года, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant les chiffres du BLS sur le recul des salaires réels américains en novembre 2026, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征通胀调整后实际工资购买力变化的简约社论概念静物插画",
+        "zh-TW": "象徵通膨調整後實質薪資購買力變化的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life representing inflation-adjusted real wage purchasing power",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая динамику реальной покупательной способности заработной платы",
+        "fr": "Illustration éditoriale minimaliste évoquant l’évolution du pouvoir d’achat des salaires réels"
+      },
+      "sourceAuditUrls": [
+        "https://www.bls.gov/opub/ted/2026/real-average-hourly-earnings-decreased-0-7-percent-from-november-2025-to-november-2026.htm"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing U.S. Bureau of Labor Statistics November 2026 real average hourly earnings falling 0.7 percent year on year and real weekly earnings falling 0.4 percent.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed only the BLS emblem on the cited official page."
+    },
+    {
+      "slug": "ilo-migrant-workers-social-protection-progress-2026",
+      "category": "work-life",
+      "fileName": "ilo-migrant-workers-social-protection-progress-2026.jpg",
+      "filename": "ilo-migrant-workers-social-protection-progress-2026.jpg",
+      "localPath": "/news-media/2026-12-19/ilo-migrant-workers-social-protection-progress-2026.jpg",
+      "publicPath": "/news-media/2026-12-19/ilo-migrant-workers-social-protection-progress-2026.jpg",
+      "format": "jpeg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 254008,
+      "byteSize": 254008,
+      "sha256": "d9d88cfb9ea3449b861cd0dc61d3f9a64414930b15674152740c41c807921498",
+      "pixelsInspected": true,
+      "kind": "official_editorial_photo",
+      "aiGenerated": false,
+      "metadataStripped": true,
+      "disclosureRequired": false,
+      "caption": "国际劳工组织国际移民日专题配图（摄影：© Wael Liddawi/ILO），依据 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 条款使用，原图载于 [ILO News](https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026)。",
+      "captions": {
+        "zh-CN": "国际劳工组织国际移民日专题配图（摄影：© Wael Liddawi/ILO），依据 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 条款使用，原图载于 [ILO News](https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026)。",
+        "zh-TW": "國際勞工組織國際移民日專題配圖（攝影：© Wael Liddawi/ILO），依據 [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions) 條款使用，原圖載於 [ILO News](https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026)。",
+        "en": "International Migrants Day photograph (Credit: © Wael Liddawi/ILO), used under [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), sourced from [ILO News](https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026).",
+        "ru": "Фотография МОТ ко Дню мигранта (фото: © Wael Liddawi/ILO), условия использования: [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), источник: [ILO News](https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026).",
+        "fr": "Photographie de l’OIT pour la Journée internationale des migrants (crédit : © Wael Liddawi/ILO), utilisée conformément aux [ILO Rights and Permissions](https://www.ilo.org/rights-and-permissions), source : [ILO News](https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026)."
+      },
+      "coverAlt": {
+        "zh-CN": "一名女性移徙工人在物流园区户外微笑站立的国际劳工组织官方照片",
+        "zh-TW": "一名女性移徙工人在物流園區戶外微笑站立的國際勞工組織官方照片",
+        "en": "Woman standing outdoors smiling in front of freight trucks in an International Labour Organization photograph",
+        "ru": "Улыбающаяся женщина на фоне грузовых автомобилей на официальной фотографии МОТ",
+        "fr": "Femme souriant à l’extérieur devant des camions de fret sur une photographie officielle de l’OIT"
+      },
+      "sourceAuditUrls": [
+        "https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026",
+        "https://www.ilo.org/rights-and-permissions"
+      ],
+      "sourceURL": "https://www.ilo.org/resource/news/advancing-social-protection-migrant-workers-ilo-highlights-progress-2026",
+      "rightsEvidenceURL": "https://www.ilo.org/rights-and-permissions",
+      "license": "International Labour Organization Rights and Permissions (© Wael Liddawi/ILO)",
+      "licenseURL": "https://www.ilo.org/rights-and-permissions"
+    },
+    {
+      "slug": "eu-opens-final-accession-clusters-ukraine-moldova-2026",
+      "category": "current-affairs",
+      "fileName": "eu-opens-final-accession-clusters-ukraine-moldova-2026-editorial.webp",
+      "filename": "eu-opens-final-accession-clusters-ukraine-moldova-2026-editorial.webp",
+      "localPath": "/news-media/2026-12-19/eu-opens-final-accession-clusters-ukraine-moldova-2026-editorial.webp",
+      "publicPath": "/news-media/2026-12-19/eu-opens-final-accession-clusters-ukraine-moldova-2026-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 77138,
+      "byteSize": 77138,
+      "sha256": "c9d7586e7d04e98f7ec3aae2859beca82b9f736897bf2c87b54c6e085eb63161",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明欧盟与乌克兰及摩尔多瓦开启最后两个入盟谈判章簇的主题，并非外交会议现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明欧盟与乌克兰及摩尔多瓦开启最后两个入盟谈判章簇的主题，并非外交会议现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明歐盟與烏克蘭及摩爾多瓦開啟最後兩個入盟談判章簇的主題，並非外交會議現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating the EU opening the final two accession clusters with Ukraine and Moldova, not an on-site diplomatic photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий открытие двух последних переговорных кластеров ЕС с Украиной и Молдовой, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant l’ouverture des deux derniers groupes de chapitres d’adhésion avec l’Ukraine et la Moldavie, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征欧盟扩盟进程六个主题章簇全部开启的简约社论概念静物插画",
+        "zh-TW": "象徵歐盟擴盟進程六個主題章簇全部開啟的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life symbolizing the completion of all six EU accession cluster openings",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая открытие всех шести переговорных кластеров расширения ЕС",
+        "fr": "Illustration éditoriale minimaliste évoquant l’ouverture des six groupes de chapitres d’élargissement de l’UE"
+      },
+      "sourceAuditUrls": [
+        "https://www.consilium.europa.eu/en/press/news/20261218-moldova-and-ukraine-accession-conferences/"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing the EU opening the final two accession negotiation clusters (4 and 5) with Ukraine and Moldova on 18 December 2026, completing all six thematic clusters.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed only graphic flag cards on the cited official page."
+    },
+    {
+      "slug": "iea-cop28-tripling-renewable-capacity-2026-update",
+      "category": "energy",
+      "fileName": "iea-cop28-tripling-renewable-capacity-2026-update-editorial.webp",
+      "filename": "iea-cop28-tripling-renewable-capacity-2026-update-editorial.webp",
+      "localPath": "/news-media/2026-12-19/iea-cop28-tripling-renewable-capacity-2026-update-editorial.webp",
+      "publicPath": "/news-media/2026-12-19/iea-cop28-tripling-renewable-capacity-2026-update-editorial.webp",
+      "format": "webp",
+      "width": 1376,
+      "height": 768,
+      "bytes": 72862,
+      "byteSize": 72862,
+      "sha256": "315e832d2c49b829edf425be25d4205101e853b4a92845033b792db3315a001c",
+      "pixelsInspected": true,
+      "kind": "ai_generated_editorial_illustration",
+      "aiGenerated": true,
+      "metadataStripped": true,
+      "disclosureRequired": true,
+      "caption": "AI生成概念示意图：用于说明国际能源署关于COP28全球可再生能源装机三倍承诺最新追踪结果的主题，并非光伏或风电现场照片。",
+      "captions": {
+        "zh-CN": "AI生成概念示意图：用于说明国际能源署关于COP28全球可再生能源装机三倍承诺最新追踪结果的主题，并非光伏或风电现场照片。",
+        "zh-TW": "AI生成概念示意圖：用於說明國際能源總署關於COP28全球再生能源裝置三倍承諾最新追蹤結果的主題，並非光電或風電現場照片。",
+        "en": "AI-generated editorial illustration: Conceptual visual illustrating the IEA's 2026 update tracking global progress toward the COP28 renewable capacity tripling pledge, not an on-site energy photograph.",
+        "ru": "Иллюстрация, созданная ИИ: концептуальный образ, поясняющий отчет МЭА 2026 года о ходе выполнения обязательства COP28 по ВИЭ, не является репортажной фотографией.",
+        "fr": "Illustration conceptuelle générée par l'IA : visuel éditorial illustrant la mise à jour 2026 de l’AIE sur l’engagement de triplement des renouvelables de la COP28, et non une photographie sur site."
+      },
+      "coverAlt": {
+        "zh-CN": "象征全球可再生能源装机规模迈向三倍目标的简约社论概念静物插画",
+        "zh-TW": "象徵全球再生能源裝置規模邁向三倍目標的簡約社論概念靜物插畫",
+        "en": "Minimalist editorial conceptual still life representing the global pledge to triple renewable energy capacity by 2030",
+        "ru": "Минималистичная редакционная иллюстрация, символизирующая глобальную цель утроения мощностей возобновляемой энергетики к 2030 году",
+        "fr": "Illustration éditoriale minimaliste évoquant l’engagement mondial de tripler les capacités renouvelables d’ici 2030"
+      },
+      "sourceAuditUrls": [
+        "https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update",
+        "https://www.iea.org/reports/cop28-tripling-renewable-capacity-pledge-2026-update/key-points"
+      ],
+      "generationTool": "OpenAI image_gen",
+      "prompt": "Editorial conceptual still life symbolizing the IEA COP28 Tripling Renewable Capacity Pledge 2026 Update, showing global 2030 renewable capacity projections of nearly 9,700 GW versus national ambitions of 8,300 GW.",
+      "rightsBasis": "Original AI-generated editorial conceptual illustration produced exclusively for Globalbole after primary-source photo audit confirmed only commercial stock imagery (Getty/Shutterstock) on the cited IEA page."
+    }
+  ],
+  "retiredAssets": []
+}
