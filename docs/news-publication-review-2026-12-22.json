@@ -1,0 +1,62 @@
+{
+  "issue": "2026-12-22",
+  "reviewedAt": "2026-12-22T04:35:00Z",
+  "published": [
+    {
+      "category": "technology",
+      "slug": "eib-westconnect-300m-fibre-network-germany-2026",
+      "title": "EIB Provides €300 Million Loan to Expand Westconnect Fibre-Optic Network in Western Germany",
+      "primarySource": "https://www.eib.org/en/press/all/2026-530-european-investment-bank-provides-eur300-million-to-finance-westconnect-s-fibre-optic-network-expansion",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "category": "innovation",
+      "slug": "who-quadripartite-dual-use-research-foresight-2026",
+      "title": "WHO and Quadripartite Partners Launch 2040 Foresight Report on Dual-Use Life Sciences Research",
+      "primarySource": "https://www.who.int/news/item/21-12-2026-new-foresight-report-explores-future-of-dual-use-research",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "category": "business",
+      "slug": "eib-jice-circular-economy-financing-19-5-billion-2026",
+      "title": "European Promotional Banks Surpass Circular Economy Financing Target With €19.5 Billion, Extend Pact to 2030",
+      "primarySource": "https://www.eib.org/en/press/all/2026-510-european-promotional-institutions-exceed-circular-economy-financing-target-with-eur19-5-billion",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "category": "work-life",
+      "slug": "ilo-japan-ethiopia-climate-resilient-industries-2026",
+      "title": "ILO Taps Japanese Industrial Expertise to Strengthen Workplace Safety and Climate Resilience in Ethiopia",
+      "primarySource": "https://www.ilo.org/resource/news/ilo-taps-japanese-expertise-build-climate-resilient-industries-ethiopia",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "category": "current-affairs",
+      "slug": "un-ocha-ukraine-sudan-civilian-protection-briefing-2026",
+      "title": "UN Humanitarian Briefing Warns of Winter Attacks on Zaporizhzhia and Escalating Drone Toll in Darfur",
+      "primarySource": "https://news.un.org/en/story/2026/12/1169043",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "category": "energy",
+      "slug": "eib-lithuania-jonava-hybrid-wind-solar-2026",
+      "title": "EIB Commits €95 Million to Lithuania's 472 MW Jonava Hybrid Wind-Solar Project With Planned Storage",
+      "primarySource": "https://www.eib.org/en/press/all/2026-508-eib-backs-one-of-the-largest-renewable-energy-project-in-lithuania",
+      "mediaKind": "official_editorial_photo"
+    }
+  ],
+  "deferred": [
+    {
+      "category": "current-affairs",
+      "title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
+      "sourceURL": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
+      "reason": "Deferred in favour of UN News / OCHA humanitarian and Security Council briefing on Zaporizhzhia and Darfur, which carries immediate civilian-protection urgency and an official UNOCHA news photograph; tracked for follow-up upon EU-US consultation developments."
+    },
+    {
+      "category": "business",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "sourceURL": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "reason": "Deferred in favour of the European promotional institutions €19.5 billion circular economy financing milestone aligned with the EU Circular Economy Act and supported by primary-source editorial photography; tracked for follow-up as national authorities implement the updated Eurosystem buffer guidance."
+    }
+  ]
+}

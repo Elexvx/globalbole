@@ -12335,6 +12335,126 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-22",
+      "publishedAt": "2026-12-22T04:35:00Z",
+      "articles": [
+        {
+          "slug": "eib-westconnect-300m-fibre-network-germany-2026",
+          "translationKey": "eib-westconnect-300m-fibre-network-germany-2026",
+          "category": "technology",
+          "status": "published",
+          "title": "EIB Provides €300 Million Loan to Expand Westconnect Fibre-Optic Network in Western Germany",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.eib.org/en/press/all/2026-530-european-investment-bank-provides-eur300-million-to-finance-westconnect-s-fibre-optic-network-expansion"
+          ],
+          "cover": "/news-media/2026-12-22/eib-westconnect-300m-fibre-network-germany-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "who-quadripartite-dual-use-research-foresight-2026",
+          "translationKey": "who-quadripartite-dual-use-research-foresight-2026",
+          "category": "innovation",
+          "status": "published",
+          "title": "WHO and Quadripartite Partners Launch 2040 Foresight Report on Dual-Use Life Sciences Research",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.who.int/news/item/21-12-2026-new-foresight-report-explores-future-of-dual-use-research"
+          ],
+          "cover": "/news-media/2026-12-22/who-quadripartite-dual-use-research-foresight-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "eib-jice-circular-economy-financing-19-5-billion-2026",
+          "translationKey": "eib-jice-circular-economy-financing-19-5-billion-2026",
+          "category": "business",
+          "status": "published",
+          "title": "European Promotional Banks Surpass Circular Economy Financing Target With €19.5 Billion, Extend Pact to 2030",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.eib.org/en/press/all/2026-510-european-promotional-institutions-exceed-circular-economy-financing-target-with-eur19-5-billion"
+          ],
+          "cover": "/news-media/2026-12-22/eib-jice-circular-economy-financing-19-5-billion-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "ilo-japan-ethiopia-climate-resilient-industries-2026",
+          "translationKey": "ilo-japan-ethiopia-climate-resilient-industries-2026",
+          "category": "work-life",
+          "status": "published",
+          "title": "ILO Taps Japanese Industrial Expertise to Strengthen Workplace Safety and Climate Resilience in Ethiopia",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/ilo-taps-japanese-expertise-build-climate-resilient-industries-ethiopia"
+          ],
+          "cover": "/news-media/2026-12-22/ilo-japan-ethiopia-climate-resilient-industries-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "un-ocha-ukraine-sudan-civilian-protection-briefing-2026",
+          "translationKey": "un-ocha-ukraine-sudan-civilian-protection-briefing-2026",
+          "category": "current-affairs",
+          "status": "published",
+          "title": "UN Humanitarian Briefing Warns of Winter Attacks on Zaporizhzhia and Escalating Drone Toll in Darfur",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://news.un.org/en/story/2026/12/1169043"
+          ],
+          "cover": "/news-media/2026-12-22/un-ocha-ukraine-sudan-civilian-protection-briefing-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "eib-lithuania-jonava-hybrid-wind-solar-2026",
+          "translationKey": "eib-lithuania-jonava-hybrid-wind-solar-2026",
+          "category": "energy",
+          "status": "published",
+          "title": "EIB Commits €95 Million to Lithuania's 472 MW Jonava Hybrid Wind-Solar Project With Planned Storage",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.eib.org/en/press/all/2026-508-eib-backs-one-of-the-largest-renewable-energy-project-in-lithuania"
+          ],
+          "cover": "/news-media/2026-12-22/eib-lithuania-jonava-hybrid-wind-solar-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        }
+      ]
     }
   ],
   "revisions": [
@@ -12427,6 +12547,6 @@
     }
   ],
   "lastUpdated": "2026-12-21T06:55:00.000Z",
-  "latestIssue": "2026-12-21",
+  "latestIssue": "2026-12-22",
   "updatedAt": "2026-12-21T06:55:00.000Z"
 }
