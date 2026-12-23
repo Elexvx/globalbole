@@ -1,0 +1,67 @@
+{
+  "issue": "2026-12-23",
+  "reviewedAt": "2026-12-23T04:30:00Z",
+  "screenedCount": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "eib-tim-500m-5g-cloud-data-center-italy-2026",
+      "category": "technology",
+      "title": "欧洲投资银行与意大利电信签署5亿欧元融资协议，扩建5G与都灵米兰数据中心",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-526-eib-and-tim-announce-eur500-million-in-financing-to-expand-5g-cloud-and-data-center-infrastructure-in-italy",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-cemvision-40m-low-carbon-cement-latvia-2026",
+      "category": "innovation",
+      "title": "欧洲投资银行提供4000万欧元风险债，支持瑞典Cemvision在拉脱维亚建商业化低碳水泥厂",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-527-european-low-carbon-cement-production-to-expand-with-eib-financing-of-eur40-million-for-swedish-cleantech-cemvision",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "who-tokyo-uhc-health-financing-forum-2026",
+      "category": "business",
+      "title": "世卫与世行在东京推进全民健康覆盖财政改革：高低收入国家人均公卫支出差距超300倍",
+      "sourceURL": "https://www.who.int/news/item/18-12-2026-tokyo-forum-advances-country-led-reforms-towards-universal-health-coverage",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "ilo-india-yatra-migrant-workers-rights-2026",
+      "category": "work-life",
+      "title": "国际劳工组织在新德里举办Yatra 2026倡议，推动移徙工人公平招聘与跨区域技能互认",
+      "sourceURL": "https://www.ilo.org/resource/news/ilo-highlights-migrant-workers%E2%80%99-voices-and-rights-international-migrants",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "un-ukraine-children-underground-schools-fifth-winter-2026",
+      "category": "current-affairs",
+      "title": "联合国儿童基金会警示乌克兰数十万儿童转入地下求学，今年前11个月儿童伤亡同比激增79%",
+      "sourceURL": "https://news.un.org/en/story/2026/12/1169054",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-ellevio-195m-stockholm-electricity-grid-upgrade-2026",
+      "category": "energy",
+      "title": "欧洲投资银行向瑞典电网商Ellevio提供1.95亿欧元贷款，扩容斯德哥尔摩核心变电站550兆瓦",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-524-stockholm-to-get-energy-upgrade-with-eib-loan-of-eur195-million-to-swedish-electricity-network-operator-ellevio",
+      "mediaKind": "official_editorial_photo"
+    }
+  ],
+  "deferred": [
+    {
+      "category": "business",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "sourceURL": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "publishedDate": "2026-12-21",
+      "reason": "Periodic framework strategy update without an immediate rate or countercyclical capital buffer change; deferred in favour of WHO/World Bank/Japan Tokyo UHC Forum public-health fiscal dataset (300:1 spending gap) with an official photo."
+    },
+    {
+      "category": "current-affairs",
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid",
+      "sourceURL": "https://news.un.org/en/story/2026/12/1169046",
+      "publishedDate": "2026-12-22",
+      "reason": "Deferred to avoid overlapping humanitarian-appeal framing on the current-affairs desk while prioritising UNICEF/UN News's dedicated 22 December deep-dive on Ukraine's underground schooling infrastructure and 11-month child casualty data."
+    }
+  ]
+}

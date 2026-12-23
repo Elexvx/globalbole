@@ -12455,6 +12455,126 @@
           "mediaKind": "official_editorial_photo"
         }
       ]
+    },
+    {
+      "issue": "2026-12-23",
+      "publishedAt": "2026-12-23T04:30:00Z",
+      "articles": [
+        {
+          "slug": "eib-tim-500m-5g-cloud-data-center-italy-2026",
+          "translationKey": "eib-tim-500m-5g-cloud-data-center-italy-2026",
+          "category": "technology",
+          "status": "published",
+          "title": "欧洲投资银行与意大利电信签署5亿欧元融资协议，扩建5G与都灵米兰数据中心",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.eib.org/en/press/all/2026-526-eib-and-tim-announce-eur500-million-in-financing-to-expand-5g-cloud-and-data-center-infrastructure-in-italy"
+          ],
+          "cover": "/news-media/2026-12-23/eib-tim-500m-5g-cloud-data-center-italy-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "eib-cemvision-40m-low-carbon-cement-latvia-2026",
+          "translationKey": "eib-cemvision-40m-low-carbon-cement-latvia-2026",
+          "category": "innovation",
+          "status": "published",
+          "title": "欧洲投资银行提供4000万欧元风险债，支持瑞典Cemvision在拉脱维亚建商业化低碳水泥厂",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.eib.org/en/press/all/2026-527-european-low-carbon-cement-production-to-expand-with-eib-financing-of-eur40-million-for-swedish-cleantech-cemvision"
+          ],
+          "cover": "/news-media/2026-12-23/eib-cemvision-40m-low-carbon-cement-latvia-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "who-tokyo-uhc-health-financing-forum-2026",
+          "translationKey": "who-tokyo-uhc-health-financing-forum-2026",
+          "category": "business",
+          "status": "published",
+          "title": "世卫与世行在东京推进全民健康覆盖财政改革：高低收入国家人均公卫支出差距超300倍",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.who.int/news/item/18-12-2026-tokyo-forum-advances-country-led-reforms-towards-universal-health-coverage"
+          ],
+          "cover": "/news-media/2026-12-23/who-tokyo-uhc-health-financing-forum-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "ilo-india-yatra-migrant-workers-rights-2026",
+          "translationKey": "ilo-india-yatra-migrant-workers-rights-2026",
+          "category": "work-life",
+          "status": "published",
+          "title": "国际劳工组织在新德里举办Yatra 2026倡议，推动移徙工人公平招聘与跨区域技能互认",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.ilo.org/resource/news/ilo-highlights-migrant-workers%E2%80%99-voices-and-rights-international-migrants"
+          ],
+          "cover": "/news-media/2026-12-23/ilo-india-yatra-migrant-workers-rights-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "un-ukraine-children-underground-schools-fifth-winter-2026",
+          "translationKey": "un-ukraine-children-underground-schools-fifth-winter-2026",
+          "category": "current-affairs",
+          "status": "published",
+          "title": "联合国儿童基金会警示乌克兰数十万儿童转入地下求学，今年前11个月儿童伤亡同比激增79%",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://news.un.org/en/story/2026/12/1169054"
+          ],
+          "cover": "/news-media/2026-12-23/un-ukraine-children-underground-schools-fifth-winter-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        },
+        {
+          "slug": "eib-ellevio-195m-stockholm-electricity-grid-upgrade-2026",
+          "translationKey": "eib-ellevio-195m-stockholm-electricity-grid-upgrade-2026",
+          "category": "energy",
+          "status": "published",
+          "title": "欧洲投资银行向瑞典电网商Ellevio提供1.95亿欧元贷款，扩容斯德哥尔摩核心变电站550兆瓦",
+          "locales": [
+            "zh-CN",
+            "zh-TW",
+            "en",
+            "ru",
+            "fr"
+          ],
+          "sources": [
+            "https://www.eib.org/en/press/all/2026-524-stockholm-to-get-energy-upgrade-with-eib-loan-of-eur195-million-to-swedish-electricity-network-operator-ellevio"
+          ],
+          "cover": "/news-media/2026-12-23/eib-ellevio-195m-stockholm-electricity-grid-upgrade-2026.jpg",
+          "mediaKind": "official_editorial_photo"
+        }
+      ]
     }
   ],
   "revisions": [
@@ -12547,6 +12667,6 @@
     }
   ],
   "lastUpdated": "2026-12-21T06:55:00.000Z",
-  "latestIssue": "2026-12-22",
+  "latestIssue": "2026-12-23",
   "updatedAt": "2026-12-21T06:55:00.000Z"
 }
