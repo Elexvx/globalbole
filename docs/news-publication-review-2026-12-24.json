@@ -1,0 +1,67 @@
+{
+  "issue": "2026-12-24",
+  "reviewedAt": "2026-12-24T04:15:00Z",
+  "screenedCount": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "eib-fincantieri-40m-smart-shipbuilding-digital-2026",
+      "category": "technology",
+      "title": "欧洲投资银行向芬坎蒂尼提供4000万欧元融资，加速智慧船舶与造船数字化转型",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-536-eib-and-fincantieri-announce-eur40-million-financing-to-accelerate-digital-transformation-and-technological-innovation-in-the-shipbuilding-sector",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-elt-group-70m-defence-security-tech-2026",
+      "category": "innovation",
+      "title": "欧洲投资银行依托InvestEU向意大利ELT集团提供7000万欧元研发贷款",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-531-eib-provides-eur70-million-to-elt-group-to-develop-advanced-defence-technologies-and-strengthen-european-security",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-bbva-300m-smes-midcaps-security-defence-2026",
+      "category": "business",
+      "title": "欧洲投资银行携手BBVA撬动最高3亿欧元信贷，纾解安全与防务供应链中小企业流动资金需求",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-512-eib-and-bbva-to-mobilise-up-to-eur300-million-to-finance-smes-and-midcaps-in-the-security-and-defence-sectors",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "ilo-ukraine-energy-ministry-worker-protection-2026",
+      "category": "work-life",
+      "title": "国际劳工组织与乌克兰能源部深化合作，强化能源从业者安全防护与技能再培训",
+      "sourceURL": "https://www.ilo.org/resource/news/ilo-and-ukraine%E2%80%99s-ministry-energy-strengthen-cooperation-worker-protection",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "un-chief-choose-peace-holiday-message-2026",
+      "category": "current-affairs",
+      "title": "联合国秘书长岁末呼吁各国“选择和平”，2027年全球人道援助需求预计达2.34亿人",
+      "sourceURL": "https://news.un.org/en/story/2026/12/1169064",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-pge-150m-battery-storage-poland-2026",
+      "category": "energy",
+      "title": "欧洲投资银行提供约1.5亿欧元贷款，支持波兰最大电力企业PGE建设1.8 GWh级电池储能电站",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge",
+      "mediaKind": "official_editorial_photo"
+    }
+  ],
+  "deferred": [
+    {
+      "category": "energy",
+      "title": "EIB approves up to €310 million in green financing for Iberdrola to accelerate electrification in Spain, Italy and Portugal",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal",
+      "publishedDate": "2026-12-23",
+      "reason": "Press release carried a generic EIB headquarters photo already published in the 2026-12-23 issue; deferred as a standalone piece in favour of EIB and Poland PGE's same-day PLN 650 million (~€150 million) Żarnowiec and Gryfino battery storage financing with a dedicated project-specific © PGE image, while citing Iberdrola as regional electrification context."
+    },
+    {
+      "category": "business",
+      "title": "Viet Nam Set for Fastest Growth in Three Decades, Stronger Reforms Needed to Sustain Momentum",
+      "sourceURL": "https://www.worldbank.org/en/news/press-release/2026/12/09/viet-nam-set-for-fastest-growth-in-three-decades-wb",
+      "publishedDate": "2026-12-09",
+      "reason": "Earlier December macro update deferred in favour of newer mid-December European SME credit financing (EIB–BBVA €300 million guarantee facility) with a dedicated official signing photograph."
+    }
+  ]
+}

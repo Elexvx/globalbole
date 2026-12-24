@@ -12575,6 +12575,54 @@
           "mediaKind": "official_editorial_photo"
         }
       ]
+    },
+    {
+      "issue": "2026-12-24",
+      "publishedAt": "2026-12-24T04:15:00Z",
+      "articles": [
+        {
+          "slug": "eib-fincantieri-40m-smart-shipbuilding-digital-2026",
+          "category": "technology",
+          "title": "欧洲投资银行向芬坎蒂尼提供4000万欧元融资，加速智慧船舶与造船数字化转型",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-536-eib-and-fincantieri-announce-eur40-million-financing-to-accelerate-digital-transformation-and-technological-innovation-in-the-shipbuilding-sector",
+          "status": "published"
+        },
+        {
+          "slug": "eib-elt-group-70m-defence-security-tech-2026",
+          "category": "innovation",
+          "title": "欧洲投资银行依托InvestEU向意大利ELT集团提供7000万欧元研发贷款",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-531-eib-provides-eur70-million-to-elt-group-to-develop-advanced-defence-technologies-and-strengthen-european-security",
+          "status": "published"
+        },
+        {
+          "slug": "eib-bbva-300m-smes-midcaps-security-defence-2026",
+          "category": "business",
+          "title": "欧洲投资银行携手BBVA撬动最高3亿欧元信贷，纾解安全与防务供应链中小企业流动资金需求",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-512-eib-and-bbva-to-mobilise-up-to-eur300-million-to-finance-smes-and-midcaps-in-the-security-and-defence-sectors",
+          "status": "published"
+        },
+        {
+          "slug": "ilo-ukraine-energy-ministry-worker-protection-2026",
+          "category": "work-life",
+          "title": "国际劳工组织与乌克兰能源部深化合作，强化能源从业者安全防护与技能再培训",
+          "sourceURL": "https://www.ilo.org/resource/news/ilo-and-ukraine%E2%80%99s-ministry-energy-strengthen-cooperation-worker-protection",
+          "status": "published"
+        },
+        {
+          "slug": "un-chief-choose-peace-holiday-message-2026",
+          "category": "current-affairs",
+          "title": "联合国秘书长岁末呼吁各国“选择和平”，2027年全球人道援助需求预计达2.34亿人",
+          "sourceURL": "https://news.un.org/en/story/2026/12/1169064",
+          "status": "published"
+        },
+        {
+          "slug": "eib-pge-150m-battery-storage-poland-2026",
+          "category": "energy",
+          "title": "欧洲投资银行提供约1.5亿欧元贷款，支持波兰最大电力企业PGE建设1.8 GWh级电池储能电站",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-537-eib-supports-with-c-eur150-million-construction-of-large-scale-energy-storage-by-poland-s-largest-utility-pge",
+          "status": "published"
+        }
+      ]
     }
   ],
   "revisions": [
@@ -12667,6 +12715,6 @@
     }
   ],
   "lastUpdated": "2026-12-21T06:55:00.000Z",
-  "latestIssue": "2026-12-23",
+  "latestIssue": "2026-12-24",
   "updatedAt": "2026-12-21T06:55:00.000Z"
 }
