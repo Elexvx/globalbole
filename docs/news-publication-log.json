@@ -12623,6 +12623,54 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "issue": "2026-12-25",
+      "publishedAt": "2026-12-25T04:10:00Z",
+      "articles": [
+        {
+          "slug": "iaea-ai-nuclear-security-training-2026",
+          "category": "technology",
+          "title": "国际原子能机构举办首期人工智能核安保专项培训，23国专家共探核设施可信AI治理",
+          "sourceURL": "https://www.iaea.org/newscenter/news/new-iaea-training-applying-ai-to-strengthen-nuclear-security",
+          "status": "published"
+        },
+        {
+          "slug": "cern-alice-charm-baryon-flow-qgp-2026",
+          "category": "innovation",
+          "title": "欧洲核子研究中心ALICE实验首次测得粲重子集体椭圆流，揭示夸克-胶子等离子体强子化机制",
+          "sourceURL": "https://home.cern/charming-baryons-go-with-the-flow/",
+          "status": "published"
+        },
+        {
+          "slug": "eib-etci-12-5b-tech-champions-package-2026",
+          "category": "business",
+          "title": "欧洲投资银行集团批准125亿欧元一揽子融资，扩容版“欧洲科技冠军倡议”落地首笔半导体基金投资",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-489-eib-group-approves-first-investment-under-expanded-european-tech-champions-initiative-as-part-of-eur12-5-billion-financing-package",
+          "status": "published"
+        },
+        {
+          "slug": "ilo-worldbank-jordan-garment-decent-work-2026",
+          "category": "work-life",
+          "title": "国际劳工组织与世界银行集团联合考察约旦，推进服装业三年体面劳动与Better Work重启路线图",
+          "sourceURL": "https://www.ilo.org/resource/news/ilo-and-world-bank-group-visit-jordan-advance-decent-work-garment-sector",
+          "status": "published"
+        },
+        {
+          "slug": "un-sudan-polio-vaccine-drive-12-states-2026",
+          "category": "current-affairs",
+          "title": "战火中的苏丹在12个州启动第二轮脊髓灰质炎疫苗接种，目标覆盖约660万五岁以下儿童",
+          "sourceURL": "https://news.un.org/en/story/2026/12/1169070",
+          "status": "published"
+        },
+        {
+          "slug": "eib-wiener-stadtwerke-400m-wind-power-austria-2026",
+          "category": "energy",
+          "title": "欧洲投资银行向维也纳市政集团提供4亿欧元贷款，助奥地利五年新建16座风电场",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-509-austria-to-expand-wind-power-production-with-eur400-million-eib-loan-to-wiener-stadtwerke",
+          "status": "published"
+        }
+      ]
     }
   ],
   "revisions": [
@@ -12715,6 +12763,6 @@
     }
   ],
   "lastUpdated": "2026-12-21T06:55:00.000Z",
-  "latestIssue": "2026-12-24",
+  "latestIssue": "2026-12-25",
   "updatedAt": "2026-12-21T06:55:00.000Z"
 }
