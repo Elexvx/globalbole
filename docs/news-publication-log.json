@@ -12671,6 +12671,102 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "issue": "2026-12-26",
+      "publishedAt": "2026-12-26T04:15:00Z",
+      "articles": [
+        {
+          "slug": "cern-hilumi-lhc-dismantling-cryogenic-line-2026",
+          "category": "technology",
+          "title": "CERN 清空 1.2 公里 LHC 隧道并完成逾 600 米高亮度低温管线安装",
+          "sourceURL": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/",
+          "status": "published"
+        },
+        {
+          "slug": "cern-atlas-possible-hint-instantons-2026",
+          "category": "innovation",
+          "title": "CERN ATLAS 实验借助神经网络发现强相互作用“瞬子”潜在迹象，显著性达 3.5 倍标准差",
+          "sourceURL": "https://home.cern/atlas-sees-possible-hint-of-instantons/",
+          "status": "published"
+        },
+        {
+          "slug": "eib-cfl-60m-sustainable-operations-centre-2026",
+          "category": "business",
+          "title": "欧洲投资银行向卢森堡国家铁路提供 6000 万欧元贷款，建设低碳木结构运维中心",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-518-eib-to-finance-cfl-s-new-sustainable-operations-centre",
+          "status": "published"
+        },
+        {
+          "slug": "ilo-asean-fair-recruitment-migrant-workers-2026",
+          "category": "work-life",
+          "title": "ILO 欢迎东盟通过公平与可持续移工招聘宣言，推动招聘费用透明化与司法救济保障",
+          "sourceURL": "https://www.ilo.org/resource/news/ilo-welcomes-asean-declaration-fair-ethical-and-sustainable-recruitment",
+          "status": "published"
+        },
+        {
+          "slug": "un-who-yemen-emergency-medical-teams-2026",
+          "category": "current-affairs",
+          "title": "世卫组织持续支援也门三省国家应急医疗队，两个月完成 1.34 万余人次救治",
+          "sourceURL": "https://news.un.org/en/story/2026/12/1169071",
+          "status": "published"
+        },
+        {
+          "slug": "eib-enel-chile-200m-battery-storage-grid-2026",
+          "category": "energy",
+          "title": "EIB Global 向智利国家电力公司提供 2 亿美元贷款，投建 400 MW / 1630 MWh 储能并升级圣地亚哥电网",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-499-eib-signs-usd200-million-loan-with-enel-chile-for-battery-storage-and-santiago-grid-upgrades",
+          "status": "published"
+        }
+      ]
+    },
+    {
+      "issue": "2026-12-27",
+      "publishedAt": "2026-12-27T04:30:00Z",
+      "articles": [
+        {
+          "slug": "esa-bepicolombo-mercury-arrival-orbiters-2026",
+          "category": "technology",
+          "title": "欧日水星探测器 BepiColombo 双星入轨分离成功，任务团队排查遮阳罩遥测异常",
+          "sourceURL": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+          "status": "published"
+        },
+        {
+          "slug": "cern-atlas-tgc-big-wheels-hilumi-2026",
+          "category": "innovation",
+          "title": "CERN 完成 ATLAS 巨型 μ 子探测轮 1392 块前端电子板升级，迎接高亮度对撞时代",
+          "sourceURL": "https://home.cern/atlas-tgc-big-wheels-get-ready-to-roll-into-the-hilumi-era/",
+          "status": "published"
+        },
+        {
+          "slug": "eib-la-rioja-73m-education-healthcare-research-2026",
+          "category": "business",
+          "title": "欧洲投资银行向西班牙拉里奥哈大区提供 7300 万欧元贷款，投建四大教育医疗与科研设施",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-514-eib-will-finance-with-eur73-million-four-strategic-education-healthcare-and-research-facilities-in-la-rioja-spain",
+          "status": "published"
+        },
+        {
+          "slug": "ilo-korea-philippines-digital-green-construction-skills-2026",
+          "category": "work-life",
+          "title": "ILO 与韩国在菲律宾推进青年建筑业数字及绿色技能培训：96 名学员结业并移交 BIM 课程标准",
+          "sourceURL": "https://www.ilo.org/resource/news/ilo-and-korea-advance-digital-and-green-skills-youth-philippine",
+          "status": "published"
+        },
+        {
+          "slug": "un-gaza-christmas-humanitarian-needs-2026",
+          "category": "current-affairs",
+          "title": "加沙逾 140 万流离失所者在严冬简朴过节，联合国呼吁畅通人道准入并回应 370 亿美元全球募捐",
+          "sourceURL": "https://news.un.org/en/story/2026/12/1169074",
+          "status": "published"
+        },
+        {
+          "slug": "eib-hungary-230m-electricity-networks-mavir-2026",
+          "category": "energy",
+          "title": "欧洲投资银行签署 2.3 亿欧元匈牙利电网升级一揽子融资，强化工业走廊与绿电并网能力",
+          "sourceURL": "https://www.eib.org/en/press/all/2026-460-eib-and-hungarian-partners-sign-a-eur230-million-financing-package-for-hungary-s-electricity-networks",
+          "status": "published"
+        }
+      ]
     }
   ],
   "revisions": [
@@ -12762,7 +12858,7 @@
       "note": "Clarified Audi factory-plan headlines and Kimi K3.1 Pro cybersecurity-benchmark limits across five languages. Only these ten metadata-revised editions receive updatedAt. The other fifteen editions only receive the verified publication timestamp, which is not a substantive content revision. Slugs, article bodies, source links and media remain unchanged."
     }
   ],
-  "lastUpdated": "2026-12-21T06:55:00.000Z",
-  "latestIssue": "2026-12-25",
-  "updatedAt": "2026-12-21T06:55:00.000Z"
+  "lastUpdated": "2026-12-27",
+  "latestIssue": "2026-12-27",
+  "updatedAt": "2026-12-27"
 }

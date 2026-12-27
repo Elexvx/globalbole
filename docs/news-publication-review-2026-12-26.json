@@ -1,0 +1,67 @@
+{
+  "issue": "2026-12-26",
+  "reviewedAt": "2026-12-26T04:15:00Z",
+  "screenedCount": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "cern-hilumi-lhc-dismantling-cryogenic-line-2026",
+      "category": "technology",
+      "title": "CERN 清空 1.2 公里 LHC 隧道并完成逾 600 米高亮度低温管线安装",
+      "sourceURL": "https://home.cern/hilumi-lhc-from-dismantling-to-installation/",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "cern-atlas-possible-hint-instantons-2026",
+      "category": "innovation",
+      "title": "CERN ATLAS 实验借助神经网络发现强相互作用“瞬子”潜在迹象，显著性达 3.5 倍标准差",
+      "sourceURL": "https://home.cern/atlas-sees-possible-hint-of-instantons/",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-cfl-60m-sustainable-operations-centre-2026",
+      "category": "business",
+      "title": "欧洲投资银行向卢森堡国家铁路提供 6000 万欧元贷款，建设低碳木结构运维中心",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-518-eib-to-finance-cfl-s-new-sustainable-operations-centre",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "ilo-asean-fair-recruitment-migrant-workers-2026",
+      "category": "work-life",
+      "title": "ILO 欢迎东盟通过公平与可持续移工招聘宣言，推动招聘费用透明化与司法救济保障",
+      "sourceURL": "https://www.ilo.org/resource/news/ilo-welcomes-asean-declaration-fair-ethical-and-sustainable-recruitment",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "un-who-yemen-emergency-medical-teams-2026",
+      "category": "current-affairs",
+      "title": "世卫组织持续支援也门三省国家应急医疗队，两个月完成 1.34 万余人次救治",
+      "sourceURL": "https://news.un.org/en/story/2026/12/1169071",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-enel-chile-200m-battery-storage-grid-2026",
+      "category": "energy",
+      "title": "EIB Global 向智利国家电力公司提供 2 亿美元贷款，投建 400 MW / 1630 MWh 储能并升级圣地亚哥电网",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-499-eib-signs-usd200-million-loan-with-enel-chile-for-battery-storage-and-santiago-grid-upgrades",
+      "mediaKind": "official_editorial_photo"
+    }
+  ],
+  "deferred": [
+    {
+      "category": "business",
+      "title": "Togo Uses Innovative Debt Financing to Expand Electricity Access and Support Job Creation",
+      "sourceURL": "https://www.worldbank.org/en/news/press-release/2026/12/17/togo-innovative-debt-financing-expand-electricity-access-and-support-job-creation",
+      "publishedDate": "2026-12-17",
+      "reason": "Text-only World Bank press release without an official editorial photograph; deferred in favour of EIB's €60 million sustainable operations centre financing with CFL carrying dedicated official architectural imagery."
+    },
+    {
+      "category": "energy",
+      "title": "EIB approves up to €310 million in green financing for Iberdrola to accelerate electrification in Spain, Italy and Portugal",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal",
+      "publishedDate": "2026-12-23",
+      "reason": "Deferred in favour of EIB Global's $200 million Enel Chile battery storage and Santiago grid upgrade financing to broaden geographic coverage to Latin America and avoid duplicating EIB's generic headquarters stock photo."
+    }
+  ]
+}

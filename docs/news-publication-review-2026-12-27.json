@@ -1,0 +1,67 @@
+{
+  "issue": "2026-12-27",
+  "reviewedAt": "2026-12-27T04:30:00Z",
+  "screenedCount": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "esa-bepicolombo-mercury-arrival-orbiters-2026",
+      "category": "technology",
+      "title": "欧日水星探测器 BepiColombo 双星入轨分离成功，任务团队排查遮阳罩遥测异常",
+      "sourceURL": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "cern-atlas-tgc-big-wheels-hilumi-2026",
+      "category": "innovation",
+      "title": "CERN 完成 ATLAS 巨型 μ 子探测轮 1392 块前端电子板升级，迎接高亮度对撞时代",
+      "sourceURL": "https://home.cern/atlas-tgc-big-wheels-get-ready-to-roll-into-the-hilumi-era/",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-la-rioja-73m-education-healthcare-research-2026",
+      "category": "business",
+      "title": "欧洲投资银行向西班牙拉里奥哈大区提供 7300 万欧元贷款，投建四大教育医疗与科研设施",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-514-eib-will-finance-with-eur73-million-four-strategic-education-healthcare-and-research-facilities-in-la-rioja-spain",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "ilo-korea-philippines-digital-green-construction-skills-2026",
+      "category": "work-life",
+      "title": "ILO 与韩国在菲律宾推进青年建筑业数字及绿色技能培训：96 名学员结业并移交 BIM 课程标准",
+      "sourceURL": "https://www.ilo.org/resource/news/ilo-and-korea-advance-digital-and-green-skills-youth-philippine",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "un-gaza-christmas-humanitarian-needs-2026",
+      "category": "current-affairs",
+      "title": "加沙逾 140 万流离失所者在严冬简朴过节，联合国呼吁畅通人道准入并回应 370 亿美元全球募捐",
+      "sourceURL": "https://news.un.org/en/story/2026/12/1169074",
+      "mediaKind": "official_editorial_photo"
+    },
+    {
+      "slug": "eib-hungary-230m-electricity-networks-mavir-2026",
+      "category": "energy",
+      "title": "欧洲投资银行签署 2.3 亿欧元匈牙利电网升级一揽子融资，强化工业走廊与绿电并网能力",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-460-eib-and-hungarian-partners-sign-a-eur230-million-financing-package-for-hungary-s-electricity-networks",
+      "mediaKind": "official_editorial_photo"
+    }
+  ],
+  "deferred": [
+    {
+      "category": "innovation",
+      "title": "World Fusion Outlook 2026: AI, the US $80 Billion Financing Challenge and Future Deployment Scenarios",
+      "sourceURL": "https://www.iaea.org/newscenter/news/world-fusion-outlook-2026-ai-the-us-80-billion-financing-challenge-and-future-deployment-scenarios",
+      "publishedDate": "2026-11-12",
+      "reason": "Release carries a text-heavy publication cover graphic rather than a field/laboratory photograph; deferred in favour of CERN's 21 December 2026 ATLAS TGC Big Wheels upgrade featuring an authentic detector-cavern photograph."
+    },
+    {
+      "category": "current-affairs",
+      "title": "Statement on the antigen composition of COVID-19 vaccines",
+      "sourceURL": "https://www.who.int/news/item/21-12-2026-statement-on-the-antigen-composition-of-covid-19-vaccines",
+      "publishedDate": "2026-12-21",
+      "reason": "Routine semi-annual technical advisory statement published as text-only without editorial photography; deferred in favour of UN News's 25 December 2026 Gaza humanitarian report with verified field photography."
+    }
+  ]
+}
