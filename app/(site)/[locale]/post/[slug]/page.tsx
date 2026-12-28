@@ -1,6 +1,7 @@
+import { Edition } from "@/components/edition";
 import { notFound } from "next/navigation";
 import { locales, isLocale } from "@/lib/locales";
-import { stories } from "@/lib/data";
+import { postProps, stories } from "@/lib/data";
 import { routeSeo, JsonLd } from "@/lib/seo";
 import { ArticleMarkdown } from "@/components/article-markdown";
 import Post from "@/app/(site)/post/[slug]/view";
@@ -18,6 +19,6 @@ export async function generateMetadata({ params }: { params: Promise<Params> }) 
 export default async function Page({ params }: { params: Promise<Params> }) {
   const { locale, slug } = await params;
   if (!isLocale(locale)) notFound();
-  const initialMarkdown = stories.find(story => story.slug === slug)?.markdown;
-  return <><JsonLd data={routeSeo(locale, ["post", slug]).schema}/><Post initialMarkdown={initialMarkdown} initialLocale={locale}>{initialMarkdown ? <ArticleMarkdown markdown={initialMarkdown} locale={locale}/> : null}</Post></>;
+  const { initialStory, initialMarkdown } = postProps(slug);
+  return <Edition locale={locale} path={["post", slug]}><JsonLd data={routeSeo(locale, ["post", slug]).schema}/><Post initialStory={initialStory} initialMarkdown={initialMarkdown} initialLocale={locale}>{initialMarkdown ? <ArticleMarkdown markdown={initialMarkdown} locale={locale}/> : null}</Post></Edition>;
 }

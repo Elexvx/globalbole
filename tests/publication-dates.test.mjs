@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import {
@@ -11,7 +11,7 @@ import {
 import { routeLastModified } from '../lib/sitemap-dates.mjs';
 import { pageContentRevision } from '../lib/page-revisions.mjs';
 import { createArticleResponse, parseArticleResponse } from '../lib/article-contract.mjs';
-import { buildContent } from '../scripts/content.mjs';
+import { buildContent, languages } from '../scripts/content.mjs';
 
 const releasedAt = '2026-10-25T07:24:29.538Z';
 const now = Date.parse('2026-10-25T08:00:00Z');
@@ -146,7 +146,8 @@ test('Markdown generation and public JSON share the same publication validation'
     assert.equal(Object.hasOwn(buildContent()[0], 'publishedAt'), false);
     save(fixture.replace('date: "2026-09-01"', 'date: "2026-09-01"\npublishedAt: "2026-09-01T09:30:00+08:00"'));
     assert.equal(buildContent()[0].publishedAt, '2026-09-01T09:30:00+08:00');
-    const publicArticle = JSON.parse(readFileSync('public/data/v1/articles.json', 'utf8')).data[0];
+    assert.deepEqual(readdirSync('public/data/v1').sort(), languages.map(locale => `articles-${locale}.json`).sort());
+    const publicArticle = JSON.parse(readFileSync('public/data/v1/articles-en.json', 'utf8')).data[0];
     assert.equal(publicArticle.publishedAt, '2026-09-01T09:30:00+08:00');
     for (const dateLine of ['date: "2026-02-31"', 'date: "2026-09-01"\npublishedAt: "2026-09-01T09:30:00"', 'date: "2026-09-01"\npublishedAt: "2026-09-02T09:30:00Z"', 'date: "9999-01-01"\npublishedAt: "9999-01-01T00:00:00Z"']) {
       save(fixture.replace('date: "2026-09-01"', dateLine));

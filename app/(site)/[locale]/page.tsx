@@ -1,3 +1,4 @@
+import { Edition } from "@/components/edition";
 import { notFound } from "next/navigation";
 import { locales, isLocale } from "@/lib/locales";
 import { routeSeo, JsonLd } from "@/lib/seo";
@@ -15,5 +16,5 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
-  return <><JsonLd data={routeSeo(locale, []).schema}/><Home/></>;
+  return <Edition locale={locale} path={[]}><JsonLd data={routeSeo(locale, []).schema}/><Home/></Edition>;
 }

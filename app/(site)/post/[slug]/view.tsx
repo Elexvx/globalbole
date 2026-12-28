@@ -1,6 +1,8 @@
 "use client";
 
 import { Text } from "@/lib/i18n";
+import type { FullStory } from "@/lib/data";
+import { relatedStories } from "@/lib/related-stories";
 import type { ReactNode } from "react";
 import type { Locale } from "@/lib/locales";
 
@@ -10,19 +12,20 @@ import { useParams } from "next/navigation";
 import { tagHref } from "@/lib/links";
 import { ShareBar, StoryCard, StoryMeta } from "@/components/story-components";
 import { useArticles } from "@/lib/articles";
-import { categories } from "@/lib/data";
+import { categories } from "@/lib/categories.mjs";
 import { useI18n } from "@/lib/i18n";
 import { responsiveImageProps } from "@/lib/image-assets";
 import { hasInlineBodyImage } from "@/lib/article-media";
 import { ClientMarkdown } from "@/components/client-markdown";
 import { articlePublishedDate, publicationTimeLabel } from "@/lib/publication-dates.mjs";
 
-export default function PostPage({slugOverride,initialMarkdown,initialLocale,children}: {slugOverride?:string;initialMarkdown?:string;initialLocale?:Locale;children?:ReactNode} = {}) {
+export default function PostPage({slugOverride,initialStory,initialMarkdown,initialLocale,children}: {slugOverride?:string;initialStory?:FullStory;initialMarkdown?:string;initialLocale?:Locale;children?:ReactNode} = {}) {
   const params = useParams<{ slug: string; path?:string[] }>();
   const {locale,t}=useI18n();
   const slug = slugOverride || params.path?.[1] || (Array.isArray(params.slug) ? params.slug[0] : params.slug);
-  const { articles, allArticles, hydrated } = useArticles();
-  const story = articles.find((item) => item.slug === slug) || allArticles.find(item=>item.slug===slug);
+  const { articles, hydrated } = useArticles();
+  const metadata = articles.find(item => item.slug === slug) ?? initialStory;
+  const story = metadata && {...metadata, body:initialStory?.body ?? [], quote:initialStory?.quote, markdown:initialMarkdown};
 
   if (!story && !hydrated) {
     return <main className="layout-wide px-5 py-24 lg:px-8"><p className="kicker"><Text value="Loading the edition"/></p><p className="dek mt-4 text-xl"><Text value="Opening the story file…"/></p></main>;
@@ -38,10 +41,7 @@ export default function PostPage({slugOverride,initialMarkdown,initialLocale,chi
     );
   }
 
-  const related = articles
-    .filter((item) => item.slug !== story.slug && (item.category === story.category || item.tags.some((tag) => story.tags.includes(tag))))
-    .sort((a, b) => b.date.localeCompare(a.date))
-    .slice(0, 3);
+  const related = relatedStories(articles, story);
 
   return (
     <main>

@@ -1,4 +1,4 @@
-import { stories, type Story } from "./data";
+import type { Story } from "./data";
 export function storyHref(story: Pick<Story,"slug">) {
   return `/post/${encodeURIComponent(story.slug)}/`;
 }

@@ -7,7 +7,7 @@ import { languageSwitchHref } from "@/lib/language-routes.mjs";
 
 // Native links are available in the exported HTML, before hydration or without JS.
 export function LanguageSelect() {
-  const {allArticles:stories}=useArticleData();
+  const {allArticles:stories,languageLinks}=useArticleData();
   const {locale,t}=useI18n();
   const params=useParams();
   const pathname=usePathname();
@@ -16,7 +16,7 @@ export function LanguageSelect() {
     <nav aria-label={t("Language")}>{locales.map(next=><a
       key={next} lang={next} hrefLang={next} data-language={next}
       aria-current={locale===next ? "true" : undefined}
-      href={languageSwitchHref({params,pathname,locale,next,stories})}
+      href={languageLinks?.[next] ?? languageSwitchHref({params,pathname,locale,next,stories})}
       onClick={()=>{try{localStorage.setItem("globalbole-locale",next);}catch{}}}
     >{localeNames[next]}</a>)}</nav>
   </details>;

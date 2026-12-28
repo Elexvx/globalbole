@@ -13,7 +13,8 @@ import * as Select from "@radix-ui/react-select";
 import { ChevronDown, Menu, Search, X } from "lucide-react";
 import Link from "@/components/localized-link";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { categories, type Story } from "@/lib/data";
+import { categories } from "@/lib/categories.mjs";
+import type { Story } from "@/lib/data";
 import { useArticles } from "@/lib/articles";
 
 const themes = [

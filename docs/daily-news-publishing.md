@@ -25,7 +25,7 @@
 
 交接审核应另记收到的稿件日期范围、候选数量、逐图核验结果、实际选发范围及每篇暂缓理由。记录不包含私人会话链接、账户信息或内部引用标记。补刊保留对应 `issue`，`date` 和日志 `publicationDate` 使用实际刊发日，事件日与数据期另列，避免把补刊写成当日新发生的事件。
 
-- 开始前同时检查 `main` 最新稿件、日志和正式站点的 `/data/v1/articles.json`。
+- 开始前同时检查 `main` 最新稿件、日志和正式站点的各语言索引 `/data/v1/articles-{locale}.json`（zh-CN、zh-TW、en、ru、fr）。
 - 以来源 URL + 事件/数据期 + 主题识别同一新闻。不要仅依靠可变的页面 URL（例如最新月报主页）或当日日期去重。
 - 同一稿件复跑时复用路径、slug 和 translationKey。内容与来源未变则跳过提交。
 - 撤稿保留原批次、translationKey、事件日期及来源去重记录，并标记 `status: "withdrawn"`、`withdrawnAt`、`withdrawalScope: "all-language-editions"` 和 `republish: false`。日更及重试必须跳过该条新闻，不得因原文件或线上页面已删除而重新生成。撤稿记录只针对同篇新闻；新选题另行遵守上述编辑要求，不据此删除其他历史报道。

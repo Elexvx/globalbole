@@ -25,9 +25,9 @@ function LegacyTagPage({legacySlug}: {legacySlug: string}) {
 }
 
 function TagResults({slug}: {slug: string}) {
-  const { articles, allArticles } = useArticles();
+  const { articles, allArticles, initialTagLabel } = useArticles();
   const {locale} = useI18n();
-  const label = tagLabel(slug, allArticles.flatMap(story => story.tags));
+  const label = initialTagLabel ?? tagLabel(slug, allArticles.flatMap(story => story.tags));
   const matching = articles.filter((story) => story.tags.some((tag) => tagMatchesSlug(tag, slug))).sort((a, b) => b.date.localeCompare(a.date));
 
   return (

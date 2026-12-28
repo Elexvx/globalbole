@@ -96,7 +96,7 @@ out/                  纯静态构建产物
 
 ## JSON 数据与后端对接
 
-启动开发服务或构建时，Markdown 自动转换为 `public/data/v1/articles.json`。浏览器运行时通过共享数据层 GET 该文件；可配置 `NEXT_PUBLIC_ARTICLES_URL` 替换为后端地址。接口失败时保留快照并支持重试。
+启动开发服务或构建时，Markdown 自动转换为 `public/data/v1/articles-{locale}.json`。浏览器只读取当前语言的元数据索引，正文随静态页面发布。可配置 `NEXT_PUBLIC_ARTICLES_URL` 替换为后端地址。接口失败时保留快照并支持重试。
 
 完整字段、响应样例、五语言规则、错误处理及静态路由限制见 [前端接口文档](docs/frontend-api.md)。新增文章路由、SEO与RSS仍需重新构建，不是修改JSON就能全部实时更新。
 

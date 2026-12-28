@@ -7,7 +7,7 @@ import Link from "@/components/localized-link";
 import { useParams } from "next/navigation";
 import { Newsletter, SectionHeading, StoryCard } from "@/components/story-components";
 import { useArticles } from "@/lib/articles";
-import { getCategory } from "@/lib/data";
+import { getCategory } from "@/lib/categories.mjs";
 
 export default function CategoryPage() {
   const params = useParams<{ slug: string; path?:string[] }>();

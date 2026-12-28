@@ -2,7 +2,7 @@
 import { Text, useI18n } from "@/lib/i18n";
 import { Globe2, Mail, Rss } from "lucide-react";
 import Link from "@/components/localized-link";
-import { categories } from "@/lib/data";
+import { categories } from "@/lib/categories.mjs";
 
 export function SiteFooter() {
   const {t}=useI18n();

@@ -1,6 +1,6 @@
 import manifest from "@/content/generated/image-manifest.json";
 
-type ImageVariant = "card" | "feature" | "thumbnail" | "article" | "body";
+type ImageVariant = "card" | "hero" | "feature" | "thumbnail" | "article" | "body";
 type Derivative = {src:string; width:number};
 type ImageAsset = {width:number; height:number; variants:Derivative[]; avifVariants?:Derivative[]; bodyVariants?:Derivative[]};
 const assets = manifest as Record<string, ImageAsset>;
@@ -16,6 +16,8 @@ function imageSizes(variant: ImageVariant) {
   if (variant === "body") return "(max-width: 1023px) calc(100vw - 2.5rem), min(46rem, calc(100vw - 22rem))";
   if (variant === "article") return "(max-width: 1023px) calc(100vw - 2.5rem), min(64rem, calc(100vw - 4rem))";
   if (variant === "thumbnail") return "(max-width: 639px) 84px, 112px";
+  // The desktop lead sits between 15rem and 19rem rails, with 8rem total padding.
+  if (variant === "hero") return "(min-width: 64rem) min(54rem, calc(100vw - 42rem)), calc(100vw - 2.5rem)";
   if (variant === "feature") return "(max-width: 767px) calc(100vw - 40px), (max-width: 1279px) 58vw, 760px";
   return "(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) 45vw, 360px";
 }

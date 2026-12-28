@@ -2,7 +2,7 @@ import { readFileSync, readdirSync, mkdirSync, writeFileSync, renameSync, exists
 import path from "node:path";
 import matter from "gray-matter";
 import { fileURLToPath } from "node:url";
-import { createArticleResponse } from "../lib/article-contract.mjs";
+import { createArticleIndex } from "../lib/article-contract.mjs";
 import { categoryLabels as categories } from "../lib/categories.mjs";
 import { readWithdrawnArticles, assertNoWithdrawnArticles } from "./publication-withdrawals.mjs";
 import { validateArticleDates } from "../lib/publication-dates.mjs";
@@ -54,7 +54,10 @@ export function buildContent() {
   mkdirSync("content/generated",{recursive:true});
   writeSnapshot("content/generated/articles.json", JSON.stringify(articles,null,2)+"\n");
   mkdirSync("public/data/v1",{recursive:true});
-  writeSnapshot("public/data/v1/articles.json", JSON.stringify(createArticleResponse(articles))+"\n");
+  for (const locale of languages) {
+    const index = createArticleIndex(articles, locale);
+    writeSnapshot(`public/data/v1/articles-${locale}.json`, JSON.stringify(index)+"\n");
+  }
   console.log(`Markdown: ${articles.length} articles / ${new Set(articles.map(a=>a.issue)).size} issues / ${new Set(articles.map(a=>a.lang)).size} languages`);
   return articles;
 }

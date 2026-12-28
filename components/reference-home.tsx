@@ -1,7 +1,7 @@
 import type { Ref } from "react";
 import { RssBanner } from "@/components/rss-banner";
-import { categories, type CategorySlug, type Story } from "@/lib/data";
-import { categoryPool } from "@/lib/categories.mjs";
+import { categories, categoryPool, type CategorySlug } from "@/lib/categories.mjs";
+import type { Story } from "@/lib/data";
 import { innovationRelatedStories, uniqueHomepageStories } from "@/lib/home-selection.mjs";
 import messages from "@/lib/messages.json";
 import { positioning } from "@/lib/site-brand";
@@ -298,11 +298,12 @@ function sortStories(items: Story[]) {
   return [...items].sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
-function ImageStory({ story, variant = "card", className = "" }: { story: Story; variant?: "card" | "feature" | "thumbnail"; className?: string }) {
+function ImageStory({ story, variant = "card", className = "" }: { story: Story; variant?: "card" | "hero" | "feature" | "thumbnail"; className?: string }) {
   if (!story.image) return null;
   const props = responsiveImageProps(story.image, variant);
+  const priority = variant === "hero" || variant === "feature";
   const avif = responsiveAvifSourceProps(story.image, variant);
-  return <picture>{avif ? <source {...avif}/> : null}<img {...props} src={props.src} alt={story.imageAlt} loading={variant === "feature" ? "eager" : "lazy"} fetchPriority={variant === "feature" ? "high" : undefined} decoding={variant === "feature" ? "sync" : "async"} className={`story-cover ref-image ${className}`} /></picture>;
+  return <picture>{avif ? <source {...avif}/> : null}<img {...props} src={props.src} alt={story.imageAlt} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} decoding={priority ? "sync" : "async"} className={`story-cover ref-image ${className}`} /></picture>;
 }
 
 function Meta({ story, category, copy, compact = false, categoryOnly = false }: { story: Story; category: string; copy: HomeCopy; compact?: boolean; categoryOnly?: boolean }) {
@@ -380,7 +381,7 @@ export function ReferenceHome({ stories, locale, prefix = "/zh-CN", rootRef, sta
 
         <article className="ref-hero-story">
           <a href={withPrefix(prefix, `/post/${encodeURIComponent(hero.slug)}/`)} className="ref-hero-link">
-            {hero.image ? <div className="ref-hero-image"><ImageStory story={hero} variant="feature"/></div> : null}
+            {hero.image ? <div className="ref-hero-image"><ImageStory story={hero} variant="hero"/></div> : null}
             <Meta story={hero} category={text.categoryNames[hero.category]} copy={text} categoryOnly/>
             <h2 className="ref-hero-title">{hero.title}</h2>
             <p className="ref-hero-dek">{hero.dek}</p>

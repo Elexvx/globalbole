@@ -52,7 +52,7 @@ test("export validation catches old routes, list/feed/API references and cached 
   const directory = mkdtempSync(path.join(tmpdir(), "globalbole-withdrawal-export-"));
   const withdrawn = [{ translationKey: key, withdrawnMedia: ["/news-media/2026-10-11/taiwan-national-day-ceremony-2026-10-10.jpg"] }];
   try {
-    for (const filename of ["index.html", "tag/index.html", "feeds/en.xml", "sitemap.xml", "data/v1/articles.json", "post/index.txt"]) {
+    for (const filename of ["index.html", "tag/index.html", "feeds/en.xml", "sitemap.xml", "data/v1/articles-en.json", "post/index.txt"]) {
       const file = path.join(directory, filename);
       mkdirSync(path.dirname(file), { recursive: true });
       writeFileSync(file, key);

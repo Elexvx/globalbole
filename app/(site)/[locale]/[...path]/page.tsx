@@ -1,3 +1,4 @@
+import { Edition } from "@/components/edition";
 import { notFound } from "next/navigation";
 import { locales, isLocale } from "@/lib/locales";
 import { stories, categories } from "@/lib/data";
@@ -19,5 +20,5 @@ export default async function Page({params}:{params:Promise<{locale:string;path?
   const {locale,path=[]}=await params;
   if(!isLocale(locale))notFound();
   if(path[0] && !["category","tag","issues","issue","about","authors","contact","privacy"].includes(path[0])) notFound();
-  return <><JsonLd data={routeSeo(locale,path).schema}/><RouteView path={path}/></>;
+  return <Edition locale={locale} path={path}><JsonLd data={routeSeo(locale,path).schema}/><RouteView path={path}/></Edition>;
 }

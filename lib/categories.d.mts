@@ -3,3 +3,5 @@ export type Category = {slug:CategorySlug;label:string;title:string;description:
 export const categories: Category[];
 export const categoryLabels: Record<CategorySlug,string>;
 export function categoryPool<T extends {category:string}>(stories:T[], category:CategorySlug, count?:number):T[];
+
+export function getCategory(slug: string): Category | undefined;

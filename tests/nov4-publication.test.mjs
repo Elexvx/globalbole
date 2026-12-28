@@ -418,7 +418,8 @@ const protectedGroups = [
       "tests/viewport-scale.test.mjs",
       "tests/visual-alignment.test.mjs"
     ],
-    "7e69b2e28edc58b99f5bdf1d78d52fed7d6cc6a77ecf42e0d63fb66fe3c71f80"
+    // Source baseline after splitting article indexes by locale. Media and historical records are unchanged.
+    "3da2c7128d0b308219f32c0bfefb5553e1a686578c7a44b4c57bed84b1e6a74d"
   ],
   [
     "media",
