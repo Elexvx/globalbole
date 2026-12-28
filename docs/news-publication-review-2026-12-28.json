@@ -1,0 +1,93 @@
+{
+  "issue": "2026-12-28",
+  "reviewedAt": "2026-12-28",
+  "screenedCount": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "esa-bulletinsar-sentinel1-ml-ground-monitoring-2026",
+      "category": "technology",
+      "title": "ESA-Backed BulletInSAR Goes Fully Operational, Pairing Sentinel-1 Radar with Machine Learning for Ground Safety",
+      "cover": "/news-media/2026-12-28/esa-bulletinsar-sentinel1-ml-ground-monitoring-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://commercialisation.esa.int/from-space-to-a-safer-ground-meet-bulletinsar/",
+        "https://commercialisation.esa.int/incubed-funded-terraintel-becomes-fully-operational/"
+      ]
+    },
+    {
+      "slug": "eib-eyath-150m-thessaloniki-water-security-2026",
+      "category": "innovation",
+      "title": "EIB Backs EYATH with €150 Million to Deploy Smart Water Networks and Drought Resilience in Thessaloniki",
+      "cover": "/news-media/2026-12-28/eib-eyath-150m-thessaloniki-water-security-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://www.eib.org/en/press/all/2026-529-eib-provides-eur150-million-to-eyath-to-modernise-water-infrastructure-and-strengthen-water-security-in-thessaloniki",
+        "https://www.eib.org/en/press/all/2026-299-eib-advisory-supports-advancing-sustainable-and-resilient-water-infrastructure-in-thessaloniki"
+      ]
+    },
+    {
+      "slug": "eib-ks-250m-werra-2060-potash-transformation-2026",
+      "category": "business",
+      "title": "EIB Backs K+S with €250 Million Loan for Werra 2060 Low-Emission Potash Transformation in Germany",
+      "cover": "/news-media/2026-12-28/eib-ks-250m-werra-2060-potash-transformation-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://www.eib.org/en/press/all/2026-496-ks-receives-eur250-million-loan-from-the-european-investment-bank",
+        "https://www.eib.org/en/press/all/2026-204-eu-finance-ministers-back-eib-group-strategy-for-a-stronger-more-secure-europe-in-a-more-stable-world"
+      ]
+    },
+    {
+      "slug": "ilo-fair-recruitment-skills-recognition-corridors-2026",
+      "category": "work-life",
+      "title": "ILO Convenes Cross-Corridor Practitioners to Turn Fair Recruitment and Skills Recognition into Standard Practice",
+      "cover": "/news-media/2026-12-28/ilo-fair-recruitment-skills-recognition-corridors-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://www.ilo.org/resource/news/principles-practice-ilo-webinar-explores-solutions-fair-recruitment-migrant",
+        "https://www.ilo.org/projects-and-partnerships/projects/promoting-safe-employment-pathways-and-fair-recruitment-practices"
+      ]
+    },
+    {
+      "slug": "un-wfp-south-sudan-famine-warning-jonglei-2026",
+      "category": "current-affairs",
+      "title": "UN Agencies Warn Famine Looms in Three South Sudan Counties by March as 8.7 Million Face Severe Hunger",
+      "cover": "/news-media/2026-12-28/un-wfp-south-sudan-famine-warning-jonglei-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://news.un.org/en/story/2026/12/1169072",
+        "https://news.un.org/en/story/2026/12/1169040"
+      ]
+    },
+    {
+      "slug": "eib-nordic-ren-gas-60m-tampere-emethane-2026",
+      "category": "energy",
+      "title": "Nordic Ren-Gas Secures €60 Million EIB Loan for EU's First Project-Financed E-Methane Plant in Tampere",
+      "cover": "/news-media/2026-12-28/eib-nordic-ren-gas-60m-tampere-emethane-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://www.eib.org/en/press/all/2026-428-finnish-renewable-energy-producer-nordic-ren-gas-to-build-e-methane-plant-in-tampere-with-eib-loan-of-eur60-million",
+        "https://www.eib.org/en/projects/all/20230868"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "slug": "eib-motork-40m-automotive-agentic-ai-2026",
+      "category": "innovation",
+      "title": "EIB provides €40 million to MotorK to accelerate artificial intelligence and digitalisation in the European automotive sector",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-491-eib-provides-eur40-million-to-motork-to-accelerate-artificial-intelligence-and-digitalisation-in-the-european-automotive-sector",
+      "decision": "deferred",
+      "reason": "Official press attachment is a dark promotional UI graphic with large embedded text rather than an editorial news photograph; prioritized EYATH Thessaloniki smart water resilience signing with verified newsroom photography."
+    },
+    {
+      "slug": "irena-off-grid-renewables-mini-grids-access-2026",
+      "category": "energy",
+      "title": "How Off-Grid Renewables Can Increase Energy Access Where the Grid Cannot Reach",
+      "sourceURL": "https://www.irena.org/News/articles/2026/Dec/How-Off-Grid-Renewables-Can-Increase-Energy-Access-Where-the-Grid-Cannot-Reach",
+      "decision": "deferred",
+      "reason": "Analytical thematic commentary on 2025 off-grid statistics; deferred in favor of the EU's first project-financed e-methane plant in Tampere with concrete capital structure and verified industrial media."
+    }
+  ]
+}

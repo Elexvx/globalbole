@@ -12767,6 +12767,156 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "issue": "2026-12-28",
+      "publishedAt": "2026-12-28",
+      "articles": [
+        {
+          "slug": "esa-bulletinsar-sentinel1-ml-ground-monitoring-2026",
+          "translationKey": "esa-bulletinsar-sentinel1-ml-ground-monitoring-2026",
+          "category": "technology",
+          "title": "欧空局资助的 BulletInSAR 系统正式投入商用：融合哨兵一号雷达与机器学习预警毫米级地表形变",
+          "cover": "/news-media/2026-12-28/esa-bulletinsar-sentinel1-ml-ground-monitoring-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-21",
+              "title": "From space to a safer ground: meet BulletInSAR",
+              "url": "https://commercialisation.esa.int/from-space-to-a-safer-ground-meet-bulletinsar/"
+            },
+            {
+              "date": "2026-11-05",
+              "title": "InCubed-funded terrAIntel becomes fully operational",
+              "url": "https://commercialisation.esa.int/incubed-funded-terraintel-becomes-fully-operational/"
+            }
+          ],
+          "sourceUrls": [
+            "https://commercialisation.esa.int/from-space-to-a-safer-ground-meet-bulletinsar/",
+            "https://commercialisation.esa.int/incubed-funded-terraintel-becomes-fully-operational/"
+          ]
+        },
+        {
+          "slug": "eib-eyath-150m-thessaloniki-water-security-2026",
+          "translationKey": "eib-eyath-150m-thessaloniki-water-security-2026",
+          "category": "innovation",
+          "title": "欧洲投资银行向希腊 EYATH 提供 1.5 亿欧元贷款，加速塞萨洛尼基智慧水务与抗旱管网升级",
+          "cover": "/news-media/2026-12-28/eib-eyath-150m-thessaloniki-water-security-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-21",
+              "title": "EIB provides €150 million to EYATH to modernise water infrastructure and strengthen water security in Thessaloniki",
+              "url": "https://www.eib.org/en/press/all/2026-529-eib-provides-eur150-million-to-eyath-to-modernise-water-infrastructure-and-strengthen-water-security-in-thessaloniki"
+            },
+            {
+              "date": "2026-09-18",
+              "title": "EIB Advisory supports advancing sustainable and resilient water infrastructure in Thessaloniki",
+              "url": "https://www.eib.org/en/press/all/2026-299-eib-advisory-supports-advancing-sustainable-and-resilient-water-infrastructure-in-thessaloniki"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.eib.org/en/press/all/2026-529-eib-provides-eur150-million-to-eyath-to-modernise-water-infrastructure-and-strengthen-water-security-in-thessaloniki",
+            "https://www.eib.org/en/press/all/2026-299-eib-advisory-supports-advancing-sustainable-and-resilient-water-infrastructure-in-thessaloniki"
+          ]
+        },
+        {
+          "slug": "eib-ks-250m-werra-2060-potash-transformation-2026",
+          "translationKey": "eib-ks-250m-werra-2060-potash-transformation-2026",
+          "category": "business",
+          "title": "欧洲投资银行向德国钾盐巨头 K+S 发放 2.5 亿欧元贷款，支持 Werra 2060 绿色工艺转型",
+          "cover": "/news-media/2026-12-28/eib-ks-250m-werra-2060-potash-transformation-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-11",
+              "title": "K+S receives €250 million loan from the European Investment Bank",
+              "url": "https://www.eib.org/en/press/all/2026-496-ks-receives-eur250-million-loan-from-the-european-investment-bank"
+            },
+            {
+              "date": "2026-06-19",
+              "title": "EU Finance Ministers back EIB Group strategy for a stronger, more secure Europe in a more stable world",
+              "url": "https://www.eib.org/en/press/all/2026-204-eu-finance-ministers-back-eib-group-strategy-for-a-stronger-more-secure-europe-in-a-more-stable-world"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.eib.org/en/press/all/2026-496-ks-receives-eur250-million-loan-from-the-european-investment-bank",
+            "https://www.eib.org/en/press/all/2026-204-eu-finance-ministers-back-eib-group-strategy-for-a-stronger-more-secure-europe-in-a-more-stable-world"
+          ]
+        },
+        {
+          "slug": "ilo-fair-recruitment-skills-recognition-corridors-2026",
+          "translationKey": "ilo-fair-recruitment-skills-recognition-corridors-2026",
+          "category": "work-life",
+          "title": "ILO 聚焦跨境公平招聘实操路径：日印菲约多方共议零中介费、雇主尽责与技能互认机制",
+          "cover": "/news-media/2026-12-28/ilo-fair-recruitment-skills-recognition-corridors-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "title": "From principles to practice: ILO webinar explores solutions for fair recruitment of migrant workers",
+              "url": "https://www.ilo.org/resource/news/principles-practice-ilo-webinar-explores-solutions-fair-recruitment-migrant"
+            },
+            {
+              "date": "2026-12-23",
+              "title": "Promoting safe employment pathways and fair recruitment practices (2024–2028)",
+              "url": "https://www.ilo.org/projects-and-partnerships/projects/promoting-safe-employment-pathways-and-fair-recruitment-practices"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/principles-practice-ilo-webinar-explores-solutions-fair-recruitment-migrant",
+            "https://www.ilo.org/projects-and-partnerships/projects/promoting-safe-employment-pathways-and-fair-recruitment-practices"
+          ]
+        },
+        {
+          "slug": "un-wfp-south-sudan-famine-warning-jonglei-2026",
+          "translationKey": "un-wfp-south-sudan-famine-warning-jonglei-2026",
+          "category": "current-affairs",
+          "title": "联合国多机构预警南苏丹琼莱州三县恐于明年 3 月陷入饥荒，创纪录 870 万人面临严重缺粮",
+          "cover": "/news-media/2026-12-28/un-wfp-south-sudan-famine-warning-jonglei-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-27",
+              "title": "'My baby cries day and night': Mothers go hungry as famine threatens South Sudan",
+              "url": "https://news.un.org/en/story/2026/12/1169072"
+            },
+            {
+              "date": "2026-12-21",
+              "title": "Famine projected in three areas of South Sudan by March",
+              "url": "https://news.un.org/en/story/2026/12/1169040"
+            }
+          ],
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/12/1169072",
+            "https://news.un.org/en/story/2026/12/1169040"
+          ]
+        },
+        {
+          "slug": "eib-nordic-ren-gas-60m-tampere-emethane-2026",
+          "translationKey": "eib-nordic-ren-gas-60m-tampere-emethane-2026",
+          "category": "energy",
+          "title": "欧盟首座项目融资电制甲烷工厂落户芬兰坦佩雷：EIB 提供 6000 万欧元贷款支持 Nordic Ren-Gas 建设",
+          "cover": "/news-media/2026-12-28/eib-nordic-ren-gas-60m-tampere-emethane-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-11-20",
+              "title": "Finnish renewable energy producer Nordic Ren-Gas to build e-methane plant in Tampere with EIB loan of €60 million",
+              "url": "https://www.eib.org/en/press/all/2026-428-finnish-renewable-energy-producer-nordic-ren-gas-to-build-e-methane-plant-in-tampere-with-eib-loan-of-eur60-million"
+            },
+            {
+              "date": "2026-11-19",
+              "title": "REN-GAS GREEN LIQUID FUELS PRODUCTION - TAMPERE (Project 20230868)",
+              "url": "https://www.eib.org/en/projects/all/20230868"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.eib.org/en/press/all/2026-428-finnish-renewable-energy-producer-nordic-ren-gas-to-build-e-methane-plant-in-tampere-with-eib-loan-of-eur60-million",
+            "https://www.eib.org/en/projects/all/20230868"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
@@ -12858,7 +13008,7 @@
       "note": "Clarified Audi factory-plan headlines and Kimi K3.1 Pro cybersecurity-benchmark limits across five languages. Only these ten metadata-revised editions receive updatedAt. The other fifteen editions only receive the verified publication timestamp, which is not a substantive content revision. Slugs, article bodies, source links and media remain unchanged."
     }
   ],
-  "lastUpdated": "2026-12-27",
-  "latestIssue": "2026-12-27",
-  "updatedAt": "2026-12-27"
+  "lastUpdated": "2026-12-28",
+  "latestIssue": "2026-12-28",
+  "updatedAt": "2026-12-28"
 }
