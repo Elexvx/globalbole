@@ -226,3 +226,67 @@ test('legacy one-pixel rounding is retained but the locked actual pixel height r
   assert.equal(await inconsistent.restore(f.meta, f.output), false);
   assert.equal(existsSync(f.output), false);
 });
+
+test('hash-verified bytes skip full-pixel decode, but corrupted bytes are still rejected', async t => {
+  const f = await fixture(t);
+  // Truncated AVIF keeps a readable header/dimensions but fails stats():
+  // if restore succeeds for bytes pinned by exact hash, the full decode
+  // was skipped; identity/metadata checks still ran.
+  const pixels = Buffer.alloc(160 * 96 * 3);
+  for (let i = 0; i < pixels.length; i++) pixels[i] = (i * 7) % 251;
+  const full = await sharp(pixels, {raw: {width: 160, height: 96, channels: 3}}).avif({quality: 60, effort: 2}).toBuffer();
+  const truncated = full.subarray(0, Math.floor(full.length / 2));
+  assert.equal((await sharp(truncated).metadata()).width, 160);
+  await assert.rejects(sharp(truncated).stats());
+  const meta = {...f.meta, src: f.meta.src.replace(/\.webp$/, '.avif'), format: 'avif'};
+  const record = {...meta, pixelWidth: 160, pixelHeight: 96, bytes: truncated.length, sha256: hash(truncated)};
+  writeFileSync(f.lockPath, JSON.stringify({...f.lock, assets: [record]}));
+  const output = path.join(f.rootDir, 'public', meta.src);
+  const response = body => new Response(body, {headers: {'content-type': 'image/avif'}});
+  const cache = createImageBuildCache({...f, fetchImpl: async () => response(truncated)});
+  assert.equal(await cache.restore(meta, output), true);
+  assert.ok(readFileSync(output).equals(truncated));
+  // Same length, one flipped byte: hash no longer matches the pinned
+  // record, so the corrupted asset is rejected and never installed.
+  rmSync(output); rmSync(path.join(f.rootDir, '.next'), {recursive: true, force: true});
+  const corrupted = Buffer.from(truncated); corrupted[Math.floor(corrupted.length / 2)] ^= 0xff;
+  const rejecting = createImageBuildCache({...f, log: () => {}, fetchImpl: async () => response(corrupted)});
+  assert.equal(await rejecting.restore(meta, output), false);
+  assert.equal(existsSync(output), false); assert.equal(rejecting.stats.remoteRestored, 0);
+});
+
+test('acceptExisting distinguishes hash-verified, legacy and mismatched existing output', async t => {
+  const f = await fixture(t);
+  mkdirSync(path.dirname(f.output), {recursive: true});
+  const cache = createImageBuildCache({...f, fetchImpl: async () => f.response()});
+  writeFileSync(f.output, f.bytes);
+  assert.equal(cache.acceptExisting(f.meta, f.output), 'verified');
+  writeFileSync(f.output, Buffer.from('corrupt'));
+  assert.equal(cache.acceptExisting(f.meta, f.output), false);
+  // No pinned record and no sidecar: legacy output must still be fully
+  // decoded by the caller before reuse.
+  rmSync(f.lockPath);
+  const legacy = createImageBuildCache({...f, remote: false});
+  assert.equal(legacy.acceptExisting(f.meta, f.output), 'legacy');
+});
+
+test('prime downloads with sixteen bounded network readers', async t => {
+  const f = await fixture(t);
+  const metas = []; const assets = [];
+  for (let i = 0; i < 24; i++) {
+    const fingerprint = hash('encoder fixture ' + i);
+    const meta = {...f.meta, fingerprint, src: `/optimized-assets/fixture${i}-${fingerprint.slice(0, 12)}-160.webp`};
+    metas.push(meta);
+    assets.push({...meta, pixelWidth: 160, pixelHeight: 96, bytes: f.bytes.length, sha256: hash(f.bytes)});
+  }
+  writeFileSync(f.lockPath, JSON.stringify({...f.lock, assets}));
+  let inFlight = 0; let peak = 0; let calls = 0;
+  const cache = createImageBuildCache({...f, fetchImpl: async () => {
+    calls++; peak = Math.max(peak, ++inFlight);
+    await new Promise(resolve => setTimeout(resolve, 25));
+    inFlight--; return f.response();
+  }});
+  await cache.prime(metas);
+  assert.equal(calls, 24); assert.equal(cache.stats.remoteRestored, 24);
+  assert.ok(peak > 8 && peak <= 16, `prime peak concurrency ${peak} must exceed the old 8 and stay within 16`);
+});

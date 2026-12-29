@@ -272,7 +272,7 @@ test('November4 preserves 595 earlier editions, all historical records and prote
   const optimizer = publishedOptimizer.replace(approvedNov5AvifAddition, '');
   assert.equal(optimizer.split(approvedOptimizerAddition).length, 2, 'exact reviewed November 4 quality block appears once');
   assert.ok(optimizer.includes('const photoAvifQuality = {\n' + approvedOptimizerAddition));
-  assert.equal(digest(optimizer.replace(approvedOptimizerAddition, '')), '4541c29519997ae03a1ae1472bc164beb65fa1f5cb255b1f7cd765947e4c72e0', 'all prior optimizer behavior, defaults and encoder settings unchanged');
+  assert.equal(digest(optimizer.replace(approvedOptimizerAddition, '')), '08d3245756284bdfefb626ae49608c38c782d85302d1252a0059bfda3f3cc18b', 'all prior optimizer behavior, defaults and encoder settings unchanged');
   for (const [label, files, expected] of protectedGroups) {
     assert.equal(digest(files.map(file => `${file}\0${digest(originalProtectedBytes(file))}\n`).join('')), expected, `${label}: all baseline files preserved`);
   }

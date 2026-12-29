@@ -63,9 +63,9 @@ test('October31 media retain cover/body reuse, visible AI disclosure and exact o
 const repairBaseline={
   ".vercel_build_output/config/build.json": "1980a6f25e7fa065bc6e1648be9fe5decc50d69bc84782db2fbe36bb9bd2502e",
   "content/image-cache-lock.json": "da06021ad94081a33c69f7e40d95f1504909599c4a460a2bdd3f2118384b9e5c",
-  "scripts/image-build-cache.mjs": "16f7baa4a5d99d09a5e32b1554cad46f1f943f984eef1c6a68ddf3b1e886270a",
-  "scripts/optimize-images.mjs": "4541c29519997ae03a1ae1472bc164beb65fa1f5cb255b1f7cd765947e4c72e0",
-  "tests/image-build-cache.test.mjs": "dbcddeae08c969b1eeb993f9c90ec1e753bfc9a9fe6139ec183c97b4504a60a5"
+  "scripts/image-build-cache.mjs": "457e822867431cab4bd7bfd21a7cc825299e62d50c463d4d967cb3cb5705a5dd",
+  "scripts/optimize-images.mjs": "08d3245756284bdfefb626ae49608c38c782d85302d1252a0059bfda3f3cc18b",
+  "tests/image-build-cache.test.mjs": "e6aad064d3f8df7dac3d4e717267c38088a2af285072895bbb181a272848f3e4"
 };
 // Only the reviewed November 4 exact-path quality entries may extend this repair baseline.
 const approvedNov4AvifAddition = "  // November 4: reviewed full-frame equipment, circuitry, faces and solar-panel detail.\n  \"/news-media/2026-11-04/reid-gardner-bess-2025-chiocciola.jpg\": 59,\n  \"/news-media/2026-11-04/printed-circuit-boards-2024-img4512.jpg\": 61,\n  \"/news-media/2026-11-04/first-source-job-fair-2014-mscala.jpg\": 62,\n  \"/news-media/2026-11-04/eichelbuck-landfill-solar-2019-schwarzkopf.jpg\": 61,\n";

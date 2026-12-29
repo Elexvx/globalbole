@@ -55,10 +55,21 @@ export function createImageBuildCache({rootDir, fetchImpl = globalThis.fetch,
     finally { rmSync(temporary, {force: true}); }
   }
   async function valid(bytes, meta, record) {
+    // Identity plus exact byte count and SHA-256 against the pinned/sidecar
+    // record is the integrity proof: bytes that match the record hash are
+    // byte-identical to the asset that was verified when the record was
+    // pinned/stored, so a full-pixel sharp stats() decode adds no assurance
+    // and dominated warm-cache time. Metadata dimensions are still checked
+    // so a record can never bless a different decoded size/format. Anything
+    // whose hash differs (corruption, truncation, substitution) is rejected
+    // above before sharp is involved.
     if (!bytes.length || bytes.length > maximumBytes || !sameIdentity(meta, record) ||
-      bytes.length !== record.bytes || digest(bytes) !== record.sha256) return false;
+      bytes.length !== record.bytes) return false;
+    const sha256 = digest(bytes);
+    if (sha256 !== record.sha256) return false;
     const pinned = entries.get(meta.src);
-    if (pinned && sameIdentity(meta, pinned) && digest(bytes) !== pinned.sha256) return false;
+    if (pinned && sameIdentity(meta, pinned) &&
+      (bytes.length !== pinned.bytes || sha256 !== pinned.sha256)) return false;
     try {
       const data = await sharp(bytes).metadata();
       if (data.format !== (meta.format === 'avif' ? 'heif' : meta.format) ||
@@ -67,7 +78,6 @@ export function createImageBuildCache({rootDir, fetchImpl = globalThis.fetch,
         Math.abs(data.height - meta.height) > 1) return false;
       if (pinned && sameIdentity(meta, pinned) &&
         (data.width !== pinned.pixelWidth || data.height !== pinned.pixelHeight)) return false;
-      await sharp(bytes).stats(); // A readable header is insufficient for truncated files.
       return true;
     } catch { return false; }
   }
@@ -133,24 +143,34 @@ export function createImageBuildCache({rootDir, fetchImpl = globalThis.fetch,
   }
   return {
     stats,
+    // 'verified': identity + bytes + SHA-256 match a pinned/sidecar record,
+    // so the caller may skip full-pixel decode. 'legacy': no record exists,
+    // so the caller must still fully decode before reusing. false: a record
+    // exists and the existing output does not match it; never reuse.
     acceptExisting(meta, output) {
       const pinned = entries.get(meta.src);
       if (pinned) {
         const bytes = readFileSync(output);
-        return sameIdentity(meta, pinned) && bytes.length === pinned.bytes && digest(bytes) === pinned.sha256;
+        return sameIdentity(meta, pinned) && bytes.length === pinned.bytes && digest(bytes) === pinned.sha256
+          ? 'verified' : false;
       }
       const files = names(meta);
       if (files && existsSync(files.sidecar)) {
         try {
           const record = JSON.parse(readFileSync(files.sidecar, 'utf8'));
           const bytes = readFileSync(output);
-          return sameIdentity(meta, record) && bytes.length === record.bytes && digest(bytes) === record.sha256;
+          return sameIdentity(meta, record) && bytes.length === record.bytes && digest(bytes) === record.sha256
+            ? 'verified' : false;
         } catch { return false; }
       }
-      return true; // Legacy local output without a pinned record still gets full decode validation.
+      return 'legacy';
     },
     async prime(descriptors) {
-      // Eight bounded network readers, separate from the unchanged <=4 encoders.
+      // Sixteen bounded network readers (network-bound, not CPU-bound),
+      // separate from the unchanged <=4 encoders. The 8-minute budget is a
+      // cap, not a target, so it stays: with 16 readers the pinned set
+      // (~1382 assets) finishes well inside it, and a hung origin still
+      // cannot stall the build past the deadline.
       let next = 0;
       const candidates = descriptors.filter(meta => {
         const files = names(meta);
@@ -162,7 +182,7 @@ export function createImageBuildCache({rootDir, fetchImpl = globalThis.fetch,
       async function worker() {
         while (next < candidates.length && !remoteDisabled && now() < deadline) await download(candidates[next++]);
       }
-      await Promise.all(Array.from({length: Math.min(8, candidates.length)}, worker));
+      await Promise.all(Array.from({length: Math.min(16, candidates.length)}, worker));
     },
     async restore(meta, output) {
       let bytes = await localBytes(meta);

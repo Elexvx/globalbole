@@ -152,12 +152,17 @@ export async function optimizeImages({rootDir = process.cwd(), concurrency = ima
             damagedExisting = true;
             try {
               const cached = await sharp(output).metadata();
-              if (cache.acceptExisting(descriptor, output) && cached.format === (format === "avif" ? "heif" : format) &&
+              const acceptance = cache.acceptExisting(descriptor, output);
+              if (acceptance && cached.format === (format === "avif" ? "heif" : format) &&
                   cached.width === target && cached.height > 0 &&
                   Math.abs(cached.height - height * target / width) <= 1) {
-                // Metadata alone can succeed for truncated files left by the old
-                // direct-write pipeline. Decode all pixels before reusing them.
-                await sharp(output).stats();
+                // Hash-verified against a pinned/sidecar record: byte-identical
+                // to the verified asset, so skip the full-pixel decode.
+                // Legacy output with no record: metadata alone can succeed for
+                // truncated files left by the old direct-write pipeline, so
+                // decode all pixels before reusing (remember() then records
+                // its hash, making later builds take the verified path).
+                if (acceptance === "legacy") await sharp(output).stats();
                 await cache.remember(descriptor, output);
                 return;
               }
