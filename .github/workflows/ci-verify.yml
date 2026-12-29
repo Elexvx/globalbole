@@ -40,7 +40,7 @@ jobs:
           node-version: "22.15.0"
           cache: "npm"
 
-- name: Cache optimized image derivatives
+      - name: Cache optimized image derivatives
         uses: actions/cache@v4
         with:
           path: .next/cache/globalbole-images
