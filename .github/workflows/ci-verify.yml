@@ -28,7 +28,7 @@ jobs:
   verify-and-build:
     name: Test, Build & Audit Static Export
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
 
     steps:
       - name: Checkout repository
@@ -40,6 +40,12 @@ jobs:
           node-version: "22.15.0"
           cache: "npm"
 
+- name: Cache optimized image derivatives
+        uses: actions/cache@v4
+        with:
+          path: .next/cache/globalbole-images
+          key: ${{ runner.os }}-globalbole-images-${{ hashFiles('public/**', 'content/**') }}
+          restore-keys: ${{ runner.os }}-globalbole-images-
       - name: Install dependencies
         run: npm ci
 
