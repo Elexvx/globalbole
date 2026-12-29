@@ -1,0 +1,91 @@
+{
+  "issue": "2026-12-29",
+  "reviewedAt": "2026-12-29",
+  "screenedCount": 8,
+  "publishedCount": 6,
+  "deferredCount": 2,
+  "published": [
+    {
+      "slug": "cern-hearts-heavy-ion-space-radiation-testing-2026",
+      "category": "technology",
+      "title": "CERN Completes Third HEARTS High-Energy Heavy-Ion Radiation Campaign for Space and Edge-AI Electronics",
+      "cover": "/news-media/2026-12-29/cern-hearts-heavy-ion-space-radiation-testing-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://home.cern/third-hearts-radiation-testing-campaign-successfully-completed-at-cern/",
+        "https://home.cern/love-air-cerns-hearts-facility/"
+      ]
+    },
+    {
+      "slug": "cern-atlas-higgs-dimuon-decay-mass-2026",
+      "category": "innovation",
+      "title": "ATLAS Reaches 4.3-Sigma Significance in Rare Higgs-to-Dimuon Decay, Tightening Tests on the Origin of Mass",
+      "cover": "/news-media/2026-12-29/cern-atlas-higgs-dimuon-decay-mass-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/",
+        "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+      ]
+    },
+    {
+      "slug": "eib-villeurbanne-70m-urban-regeneration-2026",
+      "category": "business",
+      "title": "EIB Backs Villeurbanne with €70 Million Framework Loan to Anchor €159 Million Urban Climate Upgrade",
+      "cover": "/news-media/2026-12-29/eib-villeurbanne-70m-urban-regeneration-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://www.eib.org/en/press/all/2026-533-villeurbanne-et-la-banque-europeenne-d-investissement-annoncent-un-partenariat-de-70-meur-pour-soutenir-la-transformation-de-la-ville",
+        "https://www.eib.org/fr/press/all/2026-528-france-bred-banque-populaire-and-the-eib-group-to-mobilise-eur245-million-for-businesses"
+      ]
+    },
+    {
+      "slug": "ilo-asia-inclusive-labour-youth-employment-2026",
+      "category": "work-life",
+      "title": "Philippines, Cambodia, and Uzbekistan Co-Design Evidence-Based Youth Employment and Social Protection Plans in Manila",
+      "cover": "/news-media/2026-12-29/ilo-asia-inclusive-labour-youth-employment-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://www.ilo.org/resource/news/philippines-cambodia-and-uzbekistan-co-design-solutions-inclusive-labour",
+        "https://www.ilo.org/publications/impact-active-labour-market-programmes-youth"
+      ]
+    },
+    {
+      "slug": "un-afghanistan-humanitarian-crisis-outlook-2027-2026",
+      "category": "current-affairs",
+      "title": "UN Warns Afghanistan's Extreme Humanitarian Needs Will Surge 30% in 2027 Amid Aid Shortfalls and Mass Returns",
+      "cover": "/news-media/2026-12-29/un-afghanistan-humanitarian-crisis-outlook-2027-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://news.un.org/en/story/2026/12/1169082",
+        "https://news.un.org/en/story/2026/12/1169027"
+      ]
+    },
+    {
+      "slug": "eib-iberdrola-310m-green-electrification-2026",
+      "category": "energy",
+      "title": "EIB Approves Up to €310 Million in Green Financing for Iberdrola to Electrify Industry, Ports, and Solar Communities",
+      "cover": "/news-media/2026-12-29/eib-iberdrola-310m-green-electrification-2026.jpg",
+      "mediaKind": "official_editorial_photo",
+      "sources": [
+        "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal",
+        "https://www.iberdrola.com/press-room/news/detail/eib-310-million-green-euros-financing-iberdrola-electrification-europe"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "slug": "eib-chu-grenoble-alpes-175m-hospital-modernisation-2026",
+      "category": "business",
+      "title": "Le CHU Grenoble Alpes et la BEI signent un accord de partenariat de 175 millions d'euros pour moderniser l'hôpital Michallon",
+      "sourceURL": "https://www.eib.org/en/press/all/2026-534-le-chu-grenoble-alpes-et-la-bei-signent-un-accord-de-partenariat-de-175-millions-d-euros-pour-moderniser-l-hopital-michallon",
+      "reason": "Deferred to keep geographic and institutional balance across the 6 desks, as Villeurbanne €70M already covers EIB French public-sector financing in this issue."
+    },
+    {
+      "slug": "cern-sndlhc-neutrino-silicon-tracker-upgrade-2026",
+      "category": "innovation",
+      "title": "SND@LHC experiment set to push the neutrino frontier",
+      "sourceURL": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/",
+      "reason": "Deferred as a standalone story to avoid three CERN articles in one issue; integrated as a companion reference inside the ATLAS Higgs-to-dimuon report."
+    }
+  ]
+}

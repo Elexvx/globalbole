@@ -12917,6 +12917,156 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-29",
+      "publishedAt": "2026-12-29",
+      "articles": [
+        {
+          "slug": "cern-hearts-heavy-ion-space-radiation-testing-2026",
+          "translationKey": "cern-hearts-heavy-ion-space-radiation-testing-2026",
+          "category": "technology",
+          "title": "欧洲核子研究中心完成第三轮 HEARTS 高能重离子辐射测试，强化欧洲航天与星载 AI 电子器件验证能力",
+          "cover": "/news-media/2026-12-29/cern-hearts-heavy-ion-space-radiation-testing-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-01",
+              "title": "Third HEARTS radiation-testing campaign successfully completed at CERN",
+              "url": "https://home.cern/third-hearts-radiation-testing-campaign-successfully-completed-at-cern/"
+            },
+            {
+              "date": "2026-02-12",
+              "title": "Love is in the air at CERN's HEARTS facility",
+              "url": "https://home.cern/love-air-cerns-hearts-facility/"
+            }
+          ],
+          "sourceUrls": [
+            "https://home.cern/third-hearts-radiation-testing-campaign-successfully-completed-at-cern/",
+            "https://home.cern/love-air-cerns-hearts-facility/"
+          ]
+        },
+        {
+          "slug": "cern-atlas-higgs-dimuon-decay-mass-2026",
+          "translationKey": "cern-atlas-higgs-dimuon-decay-mass-2026",
+          "category": "innovation",
+          "title": "ATLAS 合作组发布迄今最精确希格斯玻色子双缪子衰变测量：显著性达 4.3 倍标准差，逼近 5σ 发现门槛",
+          "cover": "/news-media/2026-12-29/cern-atlas-higgs-dimuon-decay-mass-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-08",
+              "title": "ATLAS strengthens the case for the origin of mass",
+              "url": "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/"
+            },
+            {
+              "date": "2026-11-13",
+              "title": "SND@LHC experiment set to push the neutrino frontier",
+              "url": "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+            }
+          ],
+          "sourceUrls": [
+            "https://home.cern/atlas-strengthens-the-case-for-the-origin-of-mass/",
+            "https://home.cern/sndlhc-experiment-set-to-push-the-neutrino-frontier/"
+          ]
+        },
+        {
+          "slug": "eib-villeurbanne-70m-urban-regeneration-2026",
+          "translationKey": "eib-villeurbanne-70m-urban-regeneration-2026",
+          "category": "business",
+          "title": "欧洲投资银行向法国维勒班提供 7000 万欧元框架贷款，撬动 1.59 亿欧元城市更新与气候适应投资",
+          "cover": "/news-media/2026-12-29/eib-villeurbanne-70m-urban-regeneration-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "title": "Villeurbanne et la Banque européenne d'investissement annoncent un partenariat de 70 M€ pour soutenir la transformation de la ville",
+              "url": "https://www.eib.org/en/press/all/2026-533-villeurbanne-et-la-banque-europeenne-d-investissement-annoncent-un-partenariat-de-70-meur-pour-soutenir-la-transformation-de-la-ville"
+            },
+            {
+              "date": "2026-12-21",
+              "title": "France : BRED Banque Populaire et le Groupe BEI vont mobiliser 245 millions d'euros pour les entreprises",
+              "url": "https://www.eib.org/fr/press/all/2026-528-france-bred-banque-populaire-and-the-eib-group-to-mobilise-eur245-million-for-businesses"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.eib.org/en/press/all/2026-533-villeurbanne-et-la-banque-europeenne-d-investissement-annoncent-un-partenariat-de-70-meur-pour-soutenir-la-transformation-de-la-ville",
+            "https://www.eib.org/fr/press/all/2026-528-france-bred-banque-populaire-and-the-eib-group-to-mobilise-eur245-million-for-businesses"
+          ]
+        },
+        {
+          "slug": "ilo-asia-inclusive-labour-youth-employment-2026",
+          "translationKey": "ilo-asia-inclusive-labour-youth-employment-2026",
+          "category": "work-life",
+          "title": "菲律宾、柬埔寨与乌兹别克斯坦在马尼拉联合设计包容性青年就业方案：打通技能培训与社会保障衔接",
+          "cover": "/news-media/2026-12-29/ilo-asia-inclusive-labour-youth-employment-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-11",
+              "title": "The Philippines, Cambodia and Uzbekistan co-design solutions for inclusive labour markets and youth employment",
+              "url": "https://www.ilo.org/resource/news/philippines-cambodia-and-uzbekistan-co-design-solutions-inclusive-labour"
+            },
+            {
+              "date": "2026-12-11",
+              "title": "The Impact of Active Labour Market Programmes on Youth",
+              "url": "https://www.ilo.org/publications/impact-active-labour-market-programmes-youth"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/philippines-cambodia-and-uzbekistan-co-design-solutions-inclusive-labour",
+            "https://www.ilo.org/publications/impact-active-labour-market-programmes-youth"
+          ]
+        },
+        {
+          "slug": "un-afghanistan-humanitarian-crisis-outlook-2027-2026",
+          "translationKey": "un-afghanistan-humanitarian-crisis-outlook-2027-2026",
+          "category": "current-affairs",
+          "title": "联合国预警阿富汗 2027 年人道危机进一步恶化：超 1600 万人需援助，极端多重需求人口激增三成",
+          "cover": "/news-media/2026-12-29/un-afghanistan-humanitarian-crisis-outlook-2027-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-28",
+              "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+              "url": "https://news.un.org/en/story/2026/12/1169082"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Afghanistan: 'More and more children are going to die' as clinics close",
+              "url": "https://news.un.org/en/story/2026/12/1169027"
+            }
+          ],
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/12/1169082",
+            "https://news.un.org/en/story/2026/12/1169027"
+          ]
+        },
+        {
+          "slug": "eib-iberdrola-310m-green-electrification-2026",
+          "translationKey": "eib-iberdrola-310m-green-electrification-2026",
+          "category": "energy",
+          "title": "欧洲投资银行批准最高 3.1 亿欧元绿色融资支持伊维尔德罗拉，加速西意葡工业供热与港口电气化",
+          "cover": "/news-media/2026-12-29/eib-iberdrola-310m-green-electrification-2026.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-23",
+              "title": "EIB approves up to €310 million in green financing for Iberdrola to accelerate electrification in Spain, Italy and Portugal",
+              "url": "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal"
+            },
+            {
+              "date": "2026-12-23",
+              "title": "The EIB approves a green financing line of up to 310 million euros to Iberdrola to accelerate electrification in several European countries",
+              "url": "https://www.iberdrola.com/press-room/news/detail/eib-310-million-green-euros-financing-iberdrola-electrification-europe"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.eib.org/en/press/all/2026-535-eib-approves-up-to-eur310-million-in-green-financing-for-iberdrola-to-accelerate-electrification-in-spain-italy-and-portugal",
+            "https://www.iberdrola.com/press-room/news/detail/eib-310-million-green-euros-financing-iberdrola-electrification-europe"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
