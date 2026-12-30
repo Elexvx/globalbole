@@ -13067,6 +13067,156 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-30",
+      "publishedAt": "2026-12-30",
+      "articles": [
+        {
+          "slug": "cern-iris-ai-sustainability-research-infrastructures-2026",
+          "translationKey": "cern-iris-ai-sustainability-research-infrastructures-2026",
+          "category": "technology",
+          "title": "CERN 启动 500 万欧元 iRIS 计划：用人工智能重塑大科学装置绿色运维",
+          "cover": "/news-media/2026-12-30/cern-iris-ai-sustainability-research-infrastructures-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-11-25",
+              "title": "How AI-powered solutions could make research infrastructures more sustainable",
+              "url": "https://home.cern/how-ai-powered-solutions-could-make-research-infrastructures-more-sustainable/"
+            },
+            {
+              "date": "2026-03-25",
+              "title": "13 new projects at CERN funded by Europe in 2026",
+              "url": "https://home.cern/13-new-projects-cern-funded-europe-2026/"
+            }
+          ],
+          "sourceUrls": [
+            "https://home.cern/how-ai-powered-solutions-could-make-research-infrastructures-more-sustainable/",
+            "https://home.cern/13-new-projects-cern-funded-europe-2026/"
+          ]
+        },
+        {
+          "slug": "esa-dcubed-series-a-plus-27m-space-manufacturing-2026",
+          "translationKey": "esa-dcubed-series-a-plus-27m-space-manufacturing-2026",
+          "category": "innovation",
+          "title": "从欧航局孵化器走出：慕尼黑航天企 Dcubed 完成 2720 万欧元 A+ 轮融资冲刺在轨制造",
+          "cover": "/news-media/2026-12-30/esa-dcubed-series-a-plus-27m-space-manufacturing-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "title": "How Dcubed grew from incubation to a €27.2 million financing round with the ESA Investor Network support",
+              "url": "https://commercialisation.esa.int/how-dcubed-grew-from-incubation-to-a-e27-2-million-financing-round-with-the-esa-investor-network-support/"
+            },
+            {
+              "date": "2026-12-14",
+              "title": "ESA Ventures and Financing Office announces new Investor Network signatories",
+              "url": "https://commercialisation.esa.int/esa-ventures-and-financing-office-announces-new-investor-network-signatories/"
+            }
+          ],
+          "sourceUrls": [
+            "https://commercialisation.esa.int/how-dcubed-grew-from-incubation-to-a-e27-2-million-financing-round-with-the-esa-investor-network-support/",
+            "https://commercialisation.esa.int/esa-ventures-and-financing-office-announces-new-investor-network-signatories/"
+          ]
+        },
+        {
+          "slug": "ebrd-first-sub-saharan-africa-loan-syndication-yas-2026",
+          "translationKey": "ebrd-first-sub-saharan-africa-loan-syndication-yas-2026",
+          "category": "business",
+          "title": "欧洲复兴开发银行完成撒哈拉以南非洲首笔银团贷款，撬动 5000 万欧元投向塞内加尔与肯尼亚数字基建",
+          "cover": "/news-media/2026-12-30/ebrd-first-sub-saharan-africa-loan-syndication-yas-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-21",
+              "title": "EBRD completes first loan syndication in sub-Saharan Africa",
+              "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html"
+            },
+            {
+              "date": "2026-12-07",
+              "title": "IFC's SEK 1 Billion 7-Year Green Bond Spotlights the Importance of Investing in Resilience",
+              "url": "https://www.worldbank.org/en/news/press-release/2026/12/07/ifc-s-sek-1-billion-7-year-green-bond-spotlights-the-importance-of-investing-in-re"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html",
+            "https://www.worldbank.org/en/news/press-release/2026/12/07/ifc-s-sek-1-billion-7-year-green-bond-spotlights-the-importance-of-investing-in-re"
+          ]
+        },
+        {
+          "slug": "ilo-eu-china-social-protection-just-green-transition-2026",
+          "translationKey": "ilo-eu-china-social-protection-just-green-transition-2026",
+          "category": "work-life",
+          "title": "中欧社会保障国际会议在北京举行：国际劳工组织携手探讨绿色公正转型下的劳动者兜底机制",
+          "cover": "/news-media/2026-12-30/ilo-eu-china-social-protection-just-green-transition-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-07",
+              "title": "EU and China explore social protection solutions for a just green transition",
+              "url": "https://www.ilo.org/resource/news/eu-and-china-explore-social-protection-solutions-just-green-transition"
+            },
+            {
+              "date": "2026-12-09",
+              "title": "Paving the way to decent work for overseas Indian care workers",
+              "url": "https://www.ilo.org/resource/news/paving-way-decent-work-overseas-indian-care-workers"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/eu-and-china-explore-social-protection-solutions-just-green-transition",
+            "https://www.ilo.org/resource/news/paving-way-decent-work-overseas-indian-care-workers"
+          ]
+        },
+        {
+          "slug": "un-yemen-displacement-gaza-rains-who-funding-crisis-2026",
+          "translationKey": "un-yemen-displacement-gaza-rains-who-funding-crisis-2026",
+          "category": "current-affairs",
+          "title": "联合国警报：也门流离失所人数突破 45 万、加沙暴雨冲击安置点，东地中海卫生援助面临严峻资金缺口",
+          "cover": "/news-media/2026-12-30/un-yemen-displacement-gaza-rains-who-funding-crisis-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-29",
+              "title": "UN responds to escalating humanitarian crises in Yemen and Gaza amid acute regional health funding shortfalls",
+              "url": "https://news.un.org/en/story/2026/12/1169087"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "UN rights chief warns of humanitarian catastrophe in besieged Taiz",
+              "url": "https://news.un.org/en/story/2026/12/1169020"
+            }
+          ],
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/12/1169087",
+            "https://news.un.org/en/story/2026/12/1169020"
+          ]
+        },
+        {
+          "slug": "eib-200m-eam-electricity-grid-expansion-germany-2026",
+          "translationKey": "eib-200m-eam-electricity-grid-expansion-germany-2026",
+          "category": "energy",
+          "title": "欧洲投资银行提供 2 亿欧元贷款，助力德国中部公用事业公司 EAM 扩建现代化配电网",
+          "cover": "/news-media/2026-12-30/eib-200m-eam-electricity-grid-expansion-germany-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-14",
+              "title": "European Investment Bank provides €200 million to finance EAM's electricity grid expansion",
+              "url": "https://www.eib.org/en/press/all/2026-504-european-investment-bank-provides-eur200-million-to-finance-eam-s-electricity-grid-expansion"
+            },
+            {
+              "date": "2026-12-24",
+              "title": "How Off-Grid Renewables Can Increase Energy Access Where the Grid Cannot Reach",
+              "url": "https://www.irena.org/News/articles/2026/Dec/How-Off-Grid-Renewables-Can-Increase-Energy-Access-Where-the-Grid-Cannot-Reach"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.eib.org/en/press/all/2026-504-european-investment-bank-provides-eur200-million-to-finance-eam-s-electricity-grid-expansion",
+            "https://www.irena.org/News/articles/2026/Dec/How-Off-Grid-Renewables-Can-Increase-Energy-Access-Where-the-Grid-Cannot-Reach"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
