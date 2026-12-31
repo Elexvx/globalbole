@@ -13217,6 +13217,156 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2026-12-31",
+      "publishedAt": "2026-12-31",
+      "articles": [
+        {
+          "slug": "esa-metop-sg-b1-ariane-6-fairing-polar-weather-2026",
+          "translationKey": "esa-metop-sg-b1-ariane-6-fairing-polar-weather-2026",
+          "category": "technology",
+          "title": "欧空局完成 MetOp-SG-B1 气象卫星整流罩封装，阿丽亚娜 6 号待命发往极地轨道",
+          "cover": "/news-media/2026-12-31/esa-metop-sg-b1-ariane-6-fairing-polar-weather-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-15",
+              "title": "MetOp Second Generation-B1 sealed in rocket fairing",
+              "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "MetOp Second Generation",
+              "url": "https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-second-generation-b1-sealed-in-rocket-fairing",
+            "https://www.esa.int/missions/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation"
+          ]
+        },
+        {
+          "slug": "iaea-lise-meitner-iter-cadarache-fusion-leadership-2026",
+          "translationKey": "iaea-lise-meitner-iter-cadarache-fusion-leadership-2026",
+          "category": "innovation",
+          "title": "国际原子能机构在法完成 2026 年收官核能项目访学，聚焦 ITER 聚变工程与全球 800 亿美元商业化挑战",
+          "cover": "/news-media/2026-12-31/iaea-lise-meitner-iter-cadarache-fusion-leadership-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "title": "France Hosts Final IAEA Lise Meitner Programme Visit of 2026",
+              "url": "https://www.iaea.org/newscenter/news/france-hosts-final-iaea-lise-meitner-programme-visit-of-2026"
+            },
+            {
+              "date": "2026-11-12",
+              "title": "World Fusion Outlook 2026: AI, the US $80 Billion Financing Challenge and Future Deployment Scenarios",
+              "url": "https://www.iaea.org/newscenter/news/world-fusion-outlook-2026-ai-the-us-80-billion-financing-challenge-and-future-deployment-scenarios"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.iaea.org/newscenter/news/france-hosts-final-iaea-lise-meitner-programme-visit-of-2026",
+            "https://www.iaea.org/newscenter/news/world-fusion-outlook-2026-ai-the-us-80-billion-financing-challenge-and-future-deployment-scenarios"
+          ]
+        },
+        {
+          "slug": "eib-caixabank-134b-spanish-sme-securitisation-2026",
+          "translationKey": "eib-caixabank-134b-spanish-sme-securitisation-2026",
+          "category": "business",
+          "title": "欧投行集团携手凯克萨银行开展 6.91 亿欧元证券化交易，撬动 13.4 亿欧元西班牙中小企业信贷",
+          "cover": "/news-media/2026-12-31/eib-caixabank-134b-spanish-sme-securitisation-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-11",
+              "title": "EIB Group and CaixaBank mobilise €1.34 billion in new financing to support SMEs and midcaps in Spain",
+              "url": "https://www.eib.org/en/press/all/2026-495-eib-group-and-caixabank-mobilise-eur1-34-billion-in-new-financing-to-support-smes-and-midcaps-in-spain"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "Spanish firms demonstrate strong investment momentum and prioritise expanding production capacity, EIB Group Investment Survey 2026 finds",
+              "url": "https://www.eib.org/en/press/all/2026-517-las-empresas-espanolas-destacan-por-su-dinamismo-inversor-y-apuestan-por-ampliar-su-capacidad-productiva-segun-la-encuesta-de-inversion-2026-del-grupo-bei"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.eib.org/en/press/all/2026-495-eib-group-and-caixabank-mobilise-eur1-34-billion-in-new-financing-to-support-smes-and-midcaps-in-spain",
+            "https://www.eib.org/en/press/all/2026-517-las-empresas-espanolas-destacan-por-su-dinamismo-inversor-y-apuestan-por-ampliar-su-capacidad-productiva-segun-la-encuesta-de-inversion-2026-del-grupo-bei"
+          ]
+        },
+        {
+          "slug": "ilo-mongolia-digital-employment-contracts-ebusiness-2026",
+          "translationKey": "ilo-mongolia-digital-employment-contracts-ebusiness-2026",
+          "category": "work-life",
+          "title": "国际劳工组织助力蒙古国上线 11 类电子劳动合同，推动非正规就业加速纳入法治保障",
+          "cover": "/news-media/2026-12-31/ilo-mongolia-digital-employment-contracts-ebusiness-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-30",
+              "title": "ILO supports the introduction of digital employment contracts in Mongolia",
+              "url": "https://www.ilo.org/resource/news/ilo-supports-introduction-digital-employment-contracts-mongolia"
+            },
+            {
+              "date": "2026-06-22",
+              "title": "Mongolia launches upgraded digital platform to support formalization",
+              "url": "https://www.ilo.org/resource/news/mongolia-launches-upgraded-digital-platform-support-formalization"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ilo.org/resource/news/ilo-supports-introduction-digital-employment-contracts-mongolia",
+            "https://www.ilo.org/resource/news/mongolia-launches-upgraded-digital-platform-support-formalization"
+          ]
+        },
+        {
+          "slug": "un-guterres-farewell-catherine-pollard-caretaker-sg-2026",
+          "translationKey": "un-guterres-farewell-catherine-pollard-caretaker-sg-2026",
+          "category": "current-affairs",
+          "title": "古特雷斯告别联合国十年任期，凯瑟琳·波拉德元旦起就任首位女性代理秘书长",
+          "cover": "/news-media/2026-12-31/un-guterres-farewell-catherine-pollard-caretaker-sg-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-30",
+              "title": "UN chief lays wreath in honour of fallen UN personnel and bids farewell to staff at the close of his tenure",
+              "url": "https://news.un.org/en/story/2026/12/1169091"
+            },
+            {
+              "date": "2026-12-23",
+              "title": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+              "url": "https://news.un.org/en/story/2026/12/1169065"
+            }
+          ],
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/12/1169091",
+            "https://news.un.org/en/story/2026/12/1169065"
+          ]
+        },
+        {
+          "slug": "ebrd-eu-romania-88mw-battery-energy-storage-2026",
+          "translationKey": "ebrd-eu-romania-88mw-battery-energy-storage-2026",
+          "category": "energy",
+          "title": "欧洲复兴开发银行联合欧盟融资 2340 万欧元，支持罗马尼亚建设 88 兆瓦独立电池储能电站",
+          "cover": "/news-media/2026-12-31/ebrd-eu-romania-88mw-battery-energy-storage-2026-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-22",
+              "title": "EBRD and EU boost Romania's energy storage capacity",
+              "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-boost-romania-s-energy-storage-capacity.html"
+            },
+            {
+              "date": "2026-06-04",
+              "title": "EBRD backs large-scale battery storage project in Romania",
+              "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-large-scale-battery-storage-project-in-romania-.html"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-eu-boost-romania-s-energy-storage-capacity.html",
+            "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-large-scale-battery-storage-project-in-romania-.html"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
