@@ -13367,6 +13367,156 @@
           ]
         }
       ]
+    },
+    {
+      "issue": "2027-01-01",
+      "publishedAt": "2027-01-01",
+      "articles": [
+        {
+          "slug": "nasa-authorization-act-2026-moon-base-iss-2032",
+          "translationKey": "nasa-authorization-act-2026-moon-base-iss-2032",
+          "category": "technology",
+          "title": "美国签署《2026年NASA授权法案》：2027年启动首期月球基地任务并延长国际空间站至2032年",
+          "cover": "/news-media/2027-01-01/nasa-authorization-act-2026-moon-base-iss-2032-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-31",
+              "title": "NASA Authorization Act of 2026 Signed Into Law",
+              "url": "https://www.nasa.gov/news-release/nasa/"
+            },
+            {
+              "date": "2026-12-30",
+              "title": "NASA's Artemis III Short Stack Tanking Test Countdown Explained",
+              "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.nasa.gov/news-release/nasa/",
+            "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+          ]
+        },
+        {
+          "slug": "nasa-niac-2026-phase-two-eleven-aerospace-concepts",
+          "translationKey": "nasa-niac-2026-phase-two-eleven-aerospace-concepts",
+          "category": "innovation",
+          "title": "NASA公布NIAC第二阶段11项前沿航天资助，JPL推进2028年月球推进式无人机硬件制造",
+          "cover": "/news-media/2027-01-01/nasa-niac-2026-phase-two-eleven-aerospace-concepts-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+              "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+            },
+            {
+              "date": "2026-12-23",
+              "title": "NASA's MoonFall Lunar Drones Taking Shape at JPL",
+              "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+            "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+          ]
+        },
+        {
+          "slug": "ebrd-emerging-europe-bad-loans-croatia-tommy-ipo",
+          "translationKey": "ebrd-emerging-europe-bad-loans-croatia-tommy-ipo",
+          "category": "business",
+          "title": "欧洲新兴市场不良贷款五年来首升至294亿欧元，EBRD同步押注克罗地亚创纪录民企IPO",
+          "cover": "/news-media/2027-01-01/ebrd-emerging-europe-bad-loans-croatia-tommy-ipo-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-10",
+              "title": "Bad loans in Emerging Europe rise despite record-low ratios",
+              "url": "https://www.ebrd.com/home/news-and-events/news/2026/bad-loans-in-emerging-europe-rise-despite-record-low-ratios.html"
+            },
+            {
+              "date": "2026-12-08",
+              "title": "EBRD invests €25 million in largest ever IPO by a Croatian private company",
+              "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-eur-25m-in-croatias-largest-private-company-ipo.html"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ebrd.com/home/news-and-events/news/2026/bad-loans-in-emerging-europe-rise-despite-record-low-ratios.html",
+            "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-invests-eur-25m-in-croatias-largest-private-company-ipo.html"
+          ]
+        },
+        {
+          "slug": "ilo-digital-exposure-skills-resilience-69-countries",
+          "translationKey": "ilo-digital-exposure-skills-resilience-69-countries",
+          "category": "work-life",
+          "title": "国际劳工组织69国研究：仅靠高阶技术技能不足以拉动就业，认知与管理沟通能力决定数字红利",
+          "cover": "/news-media/2027-01-01/ilo-digital-exposure-skills-resilience-69-countries-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-18",
+              "title": "From Exposure to Resilience: How Skills Mediate the Employment Effects of Emerging Digital Technologies",
+              "url": "https://www.ilo.org/publications/exposure-resilience-how-skills-mediate-employment-effects-emerging-digital"
+            },
+            {
+              "date": "2026-12-18",
+              "title": "Tech skills alone are not enough for job growth, ILO finds",
+              "url": "https://www.ilo.org/resource/news/tech-skills-alone-are-not-enough-job-growth-ilo-finds"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ilo.org/publications/exposure-resilience-how-skills-mediate-employment-effects-emerging-digital",
+            "https://www.ilo.org/resource/news/tech-skills-alone-are-not-enough-job-growth-ilo-finds"
+          ]
+        },
+        {
+          "slug": "unifil-lebanon-withdrawal-begins-sudan-mozambique-crises",
+          "translationKey": "unifil-lebanon-withdrawal-begins-sudan-mozambique-crises",
+          "category": "current-affairs",
+          "title": "联黎部队元旦起启动有序撤离，联合国同时警示苏丹加达里夫州与莫桑比克暴力升级",
+          "cover": "/news-media/2027-01-01/unifil-lebanon-withdrawal-begins-sudan-mozambique-crises-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-31",
+              "title": "World News in Brief: Escalating violence in Sudan's Gedaref state, 'Gruesome killings' in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+              "url": "https://news.un.org/en/story/2026/12/1169098"
+            },
+            {
+              "date": "2026-12-30",
+              "title": "UN upholds commitment to Lebanon as peacekeeping force prepares to withdraw",
+              "url": "https://news.un.org/en/story/2026/12/1169088"
+            }
+          ],
+          "sourceUrls": [
+            "https://news.un.org/en/story/2026/12/1169098",
+            "https://news.un.org/en/story/2026/12/1169088"
+          ]
+        },
+        {
+          "slug": "ebrd-egypt-standalone-bess-irena-global-geothermal-2050",
+          "translationKey": "ebrd-egypt-standalone-bess-irena-global-geothermal-2050",
+          "category": "energy",
+          "title": "EBRD牵头3.26亿美元落地埃及750兆瓦独立储能，IRENA发布2050全球地热12倍扩张路线",
+          "cover": "/news-media/2027-01-01/ebrd-egypt-standalone-bess-irena-global-geothermal-2050-official.jpg",
+          "status": "published",
+          "sources": [
+            {
+              "date": "2026-12-14",
+              "title": "EBRD and partners back Egypt's first standalone BESS facilities",
+              "url": "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-partners-back-egypt-s-first-standalone-bess-facilities.html"
+            },
+            {
+              "date": "2026-12-17",
+              "title": "Four Ways Governments and Industry Can Help Achieve the Global Geothermal Ambition",
+              "url": "https://www.irena.org/News/expertinsights/2026/Dec/Four-Ways-Governments-and-Industry-Can-Help-Achieve-the-Global-Geothermal-Ambition"
+            }
+          ],
+          "sourceUrls": [
+            "https://www.ebrd.com/home/news-and-events/news/2026/ebrd-and-partners-back-egypt-s-first-standalone-bess-facilities.html",
+            "https://www.irena.org/News/expertinsights/2026/Dec/Four-Ways-Governments-and-Industry-Can-Help-Achieve-the-Global-Geothermal-Ambition"
+          ]
+        }
+      ]
     }
   ],
   "revisions": [
